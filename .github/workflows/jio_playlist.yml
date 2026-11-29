@@ -1,0 +1,56 @@
+name: Generate JioTV Playlist
+
+on:
+  schedule:
+    - cron: "0 */4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-playlist:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip requests beautifulsoup4
+
+      - name: Extract JioTV folder from secret
+        env:
+          JIO_FOLDER_B64: ${{ secrets.JIO_FOLDER_B64 }}
+        run: |
+          python -c '
+          import base64, io, os, tarfile
+          raw = os.environ["JIO_FOLDER_B64"].strip().encode("utf-8")
+          data = base64.b64decode(raw)
+          os.makedirs("jiotv_work", exist_ok=True)
+          with tarfile.open(fileobj=io.BytesIO(data), mode="r:gz") as tf:
+              tf.extractall("jiotv_work")
+          print("Extracted:", os.listdir("jiotv_work"))
+          '
+
+      - name: Run jio_mpd.py and copy jio.m3u
+        run: |
+          cd jiotv_work
+          python jio_mpd.py --out jio.m3u
+          cp jio.m3u ../jio.m3u
+
+      - name: Commit and push updated jio.m3u
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add jio.m3u
+          if git diff --staged --quiet; then
+            echo "No changes in jio.m3u"
+          else
+            git commit -m "Update jio.m3u"
+            git push
+          fi
