@@ -51,13 +51,19 @@ jobs:
 
       - name: Run script
         env:
-          PLAYLIST_URL_1: ${{ secrets.PLAYLIST_URL_1 }}
-          PLAYLIST_URL_2: ${{ secrets.PLAYLIST_URL_2 }}
-          PLAYLIST_URL_3: ${{ secrets.PLAYLIST_URL_3 }}
-          IP_TOKEN_URL_1: ${{ secrets.IP_TOKEN_URL_1 }}
-          IP_TOKEN_URL_2: ${{ secrets.IP_TOKEN_URL_2 }}
-          IP_TOKEN_URL_3: ${{ secrets.IP_TOKEN_URL_3 }}
+          EVENT_NAME: ${{ github.event_name }}
+          DISPATCH_PAYLOAD: ${{ toJson(github.event.client_payload) }}
+          PLAYLIST_URL_1: ${{ github.event.client_payload.playlist_url_1 || secrets.PLAYLIST_URL_1 }}
+          PLAYLIST_URL_2: ${{ github.event.client_payload.playlist_url_2 || secrets.PLAYLIST_URL_2 }}
+          PLAYLIST_URL_3: ${{ github.event.client_payload.playlist_url_3 || secrets.PLAYLIST_URL_3 }}
+          IP_TOKEN_URL_1: ${{ github.event.client_payload.ip_token_url_1 || secrets.IP_TOKEN_URL_1 }}
+          IP_TOKEN_URL_2: ${{ github.event.client_payload.ip_token_url_2 || secrets.IP_TOKEN_URL_2 }}
+          IP_TOKEN_URL_3: ${{ github.event.client_payload.ip_token_url_3 || secrets.IP_TOKEN_URL_3 }}
         run: |
+          python3 -c "
+          import os
+          print('Triggered by:', os.environ.get('EVENT_NAME'))
+          "
           python3 generator.py
 
       - name: Commit and push updated playlists
