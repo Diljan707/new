@@ -40,7 +40,7 @@ https://liveakmt-p-md.slivcdn.com/hls/live/2119931/cricodi_2811/ENG/master.m3u8?
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/std_mdh-800300010.m3u8?hdnea=st=1795932087~exp=1795932387~acl=*~id=14763e68-3645-4075-adab-40ed57c051a8~hmac=4bd9257ebba24d961cc16a6e2d536981fb86cab843e31f9c387178b1fd3782ba&originpath=/linear/hls/pa/event/XQmPpcv5TuOphd_P8XAuZw/stream/b158795d-2a46-44ea-81e8-4c561a15eb34:TUL/master.m3u8
+https://sonydaimenew.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/std_mdh-800300010.m3u8?hdnea=st=1795933541~exp=1795933841~acl=*~id=f1be9e87-3695-40f5-983d-bab3c0dd1b69~hmac=9deb3148de78220ced1dbaa1c33260c423919560ebb7710dbda683f9ddba7e7a&originpath=/linear/hls/pa/event/XQmPpcv5TuOphd_P8XAuZw/stream/a791813c-114a-40fd-849b-96b8433a3186:ATL/master.m3u8
 #EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/66RZfCPg/Screenshot-2024-01-15-22-01-44-34-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1095" ch-number="1095",TNT Sports 1 (1095)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
