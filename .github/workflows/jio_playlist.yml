@@ -44,6 +44,10 @@ jobs:
           import os, re, time, requests
           from concurrent.futures import ThreadPoolExecutor, as_completed
 
+          # Keep GitHub traffic direct so jiotv.json never fails on a flaky proxy
+          os.environ["NO_PROXY"] = "github.com,raw.githubusercontent.com,objects.githubusercontent.com,localhost,127.0.0.1"
+          os.environ["no_proxy"] = os.environ["NO_PROXY"]
+
           SOURCES = [
               "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=5000&country=IN&ssl=all&anonymity=all",
               "https://proxylist.geonode.com/api/proxy-list?country=IN&protocols=http%2Chttps&limit=100&page=1&sort_by=lastChecked&sort_type=desc",
@@ -93,7 +97,7 @@ jobs:
                       TEST_URL,
                       headers=HEADERS,
                       proxies={"http": proxy, "https": proxy},
-                      timeout=6,
+                      timeout=5,
                   )
                   ms = int((time.time() - t0) * 1000)
                   if resp.status_code == 200 and ("result" in resp.text or "code" in resp.text):
