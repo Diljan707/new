@@ -27,7 +27,7 @@ jobs:
         env:
           JIO_FOLDER_B64: ${{ secrets.JIO_FOLDER_B64 }}
         run: |
-          python -c '
+          python -u -c '
           import base64, io, os, tarfile
           raw = os.environ["JIO_FOLDER_B64"].strip().encode("utf-8")
           data = base64.b64decode(raw)
@@ -37,11 +37,70 @@ jobs:
           print("Extracted:", os.listdir("jiotv_work"))
           '
 
-      - name: Run jio_mpd.py and copy jio.m3u
+      - name: Find working Indian proxy and run jio_mpd.py
         run: |
           cd jiotv_work
-          python jio_mpd.py --out jio.m3u
-          cp jio.m3u ../jio.m3u
+          python -u -c '
+          import os, re, requests
+
+          sources = [
+              "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=3000&country=IN&ssl=all&anonymity=all",
+              "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
+          ]
+          proxies = []
+          for url in sources:
+              try:
+                  r = requests.get(url, timeout=8)
+                  if r.status_code == 200:
+                      for line in r.text.splitlines():
+                          line = line.strip()
+                          if re.match(r"^\d{1,3}(\.\d{1,3}){3}:\d{2,5}$", line):
+                              proxies.append(f"http://{line}")
+              except Exception:
+                  pass
+
+          # Deduplicate and cap test count so runner never hangs
+          seen = set()
+          candidates = []
+          for p in proxies:
+              if p not in seen:
+                  seen.add(p)
+                  candidates.append(p)
+          candidates = candidates[:40]
+          print(f"Testing up to {len(candidates)} candidate proxies...")
+
+          working = None
+          for p in candidates:
+              try:
+                  r = requests.get(
+                      "https://jiotvapi.cdn.jio.com/apis/v1.3/getMobileChannelList/get/?os=android&devicetype=phone",
+                      proxies={"http": p, "https": p},
+                      timeout=4,
+                  )
+                  if r.status_code == 200 and "result" in r.text:
+                      working = p
+                      print("Found working proxy:", p)
+                      break
+              except Exception:
+                  continue
+
+          if working:
+              os.environ["HTTP_PROXY"] = working
+              os.environ["HTTPS_PROXY"] = working
+          else:
+              print("No working proxy found; running direct.")
+
+          exit_code = os.system("python -u jio_mpd.py --out jio.m3u")
+          raise SystemExit(exit_code >> 8 if exit_code > 255 else exit_code)
+          '
+          if [ -f jio.m3u ]; then
+            cp jio.m3u ../jio.m3u
+          elif [ -f playlist.m3u ]; then
+            cp playlist.m3u ../jio.m3u
+          else
+            echo "No playlist generated"
+            exit 1
+          fi
 
       - name: Commit and push updated jio.m3u
         run: |
