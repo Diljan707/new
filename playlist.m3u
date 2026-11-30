@@ -3,116 +3,116 @@
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=bd66ca896b1a03b2e15dffa91e51fa8b:842d60e50c23e1b68a94445361b92bfb,83b7fd7834f43e0bcac2b3516784f5d3:d54215559d8ebff6ccf8b6f525e582b0,f7bbfeaf9f7f4cada833072e21ed0000:d67f3522fb5a4b1d96daba62990a214e
-https://livetv.hotstar.com/mp1/gec-india-1540068289/6479fde4af2c441087fba8aa8a6b7b65/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=f7bbfeaf9f7f4cada833072e21ed0000:d67f3522fb5a4b1d96daba62990a214e,f11f55536dc06ea5878255c319aaf1be:d127301a47a103ae55c9e72f36fb9b30,f2434b519d9f1b0a4ecc587a58affea0:b7218efd11160cee35a715b7e2716e0c
+https://livetv.hotstar.com/mp1/gec-india-1540068289/6479fde4af2c441087fba8aa8a6b7b65/index.mpd?start=2026-11-29T13%3A51%3A17|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="HE_E_11408" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/04bc627420754c2592f21bb6c37d7f41/version/0" tvg-chno="102" ch-number="102",ZEE TV HD (102)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=bd2a8e6cc75a2a285972b2fbaf1cf190:3ad1c723df9cce7ae986b3a90ddab29a,229a42a939b76c97a8a252d97e29a279:960aa39fb89da8a332e41f1c22599ba2,ddbda2cdfacf4ac19ba4e3226f43bfbe:6f6d468ab670b348071eed00dcc24b5d
+#KODIPROP:inputstream.adaptive.license_key=1c3af56ed2acacb623404e050b0c223c:ba60004b2ff5f73e905d0375ca3536f3,88aabcb02d7fbfde11bc909b3a0f8eb4:b76147b8bce3d18908795fd3e45ad7ac,ddbda2cdfacf4ac19ba4e3226f43bfbe:6f6d468ab670b348071eed00dcc24b5d
 https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_TV_HD/dash/ZEE_TV_HD.mpd
 #EXTINF:-1 tvg-id="HE_E_11413" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/6ce923e690114400bcdc43ea7a3b27be/version/0" tvg-chno="108" ch-number="108",&Tv HD (108)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa532faf73615112f2ec45ece5869ab8:2fbb82d2945cebf0ab303d8af302d457,beb135bf5233413e983681b0ce3e3bc5:f2b42e76271e9cb2f64f32434f681f80,a51e6a6264b3348bdbefa202cf7487c2:d766271bab271c03c438689fab4dfa66
+#KODIPROP:inputstream.adaptive.license_key=5b56c210b82f899ff1601c16ada743f3:2c2d1af14d94dd168d7bef83182f4d2c,beb135bf5233413e983681b0ce3e3bc5:f2b42e76271e9cb2f64f32434f681f80,fc0eb0d1bd412c410a8e94c06da00033:84cf389028874c138d4ca5c88b99c77f
 https://d1iwj24qiokrul.cloudfront.net/live/media/And_Tv_HD/dash/And_Tv_HD.mpd
 #EXTINF:-1 tvg-id="1540068696" tvg-language="Hindi" tvg-name="Star Bharat" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8704/1782288318704-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="116" ch-number="116",Star Bharat (116)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b271001a8d2448aab89c0f5fc84f0000:a76a5ecde8764d8b9e40ce84888de269,d0cade6222db46e2dca3bfd75b105ed4:48741203af80e38d8297acdc8386f7ba,0c3f9910b470ae9b227ec84513c2597b:621a2ac5e38cd1d51bd8930b1a5d3208
-https://livetv.hotstar.com/mp2/gec-india-1540068696/fbf749b57ef444e8b2af5fbed29c350b/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=b271001a8d2448aab89c0f5fc84f0000:a76a5ecde8764d8b9e40ce84888de269,fb5c64260925140ce8e79bd38ab5890a:a450bc86f27866eddd605d73711dd7dd,b3d6cd6d85a278e81c31bfa70e121d7b:7d8a85c4219001e09b76615ddbd66503
+https://livetv.hotstar.com/mp2/gec-india-1540068696/fbf749b57ef444e8b2af5fbed29c350b/index.mpd?start=2026-11-29T13%3A51%3A17|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540068292" tvg-language="Hindi" tvg-name="Colors" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/108/1782291760108-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="121" ch-number="121",Colors (121)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6a615575822507c4a0d9cdb8b854c71a:7a06a3d64e87041431484079f82e7969,f762f7bf6bf04c999f861cc3dafe0000:25ec2364467f40b09fc1e9a7c1e72058,1800438b6b92d145f02e7aa340c92592:af0aea59e3e114c2a131528da7649d7a
-https://livetv.hotstar.com/mp2/gec-india-1540068292/51e8ee3bc81a4d4cbd1cfde7f4748fc2/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=ac78c5221880f87f243cf4435d086b45:2a1e35b76f58cebe3651b9fc1cc362c1,fe131c40414de4aea5e116b30b994a21:72701bacef1e86a27c771a4205125b07,f762f7bf6bf04c999f861cc3dafe0000:25ec2364467f40b09fc1e9a7c1e72058
+https://livetv.hotstar.com/mp2/gec-india-1540068292/51e8ee3bc81a4d4cbd1cfde7f4748fc2/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540068702" tvg-language="Hindi" tvg-name="Colors Rishtey" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9097/1782290579097-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="137" ch-number="137",Colors Rishtey (137)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=99ccf903f1334204923c58cb8f190000:d91830218d044a218f46938c421ec49b,5fc7b72c1029caa75e08197b4e788bec:48d46b318dd1325001244202e41e5092,9a7a442eeffdfb15a7afadb4f71cc2b0:ad4b7a7fd227fe6f0aba90c937d9dc3f
-https://livetv.hotstar.com/mp1/gec-india-1540068702/807fee4649e74970af364da5030ce386/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=d38b02f56852f2507f2550fcd15cc575:a6346e0aaebab3dd9a948519ad0be242,34916df5ed616fbc5c7de482a0d33ce5:df770ae422f8c13dff3291aafea9f3a3,99ccf903f1334204923c58cb8f190000:d91830218d044a218f46938c421ec49b
+https://livetv.hotstar.com/mp1/gec-india-1540068702/807fee4649e74970af364da5030ce386/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540068693" tvg-language="Hindi" tvg-name="Star Utsav" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9181/1782291429181-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="140" ch-number="140",Star Utsav (140)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4d0822fab1766e431467e8acfa4cbfdc:f989cb9586e8cb7b420f35a6e0e3093e,c3560074f30e4257ba6dfb196ecb0000:e044fed2851f4c268b59de3ef815d404,02e638e8d060db49594e5a69d72b8c45:997bb9545a8a8a506bf0420bad8bba4f
-https://livetv.hotstar.com/mp1/gec-india-1540068693/b584e228e7d94a318177b28e7b03d432/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=ce4ab56ef6eec27e250395d113ecbfb1:4041f107263a9fc3460463277bfc160c,c3560074f30e4257ba6dfb196ecb0000:e044fed2851f4c268b59de3ef815d404,79aad4f650810d5124da6d5053c4f7c3:4073bdabbab1a9a579306f77ed8353b9
+https://livetv.hotstar.com/mp1/gec-india-1540068693/b584e228e7d94a318177b28e7b03d432/index.mpd?start=2026-11-29T13%3A51%3A17|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="HE_E_11522" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/f84de3464c0a4609ac222605bd3b3bfe/version/0" tvg-chno="147" ch-number="147",Zoom (147)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=bf7586ab83c747fbad5f4087cf5e755e:4ba7949e669be4ec70da28300bd6c162,7bb4020f2b99304d50d9f0d7659c7f76:d2dbf12a3385ce486c5c0211f86a4ad0,2d1441a100355208f204af1e93894d7a:9ef3a14e70292b9dff9fa6a4528d5220
+#KODIPROP:inputstream.adaptive.license_key=3a28a8b609a6caf92051aa1b10303761:9cfb920516f1a616aa11b5ede9d3486f,efacbd435e3de9c8940536ecd180178c:f4b58ddf6b2c49f1c964b46733ddcc37,bf7586ab83c747fbad5f4087cf5e755e:4ba7949e669be4ec70da28300bd6c162
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zoom/dash/Zoom.mpd
 #EXTINF:-1 tvg-id="HE_E_11402" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/75364a7b9f09477b9ee80016a6440b6b/version/0" tvg-chno="304" ch-number="304",&Pictures HD (304)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4263de50d63207cc06bb095ba5074e2f:348079c9ab289793c15780f0400770bc,6e8aaae6c4454725a87c6d38505a5225:71928e744105c2d526a0206fdeb42861,5dab48bbb2e415ac42cbded3bcfba3e5:a6169c30d46c8baf7d20dee5d70295fe
+#KODIPROP:inputstream.adaptive.license_key=6e8aaae6c4454725a87c6d38505a5225:71928e744105c2d526a0206fdeb42861,11b2ad6acf5a0b4fa587dc5a6290c867:284e7443ade0c2eae3a26974f43aef46,76beb47b4a6214b3d3d0e810b27b7307:e45d5c60d253c04cb2d521c811ed245d
 https://d1iwj24qiokrul.cloudfront.net/live/media/And_Pictures_HD/dash/And_Pictures_HD.mpd
 #EXTINF:-1 tvg-id="HE_E_11319" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/e1de996d54864c78b8daf60d63974223/version/0" tvg-chno="307" ch-number="307",Zee Bollywood (307)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b8a10d080c34379bb12ae360f759cb0:8aba2a251aed38a33545de21352c0242,fba543fbc595430932289ea4067163ea:52fb97a0fb5d1a3120950cd6bdb5bae5,a9cd185fb8b4cbb6cf6c751a46abeb87:e57bbecbed30d3b8af76012b2fbb661f
+#KODIPROP:inputstream.adaptive.license_key=389ec0c82eafa0923d723c252590b9ed:a494ff53c3963dffb8f33d578302154a,63e883469ffa846ad8bbede0965c633e:29f1bd7a5f3001abda86550d9efe2377,0b8a10d080c34379bb12ae360f759cb0:8aba2a251aed38a33545de21352c0242
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bollywood/dash/Zee_Bollywood.mpd
 #EXTINF:-1 tvg-id="1540068307" tvg-language="Hindi" tvg-name="Colors Cineplex" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/3042/1782291173042-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="313" ch-number="313",Colors Cineplex (313)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9d37e57a8165fadb7d8ff25907661003:459e229c8d036fb2e87169cd2187bc5d,1aa27a72b3aa01d1414a315c08117fd0:63377a7bbf01756b5c10f47abf47dafd,215ced4a1eb7400488d290d09ebe0000:71b4165c9e294b06b88c1e0f4e953cc2
-https://livetv.hotstar.com/mp1/gec-india-1540068307/438b1ba9504f4df0b83599a59f6744d6/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=215ced4a1eb7400488d290d09ebe0000:71b4165c9e294b06b88c1e0f4e953cc2,4f8c1d9055d2596922a33c10451b9d60:8641d84c1fcfbae6dbc612a6fedd0000,fa876c22b7cf527973c7420c83e2f3cc:39a9c4ecb6c9b652d84fed57b82e30bc
+https://livetv.hotstar.com/mp1/gec-india-1540068307/438b1ba9504f4df0b83599a59f6744d6/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="HE_E_11404" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/d2316f5734094e8486486d6911fe6560/version/0" tvg-chno="314" ch-number="314",Zee Cinema HD (314)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cf4740874f2d3ed15bf633cf29a9d3ff:2c22f2d404f9e8b8b96d7a0d1142ec2d,669b1550010f4becbfbe78d4316f9cd5:ba77881529f3c1806c2f780d751a980d,cf1c58fd78f73c6dc0d374400d7f097a:62ddda11310d83ec913a560d5d8309ed
+#KODIPROP:inputstream.adaptive.license_key=fcb10e0285075fdb0f5faa71f68549a5:ccd53c043627e7d2fbfef96b8df6081d,9c32d08ee54d1744e1d1745ae17c1e35:d5c8473415002fe39f5b8e320e5793b5,669b1550010f4becbfbe78d4316f9cd5:ba77881529f3c1806c2f780d751a980d
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Cinema_HD/dash/Zee_Cinema_HD.mpd
 #EXTINF:-1 tvg-id="1540068304" tvg-language="Hindi" tvg-name="Star Gold" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/6567/1784547656567-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="317" ch-number="317",Star Gold (317)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cae53e9b892baee2a563f30c1bb3f01c:9fca5d7d0ef4d094d988b99dadfee63f,2bfc5760236e08d8262b6e1ccc3ae2dd:d8551601d8fbd036f9a8f4e1fe52d051,2b582b2495204a1396cd8a714a2a0000:43992282cef64e1ca7ac3f8f6e633324
-https://livetv.hotstar.com/mp2/gec-india-1540068304/18d2dc585a4b4b97a060ee1f8396a47a/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=97a012997b67ae740c9fbf6b1e0ed9a1:61c094807a3eeca4a121c03f4cae2533,2b582b2495204a1396cd8a714a2a0000:43992282cef64e1ca7ac3f8f6e633324,6d74c4f1e8b7adbcaa0ce0043a55a019:463f0cc4004e3768e67e479b1b7ecf07
+https://livetv.hotstar.com/mp2/gec-india-1540068304/18d2dc585a4b4b97a060ee1f8396a47a/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="HE_E_11731" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/97ff8066a4d945d0ad72764a1f58762b/version/0" tvg-chno="335" ch-number="335",Zee Classic (335)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6f8ee1c12e7c52fb5c2a66432125e3c7:e7b56d2878dd2063db54f69b1713dac2,87db949131494bad9d60c5d9f61968d3:0ebd04df686fe00a92cf09f9a9addae6,9bd9249798cbfcd26fb5437ee57a984e:765fc2fb60b6e327094333be705be765
+#KODIPROP:inputstream.adaptive.license_key=3a07e2d5f9e1126fe1578c4b96618e74:66463d0e72d501aa4ddda5d995c8c872,87db949131494bad9d60c5d9f61968d3:0ebd04df686fe00a92cf09f9a9addae6,e1a9d48f9308b250e734d2039c5164ca:f620103cf85fea259d73f0870eb95d6e
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Classic/dash/Zee_Classic.mpd
 #EXTINF:-1 tvg-id="HE_E_11729" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/74146d693d6640009a5ed2db2e0c9643/version/0" tvg-chno="354" ch-number="354",Anmol Cinema 2 (354)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9a65da91f919dfa3aabf0dac6d96ef62:9bdc3b1eb82bd5e8f8272559674ef36e,47e2b816ce50b5cbf85af1a679f4c0a2:208db1161facb431ae9d58231d2fb4bb,0eb977ff97634637965f5784aefb369a:6150c612c37fdbd1bdd996484a7f06aa
+#KODIPROP:inputstream.adaptive.license_key=0eb977ff97634637965f5784aefb369a:6150c612c37fdbd1bdd996484a7f06aa,073e072b6313740f22dc9f6dd6450303:6c7a327266773ae0e6738282abaaeecd,bddaa4ea0d94823cbf100ec42fcfabcf:c99733e809671c076f70838fbd26af87
 https://d1iwj24qiokrul.cloudfront.net/live/media/Anmol_Cinema_2/dash/Anmol_Cinema_2.mpd
 #EXTINF:-1 tvg-id="HE_E_11520" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/a4225f7d32c549638e3c8926a78079e6/version/0" tvg-chno="420" ch-number="420",Big Magic (420)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=657361201bcb2b46c19534a6ab8669b7:ac124a7afccd830c96c999e0a586e826,f29882c8063858e49c3efcaf79f9af6f:7ba55c81b0d67d996840a884a599c95c,ffb28528f8b1442d90c833027f9c1f02:fe9088dd8ec06059651a558bc1022c93
+#KODIPROP:inputstream.adaptive.license_key=ffb28528f8b1442d90c833027f9c1f02:fe9088dd8ec06059651a558bc1022c93,c0194f086d7a1c91fd6287ddefc85d43:8da0f98be8807a977561c8afe5f9478a,1073c0e52a5fca526f7644934bd080ba:5146efc7600ed1ea981461b454203e9a
 https://d1iwj24qiokrul.cloudfront.net/live/media/Big_Magic/dash/Big_Magic.mpd
 #EXTINF:-1 tvg-id="HE_E_11428" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/8ec419e798e644fca91ae4e11f182a1c/version/0" tvg-chno="451" ch-number="451",Zing (451)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b846d9a15821f79d893531ae91bd40ea:efe8321d3e9ddb04e2964cee84f2c357,da40653ed2d1373c2a64cea66c3ef425:7980022b76c2e9a87647c52709fa05d6,7520874808f64b6abbe6d042346aaedd:9d42d2a4773dd64107599b4d361bdae0
+#KODIPROP:inputstream.adaptive.license_key=7520874808f64b6abbe6d042346aaedd:9d42d2a4773dd64107599b4d361bdae0,f8d033c5ebc4599e238ed1aa5f094a30:9a20cf05b68984f770f9dc6a56703f95,71982fa0d21b2a2093488737fbaa2289:1ac0bfffcfcde35165eb5552b43d9403
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zing/dash/Zing.mpd
 #EXTINF:-1 tvg-id="1540075041" tvg-language="Hindi" tvg-name="MTV" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8633/1786020488633-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="455" ch-number="455",MTV (455)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8b5ceacdaff6457b961887cda56b0000:afde944e9cb24f29addedcd192c915e7,0b067f21dcacc39f8e57e5069a092cbe:099fdf98d42253a9befcbcf1ecac0564,d6087b72764d8a2b17e8cc4d753c512e:0b9ea51a5151409d9abd4ed84318466e
-https://livetv.hotstar.com/mp1/gec-india-1540075041/3a3fc861054b441a9e52e12627c7a2dd/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=35a79554d008f559ecc8e4cd94b412db:436da0fedad303c8232bace32faf2bb6,fae53c459c94c7bd94c1f2b367a3a0db:e1e7eff83e3cb6f7def505caa06b4949,8b5ceacdaff6457b961887cda56b0000:afde944e9cb24f29addedcd192c915e7
+https://livetv.hotstar.com/mp1/gec-india-1540075041/3a3fc861054b441a9e52e12627c7a2dd/index.mpd?start=2026-11-29T13%3A51%3A17|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540068295" tvg-language="Hindi" tvg-name="Star Sports 1 Hindi" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8867/1782284658867-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="603" ch-number="603",Star Sports 1 Hindi (603)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14ff5664a2647e62b1f1ae48bd2c4ed6:29670335795325ee2a999c800c3cda1e,5fc35e57addf7a50ce93ef0330c28368:04d6b6a94347b4948342dc6ee493bddc,b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774
-https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=ceded9b6a4fe134caf7e4c29651fb5cb:d8b8103c998d6738f03776e56acd1295,34b230bd2b91a6cdba48d0e7b3c9fd0a:7166641341fbbcd201743f6566ed811b,b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774
+https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1271407200" tvg-language="English" tvg-name="Star Sports 2 Hindi HD" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/StarSports2HindiHD_Transparent_c72d6289-27aa-422d-8420-40135329a5b6.png" CATCH-UP-FAILED="null" tvg-chno="604" ch-number="604",Star Sports 2 Hindi HD (604)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -121,8 +121,8 @@ https://jcevents.hotstar.com/bpk-tv/082c75fa2fec61647e9192140d488d30/JioHotstar/
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2888b5c96b3fe84bf71b3b12dc38c322:41ebc1d02a24f1aaeaf7bfa162267ee6,effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc,560bd2168c171e76deae106a8eec8ee5:57ec994cc8d20a01e85d8a94bc3e487e
-https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=5474560215792313f529ac0430704b86:a36479f3ab4d871fa528000b4daf7865,2e7b64798bd862ea2be25c1c08085ab5:6472079288bafded2a95905209c7c14d,effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc
+https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1271407093" tvg-language="Hindi" tvg-name="Star Sports 2 Hindi" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/StarSports2Hindi_Transparent_e2c035d5-8451-4c1e-930f-4cb4449d1901.png" CATCH-UP-FAILED="null" tvg-chno="605" ch-number="605",Star Sports 2 Hindi (605)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -131,32 +131,32 @@ https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa4cad546029850c11646498577b72a9:afc00ea70a4911acb580d0f0eb212731,bac0445528291f412747d26f9c3ab5aa:1412f77c2344093b085e9c78dcbeacb0,e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a
-https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a,2c4243d2c518ca823110c780af5a9869:3b0cc357041e1bc277f87b5e5bba0d23,10b0e35bd0f203adf5af4e8616c5447f:7be4d9cf9436efdd71bd223f1cba1506
+https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="HE_E_11401" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/396cbd0f0e8d492db65b304859af478d/version/0" tvg-chno="631" ch-number="631",Unite8 Sports 1 HD (631)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d0af576151eae189bb28cf7fd3db4321:f44e7774d550a639911955b91f1dc81c,c54eae5ea4154e7a27e922d260de9a73:5a1e9f4371fd42c59e9473d863f18cf3,bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060
+#KODIPROP:inputstream.adaptive.license_key=bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060,558edc31bb9a89cec1135f59d1ed727e:1afa24c114672eb32dc5b81e238d7ca2,ca5bd66a99b2885d73c4a98b46c150c6:bbbfc13c4d2586a3da9d328bb1bf8026
 https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
 #EXTINF:-1 tvg-id="HE_E_11410" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/03fc75c46d9a4b8daff3ef58d77c5bc7/version/0" tvg-chno="633" ch-number="633",Unite8 Sports 2 HD (633)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ae938821e702a86f5e4151d312f910a0:a44f7037dc63003c05c1d0dd82b11164,83b6a053dee64e10b75efc6d9f9771c6:bb2b6eca6eddaec2336fd2af4a938cb8,402006cbd7a33f7c4f2e9ef32c9996d6:2e7f37ddc8ee434afaa3986d486a87b6
+#KODIPROP:inputstream.adaptive.license_key=6fa4fcf52f9a6c387e87a70f97d5cd2e:15e4806d8c181901271b333c44d279e3,4b802b9fca3076eca9df0fe8a88a055f:2355700dd1e59c8bb3c58fabb83ca720,83b6a053dee64e10b75efc6d9f9771c6:bb2b6eca6eddaec2336fd2af4a938cb8
 https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_2_HD/dash/Unite8_Sports_2_HD.mpd
 #EXTINF:-1 tvg-id="1540073624" tvg-language="Hindi" tvg-name="Star Sports Khel" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/270/1782998020270-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="640" ch-number="640",Star Sports Khel (640)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c57bd6cb156c47c1bf86a6c4171d0000:e75d26242c9944aeb91e055d0f29ee4b,72cf36a70a29db23f22755377745d398:66a9401d69dd1b0170a4b51479f96e19,0862904d9598c4f547a1c53eefcfc714:51986c15ba28c9b8c5613fd8f8a2fed1
-https://livetv.hotstar.com/mp2/gec-india-1540073624/4a56d383d1074f3d908a7f9b7a3321f1/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=6e977e452e35cde8946575da69571310:a1a5985f20021811f14bd72ab94be39e,714140d640188d75c777b923448f1cff:3449d28776ea35f37a4165c8f9ded658,c57bd6cb156c47c1bf86a6c4171d0000:e75d26242c9944aeb91e055d0f29ee4b
+https://livetv.hotstar.com/mp2/gec-india-1540073624/4a56d383d1074f3d908a7f9b7a3321f1/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540068283" tvg-language="Telugu" tvg-name="Star Sports 2 Telugu" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2716/1783000912716-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="641" ch-number="641",Star Sports 2 Telugu (641)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4de245d511444b37a263c1d86ce70000:b326780ffb3d4dcf8d30fbc0f3008a22,0c68b2df9bcda36fc234cd9f9466232a:92fd261aa538e10cd7433b4bb368363d,1c6d1907a432e4620748d9d16adbd040:034ce5d8d7fdcb8ada8d1a78b484ac89
-https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590c557/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=4de245d511444b37a263c1d86ce70000:b326780ffb3d4dcf8d30fbc0f3008a22,83f0ec8fc45035bb968165ac5c96a3c7:3693d1af5b59d4e049578a4535852483,2b5ef3a3b700dd2b95b14f158fb0e3b0:054898bf549baa789b56b86d61aa126b
+https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590c557/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1271407108" tvg-language="Telugu" tvg-name="Star Sports 2 Telugu" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/StarSports2Telugu_Transparent_5f794134-ddc1-457f-af2d-d4101d9f6711.png" CATCH-UP-FAILED="null" tvg-chno="641" ch-number="641",Star Sports 2 Telugu (641)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -165,8 +165,8 @@ https://jcevents.hotstar.com/bpk-tv/b4c84678b55d580d7a9037d265be102f/JioHotstar/
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8cecd7ec1ee04eecb49ddbdc8c420000:499ea72b59f14337a0acb057cd9dffc0,dd46587155f1bec5028a02f08d43ef97:0ddc63579b46be61f332ebddfdb80c42,9c2efd56b51d571600a73e7821352dd9:1b8b7e6303b45c5ef5d9e8ddceafc800
-https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=df83dfd62b40c3b2b967ae96013c71e7:89b2735dec960dc15b4cc163bb9b3d1f,8cecd7ec1ee04eecb49ddbdc8c420000:499ea72b59f14337a0acb057cd9dffc0,ab8a5f2ad26e3e768db84abd8ffcd734:2baf154b6bb4e7fe2e5ef97007e7989b
+https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1271407106" tvg-language="Tamil" tvg-name="Star Sports 2 Tamil" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/StarSports2Tamil_Transparent_495e7bfa-b0b9-4055-a22e-56f3507ca469.png" CATCH-UP-FAILED="null" tvg-chno="642" ch-number="642",Star Sports 2 Tamil (642)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -175,61 +175,61 @@ https://jcevents.hotstar.com/bpk-tv/ee610073191492bdc18f85cafadf2751/JioHotstar/
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971,b9a4c50ac6e9bc75f0b0c6071b12de29:b5747222233cf15d4ff7afef2790f280,2f3ff007307d4efc42e201cc7577f6cf:d1226c265020bd4dd694acdacdc3e502
-https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=fa2ed0af517e73bbbef64f4adc1819d1:f1a8c3e5acf08c7fc4e28f7ce2b7bf66,ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971,a9adee3d6ce49a06e45a65774c85a5af:fea69d610b16e5b74dd54c4f3409fca6
+https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540068726" tvg-language="English" tvg-name="Star Sports Select 2" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7266/1783001217266-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="648" ch-number="648",Star Sports Select 2 (648)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9bced3f4d794419e99012ad6c1090000:c4c7f22fc71445c28ea15cb3fdb1b3be,cb90fd4e84f687b1e0a9c33902dd458b:196cfcb441f330956a5b821e638298a4,ad16cae1e5edb49a531bd9f8985903e0:bfd8c06f595804b74ee9821e45aec40a
-https://livetv.hotstar.com/mp2/gec-india-1540068726/07582d46912e46cbb5f802923a0257d1/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=97ed10105853dc4cddac06c53b6d366f:1f15c63eaa0cddfb02dc6580d5e169d7,9bced3f4d794419e99012ad6c1090000:c4c7f22fc71445c28ea15cb3fdb1b3be,25d2ff9127c92a0b1f2c35289f8ee8f2:5b5aab14173bd147b67daa7bd83fa6a5
+https://livetv.hotstar.com/mp2/gec-india-1540068726/07582d46912e46cbb5f802923a0257d1/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540068301" tvg-language="English" tvg-name="Star Sports 3" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2523/1783001062523-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="649" ch-number="649",Star Sports 3 (649)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb,bb8baae175617f823acaf1f3d2ff3df7:6cab23c188309d6f761090becd37d9fb,9fa54fdf7652d166d9416ce17c07a5be:99a139d3b31e798f74f2264ef4d9c09a
-https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=bbfd6a2dd989b0c4e2fc6f0aedcf739d:2be4011e9f803d749715c3d0375fcc78,f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb,207315ea2624a90b5d7f0c61e2cdaa8d:953abc83c77249c568f5a9d84d243b96
+https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="HE_E_11632" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/087a098c826c480796c1e9ac0ade0d82/version/0" tvg-chno="651" ch-number="651",Zee News (651)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6fa421d2c27d98823bccd072162b15f7:ebc04058a0c7bff190936aad70cf0bda,e364a3705abf48639b1ab59af8528862:2b7b412134179dd6dbb6dbaa4c44bdea,a195f5b5ceb9e910731474cd05a90516:b03dcecdcc76a2be98396ecd5170969f
+#KODIPROP:inputstream.adaptive.license_key=e364a3705abf48639b1ab59af8528862:2b7b412134179dd6dbb6dbaa4c44bdea,23cb16982da53446cc525f5e15fcb59c:7460031dcc572ea70dd205311a6b8f2a,1de67a7e25784b7c37911c53021d2a3f:6774c7686942e478cd6fb7174f03c828
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_News/dash/Zee_News.mpd
 #EXTINF:-1 tvg-id="HE_E_11724" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/f852d000d92b402e9693d41a1cd6528b/version/0" tvg-chno="654" ch-number="654",ZEE Bharat (654)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=973c257ef47b15e2179eb316422f54fe:e6172d91ee685ffb359344b08f7563ff,92efd7611d4ce64661cd519ff576297e:04e8b2145314125c0afbc83708b7bce2,9827ec7463ef4b1396ae8e4db7db083f:0049d15c17d70fa6277b900ee3a0ab1c
+#KODIPROP:inputstream.adaptive.license_key=b20e30206004bb54ac4bfcce1a2195fa:a189e78158e31ce98f128be102bfce6f,9827ec7463ef4b1396ae8e4db7db083f:0049d15c17d70fa6277b900ee3a0ab1c,69e49e16a3dee984ebefd41966d93fbf:3ab04b2823874103001781af2bf89994
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_BHARAT/dash/Zee_BHARAT.mpd
 #EXTINF:-1 tvg-id="HE_E_11529" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/ce7d48501c344dbb9fbcbd227a9fc6c7/version/0" tvg-chno="670" ch-number="670",Zee Delhi NCR Haryana (670)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=af50c08d8dfb4a8a8e2e640416155c5d:f745ac0d79f01a3a177e19c66db3728a,7c71455c7bec56ba585c166813b6716a:fb94140be9102a8257c83d7e2bc2daf3,5b1cbeaeadb31c628013024fe6472be8:b037100c25a14a50b02fbd7471307571
+#KODIPROP:inputstream.adaptive.license_key=41f55e92d7f4dad1f0efedb7fb5d69cf:8ed2a3ca0227e7b1e1dbe94f8deaf2c2,af50c08d8dfb4a8a8e2e640416155c5d:f745ac0d79f01a3a177e19c66db3728a,d0a4e69b1a2ea4ff78ed15659e84a286:ca7c008d42447155a37edebbddc4045b
 https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_NCR/dash/ZEE_NCR.mpd
 #EXTINF:-1 tvg-id="HE_F_11110" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/f6ace40e05bd435184b232ca5d67fc62/version/0" tvg-chno="697" ch-number="697",Sansad TV 2 (697)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=00000000000000000000000000000000:00000000000000000000000000000000,93b1645aac239c364d7444ca663669a3:72fced2f9db0c2f367244210f9269966,29a4d8c9ef629b6457752a06d1d2d2ec:3db249131ed4c6b4b9d63ad241978b88
+#KODIPROP:inputstream.adaptive.license_key=39593bf3c089fea9479c8b5fc4edb4e1:97872fb1438a3407849b72fa13b986e9,00000000000000000000000000000000:00000000000000000000000000000000,eeddf46c979e0d55db7732f5335c2ca1:cc20016680dd42736f74624bc867ac81
 https://d1iwj24qiokrul.cloudfront.net/live/media/Sansad_TV_2_HD/dash_fta/Sansad_TV_2_HD.mpd
 #EXTINF:-1 tvg-id="HE_E_11723" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/3dd06e1b5f9f498987b4bad81a153c56/version/0" tvg-chno="715" ch-number="715",Zee MP Chattisgarh (715)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b9f0586077feb58ec7c0a6de152ff5f6:70dc2baf417fb9038c35287458c7b131,44fa0991b8f1ca93217d469e17f894a0:fe3f5ad031d3944caf869b7b41598f11,bcda6062ff7848dc8f1cf322bd65f399:5584aa963c8d84f0a005b33aac1a3ec9
+#KODIPROP:inputstream.adaptive.license_key=bcda6062ff7848dc8f1cf322bd65f399:5584aa963c8d84f0a005b33aac1a3ec9,9e993ab9e617c398be52563ba665d2cb:cab6c145c6ff7b1d4e8e0b42a1917c2c,92841323c8b4c008638f1950e65dc588:82c783eb36d827813e2c111a9f418b8c
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_MP_Chattisgarh/dash/Zee_MP_Chattisgarh.mpd
 #EXTINF:-1 tvg-id="HE_E_11720" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/0eee91d012274ebd863d40ddfb7e497d/version/0" tvg-chno="731" ch-number="731",Zee Business (731)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5fe7ed91b7cfdbaa1580f69239acbbda:111e15939fec95fcdbe4ed2e4689d54a,f929adb2d0e2442e8a4aa2e425457048:8905c2c760065ee4927faa227f35525c,65f630598702af7689af91462793564f:78ec784aa64cf09ede70ce691daa9f95
+#KODIPROP:inputstream.adaptive.license_key=f929adb2d0e2442e8a4aa2e425457048:8905c2c760065ee4927faa227f35525c,03822ad55d30902a2096308e9e7bcca0:a2451a6b5d9f10e156bd444544f44bb8,72965fba70da24bba161de2ce89e917a:e85982e87729edd9e7e4f8f9fec5aed8
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Business/dash/Zee_Business.mpd
 #EXTINF:-1 tvg-id="HE_E_11732" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/938610751fea47dbbaa97beae47fdc12/version/0" tvg-chno="765" ch-number="765",Wion (765)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6debdc62e9bb745b79060a06e1a6bfde:deceb704bfd81dd2839c3fff1fa60777,862bb5c3591e4a818bfc99277cbc3a4e:7c34c05ee1da09be1b4d7fe662be6115,c2e4dba3fb4f6b2b9c777a7f89aac81a:09a0ee9b0479126406380311a580155c
+#KODIPROP:inputstream.adaptive.license_key=f29641c0f59a7a6f7d040696759483d0:007477bbf3cd311af05cabb90eda51ff,862bb5c3591e4a818bfc99277cbc3a4e:7c34c05ee1da09be1b4d7fe662be6115,cf09b195dd4d5158bc0da16f6851207b:fa3cd90864f1ec2e695c712c445a09da
 https://d1iwj24qiokrul.cloudfront.net/live/media/Wion/dash/Wion.mpd
 #EXTINF:-1 tvg-id="1271387915" tvg-language="English" tvg-name="CNN NEWS 18" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/6107/1783573536107-h" CATCH-UP-FAILED="null" tvg-chno="769" ch-number="769",CNN NEWS 18 (769)
 #KODIPROP:inputstream=inputstream.adaptive
@@ -239,19 +239,19 @@ https://jcevents.hotstar.com/bpk-tv/JS_CNNNews18/JioHotstar/JS_CNNNews18.m3u8|Us
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8163959a7ee531930339ecc5bfe760e8:f88a841f8dbea9ef1064499c81ecae2e,2640cbc810aceed10a11e5aff1c42982:dbc85878108ac1dc946c557c76e69d09,6d477b6e5624487badfad365fca4d9e8:ca01ec1039acbaba0e47dddc9c6b3e42
+#KODIPROP:inputstream.adaptive.license_key=4b76a510fcc7fc3d21e453d73421fb84:20fbf86bd0d4b2e2661656124fb757a4,69085c2b57b41d826a9c4ba6c8e3db73:78d213ef0324dab032bfcebaf8389fda,6d477b6e5624487badfad365fca4d9e8:ca01ec1039acbaba0e47dddc9c6b3e42
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bihar_Jharkhand/dash/Zee_Bihar_Jharkhand.mpd
 #EXTINF:-1 tvg-id="HE_E_11528" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/d2cc8c4a35c44b0bb21c05185150f4a0/version/0" tvg-chno="903" ch-number="903",Zee Zest (903)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3ff708140214101ad24de7b77626623:36ae9a4610486355a2b9ee7b3d61d267,a71c76a18370dc752c3c44f60bbca17c:3bc13996f6fa4cf82a44e112d3713e0e,870b9527b9abbf1dcb09bb5f7989e965:3ab66b3715c26da2b03469a08e93a05c
+#KODIPROP:inputstream.adaptive.license_key=4e37804d7ff9d32d12451a95fe262e3e:6722e8ab64e7ccb4a948b1a51e81705d,ec90c69213986dc5f247046ac036aa63:dfbdbf583c6ca17b927650dce85ffab5,d3ff708140214101ad24de7b77626623:36ae9a4610486355a2b9ee7b3d61d267
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd
 #EXTINF:-1 tvg-id="HE_E_11730" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/81f431adc0714cff84be95b33d9b1b83/version/0" tvg-chno="933" ch-number="933",ET Now (933)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9c760f8dfb7458b6151775fc854c1879:86b09abfef8afb8e69f4d427d70d805a,3836f517823e42c286247a1e35b759f1:cf462950b6c82337d432d4d952ca85e0,1dd4c5d18dcc76ed8b90c25a04259411:2ef9155f386653b20313266c52303483
+#KODIPROP:inputstream.adaptive.license_key=e2518360b56b15653e372390a35202c6:9bd718acc398d54f2d7b6b6a996a2489,933be02811cb09c547d7a0da498db2e6:69064a19b48019f5b17f6f2e669a55b9,3836f517823e42c286247a1e35b759f1:cf462950b6c82337d432d4d952ca85e0
 https://d1iwj24qiokrul.cloudfront.net/live/media/ET_Now/dash/ET_Now.mpd
 #EXTINF:-1 tvg-id="1540082531" tvg-language="English" tvg-name="History TV18 HD" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/3143/1790757733143-h" CATCH-UP-FAILED="null" tvg-chno="956" ch-number="956",History TV18 HD (956)
 #KODIPROP:inputstream=inputstream.adaptive
@@ -261,182 +261,182 @@ https://jcevents.hotstar.com/bpk-tv/JS_HistoryTV18HD/JioHotstar/JS_HistoryTV18HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3d939611fa2e489bb4a7b58d10c10000:1fba40d5aa564f079c8c7e378ccb3019,b6217b097967fa3a348bfaa0d341c27e:8d0dcea8d63e66590ad16c88de1fd52d,c66242d5e059d6b0b887903ff7b8383e:e55c0c227bfa9a890c25057adb94b928
-https://livetv.hotstar.com/mp1/gec-india-1540068791/78782613f6f54c38bf5961e9f066328a/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=9fd3ede2feed80f89b0dd4fc792f38c1:a51fc6790acafc10177a31a43406d9cf,8d0359103d25c1dc44fd8fa926f17918:8daa35cabaaeca0455ecc990ce78efe5,3d939611fa2e489bb4a7b58d10c10000:1fba40d5aa564f079c8c7e378ccb3019
+https://livetv.hotstar.com/mp1/gec-india-1540068791/78782613f6f54c38bf5961e9f066328a/index.mpd?start=2026-11-29T13%3A51%3A17|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540074047" tvg-language="English" tvg-name="Nick HD+" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/470/1783938260470-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="974" ch-number="974",Nick HD+ (974)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=07dc3882bdb85f4db57c483348b70291:29c476a050367b91467ede6e7672c28f,8446d54c24f549ba9c9323836a060000:db25bb59ba41470e82e4728f46781954,71a122c0d585720867fbb1d1db47228e:40b8c913d84bfaa2a7f8be03a74a6521
-https://livetv.hotstar.com/mp1/gec-india-1540074047/22c4e4fc4e8c4a1897019c4c6ad698c2/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=b7ddac78988a8e63673bf6922af4f548:0aa633e54d5efccd603097258466c33e,668b9c9f52f96554b6eac989f3a77d44:719930bb9ec579b6f63be3bf05eaeb3f,8446d54c24f549ba9c9323836a060000:db25bb59ba41470e82e4728f46781954
+https://livetv.hotstar.com/mp1/gec-india-1540074047/22c4e4fc4e8c4a1897019c4c6ad698c2/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540068253" tvg-language="Hindi" tvg-name="Nick" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/6807/1784039246807-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="975" ch-number="975",Nick (975)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b0a76fc24ad548c5b92fb4eebfe90000:f7c8dc574a6e4937ab2c15e8ae2acedb,f1fe68d3591b89503a92328b33a64ca2:17ae9bbdecc1660acd64eac4e5d32345,74284c0662ccee9e5459d0c5c053ac1b:14c646584fd06dcedacc87770dbb2fcb
-https://livetv.hotstar.com/mp2/gec-india-1540068253/6e383b1fb53c42d0a49ed6adfaf41082/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=2a24f413123fce139abf1ce548a43828:9374b6c4f7a782840d54f0b916049f6e,b0a76fc24ad548c5b92fb4eebfe90000:f7c8dc574a6e4937ab2c15e8ae2acedb,72e5dd1c0d037d261966c890cd1c49cd:b4d39c0183698bde6b62ac5b08e7481c
+https://livetv.hotstar.com/mp2/gec-india-1540068253/6e383b1fb53c42d0a49ed6adfaf41082/index.mpd?start=2026-11-29T13%3A51%3A17|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540075053" tvg-language="Hindi" tvg-name="Disney Channel HD" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1540/1785251571540-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="976" ch-number="976",Disney Channel HD (976)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e6b31ccd0a5445b3aef9c40e5a0e0000:5f743841c396447b950d9c2be950dee0,f5a3abb56b66340edcdf1605090b112d:32cbd2429c18e09c8627cb788d41f48c,30734b21d1fcdd127ea972ec2ccc8b54:873f2b36f1e547c8f2f51ec09381de8e
-https://livetv.hotstar.com/mp2/gec-india-1540075053/f9f3720bed4e4ce0b644bfeec74f8fee/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=c3f99ffd36fb2cb7b3229ed898130db8:98253b5151f1718f45d151b8ad000836,7cf300a3e947a7f3ed0de1a279ff6ab2:4bea0469abffa92a09387746d27f68d6,e6b31ccd0a5445b3aef9c40e5a0e0000:5f743841c396447b950d9c2be950dee0
+https://livetv.hotstar.com/mp2/gec-india-1540075053/f9f3720bed4e4ce0b644bfeec74f8fee/index.mpd?start=2026-11-29T13%3A51%3A17|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540075047" tvg-language="Hindi" tvg-name="Super Hungama" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/6961/1785252356961-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="979" ch-number="979",Super Hungama (979)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=68593c55c158c33a4e653faf04685c56:6b14ed9f47a9240d802dfb782491e7f0,151c6d430ec946a88dd41b7dcafb0000:29437c1b7f1d4289a6d4c1fc25d35891,a8efaf03db0165dba1426c85694dd99a:add9b9f984f54d326b02e7e043f036aa
-https://livetv.hotstar.com/mp1/gec-india-1540075047/feca5fc6c1234205b01efe48d12d4c7f/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=151c6d430ec946a88dd41b7dcafb0000:29437c1b7f1d4289a6d4c1fc25d35891,52c9209b0ebd6d0cfb3ec56917d2cf51:6a2e74c7030e7a51ed40764640532520,24792140f0d572f666ff0eaf212e6bd9:b28def1a43213e879cc4257f98ed2a0e
+https://livetv.hotstar.com/mp1/gec-india-1540075047/feca5fc6c1234205b01efe48d12d4c7f/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1260000002" tvg-language="Kannada" tvg-name="Star Suvarna" tvg-logo="https://img10.hotstar.com/image/upload/f_auto tvg-chno="1000" ch-number="1000",q_90,w_1920/sources/r1/cms/prod/7429/567429-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}", Star Suvarna (1000)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=92cf447683571a18074f50ce3c07d4bf:d32249ecb21a0e88c80dbc3c558bcb93,9b87d797feccf251e6a3ac845cc70cf2:cd56a080ca3e6aa649ab251e3a983bc9,786fe347f558460398b9e42e1db50000:d630fb6469c3457e9d7c4bb863e1fef1
-https://livetv.hotstar.com/mp1/gec-india-1540057075/57ae0b6fa2b64281984574d406f9a696/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=786fe347f558460398b9e42e1db50000:d630fb6469c3457e9d7c4bb863e1fef1,27fe87ec3b063577b934bef67bb3592b:2b8de80e4c8ad3097514cead522ba806,77f3ef530ca4c1c2d1f5b0f13474ecb5:f37821a5dd645ec11fa0b3d8ed346642
+https://livetv.hotstar.com/mp1/gec-india-1540057075/57ae0b6fa2b64281984574d406f9a696/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1260000004" tvg-language="Malayalam" tvg-name="Asianet Plus" tvg-logo="https://img10.hotstar.com/image/upload/f_auto tvg-chno="1001" ch-number="1001",q_90,w_1920/sources/r1/cms/prod/7424/567424-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}", Asianet Plus (1001)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5f1a41f1f8c04e209dfcdfff2fdc0000:e0a5f3aa6afe414b902d6b729dd9b11b,ebe9f05d483818f5cdd393be2aee2aeb:991cb5897052158137c3c6d33f215473,32b5b2988b818c158018294538bdb1c2:e2d00be27d378d918b87d2a765ccbccd
-https://livetv.hotstar.com/mp1/gec-india-1540057042/65edc0359d4b49f7a42d06d4dfe8457b/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=5f1a41f1f8c04e209dfcdfff2fdc0000:e0a5f3aa6afe414b902d6b729dd9b11b,265084831a1cdd8c121959c2906ef33b:3b1a1d9df1100e8b13bbaedaf58b5686,a5fbd06e37d96f293c7d823ff25869fe:fbf53e5909219bc958d5a002abf35492
+https://livetv.hotstar.com/mp1/gec-india-1540057042/65edc0359d4b49f7a42d06d4dfe8457b/index.mpd?start=2026-11-29T13%3A51%3A15|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1260000006" tvg-language="Marathi" tvg-name="Star Pravah" tvg-logo="https://img10.hotstar.com/image/upload/f_auto tvg-chno="1002" ch-number="1002",q_90,w_1920/sources/r1/cms/prod/5868/595868-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}", Star Pravah (1002)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8458c5cd4a7373cf2a84524510894f81:bfab15b49b37da7f0c4baf33824ecdd5,9d300f38d30d4829b2e525a037560000:706572c4aac0420f90a778e22116b320,af629e24a265dc6403664bbbfdbb6d10:8097e2fae672749cc8fca4737bc98a58
-https://livetv.hotstar.com/mp2/gec-india-1540057063/03a27d0f3ce347f0a3b4af1f6e62d4cc/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=9d300f38d30d4829b2e525a037560000:706572c4aac0420f90a778e22116b320,acbc2a5d33fdb2db17b62f99d9e6dcad:31d0bc85c82a8f76ecd3cb93687f44cc,e40bdcce9868c9c063d87073d514f044:b2ab0ad5e5448c8c9bad3f6cee402c11
+https://livetv.hotstar.com/mp2/gec-india-1540057063/03a27d0f3ce347f0a3b4af1f6e62d4cc/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1260000008" tvg-language="Telugu" tvg-name="Star Maa Movies" tvg-logo="https://img10.hotstar.com/image/upload/f_auto tvg-chno="1003" ch-number="1003",q_90,w_1920/sources/r1/cms/prod/7421/567421-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}", Star Maa Movies (1003)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa3c94ed2623b77ca34b1b0d35265d9f:940d8be26369569fbb1df838e60eb1c5,18b7ece05d094614a3839978b9330000:267ba7674fbd4076bbf797eaa1dd16d0,27bc017d4d13f95613a8c6cf4faa11df:14c5e0dca6947f9866403ff2ad3e7f7c
-https://livetv.hotstar.com/mp1/gec-india-1540057036/9b002b1b2a3748b7a80a8512aef0bb8d/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=18b7ece05d094614a3839978b9330000:267ba7674fbd4076bbf797eaa1dd16d0,7532695ccc92c8c213b1500372e61c56:933ae42883d0af330de1644e01eb0517,06c77cf7a9b8e215286a01c5a861a0a3:d7f12a5c50b894c840d09c8e42d8ae15
+https://livetv.hotstar.com/mp1/gec-india-1540057036/9b002b1b2a3748b7a80a8512aef0bb8d/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1260000012" tvg-language="Malayalam" tvg-name="Asianet" tvg-logo="https://img10.hotstar.com/image/upload/f_auto tvg-chno="1004" ch-number="1004",q_90,w_1920/sources/r1/cms/prod/7420/567420-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}", Asianet (1004)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a24c2d99cffdf07ed4c64e231061aec1:aee3c7a7747d6b8f6495f0f059bdeecc,1d46eb0793cd3764cbbd08cb12b303eb:dcc233c1d8c7fcabd581ce15a97e773f,1dd2d0a48be14cc3a9666d861dd60000:24e889ab81444af0bceb8f8b9a530b18
-https://livetv.hotstar.com/mp2/gec-india-1540057084/6569043a1d874fb49fc2cf2f273fe097/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=a3d9fe322ed63640f09db647bd5c6e94:ccf4ffcd1496f4a94f9da186588ef5e3,1dd2d0a48be14cc3a9666d861dd60000:24e889ab81444af0bceb8f8b9a530b18,200543539d471ecba8cb64798e374548:b421f4e94cef5c6ebe50f4b4ad1dd80f
+https://livetv.hotstar.com/mp2/gec-india-1540057084/6569043a1d874fb49fc2cf2f273fe097/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1260000014" tvg-language="Bengali" tvg-name="Star Jalsha" tvg-logo="https://img10.hotstar.com/image/upload/f_auto tvg-chno="1005" ch-number="1005",q_90,w_1920/sources/r1/cms/prod/7419/567419-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}", Star Jalsha (1005)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9401e9c4bd3f2de133b2881005874f82:f34e9f10f4657fac156ca7174924d346,4acea388f35dcc3c324dc3b3afa1a837:cad287c265a8331ae891689ee154dc33,94b8e23444db4af3b81dc2840c930000:d7c43050ca6d4e1ab3a296c91a4bb38e
-https://livetv.hotstar.com/mp1/gec-india-1540057072/61b6b96b069d42f9821b6ed85b51388e/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=fd50a472115f203803727bcc807dcd6e:94078c07595cb42bbdfed6218044abc1,94b8e23444db4af3b81dc2840c930000:d7c43050ca6d4e1ab3a296c91a4bb38e,0d2e6e2a9835f13d1d7bdb6fb8976e13:b1fbc47f616eb0d3fb9d98e0e3b00a09
+https://livetv.hotstar.com/mp1/gec-india-1540057072/61b6b96b069d42f9821b6ed85b51388e/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1260000016" tvg-language="Telugu" tvg-name="Star Maa" tvg-logo="https://img10.hotstar.com/image/upload/f_auto tvg-chno="1006" ch-number="1006",q_90,w_1920/sources/r1/cms/prod/7418/567418-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}", Star Maa (1006)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b13dd22b45644e798457508fcdf70000:2c965c36ef5242f68a878952f993a591,cbfdb210d240d00a955952a3d7768a08:09fc928cbf53e979443b2fc025d3cb3f,a9631d2a4db7d4757f503a13522bcdd8:fce8a27382b5b788a40c995225018ead
-https://livetv.hotstar.com/mp2/gec-india-1540057087/136d113eec07474e8836d7dc3dd0533b/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=4a32ddaf5b3806a999f6b0a8fe2791e2:7f24f07b29df6b23af168a5a3a777fc5,76f5d159b73747ee93d77d751eff5ed2:2ebc4b4a72bf1f503f0f572887106bde,b13dd22b45644e798457508fcdf70000:2c965c36ef5242f68a878952f993a591
+https://livetv.hotstar.com/mp2/gec-india-1540057087/136d113eec07474e8836d7dc3dd0533b/index.mpd?start=2026-11-29T13%3A51%3A15|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1260000017" tvg-language="Hindi" tvg-name="Star Plus" tvg-logo="https://img10.hotstar.com/image/upload/f_auto tvg-chno="1007" ch-number="1007",q_90,w_1920/sources/r1/cms/prod/7415/567415-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}", Star Plus (1007)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=132fdeb41e06e6ec0e616362c0faa961:6887ef13dae5bb52bfd50e00be2f20ff,94db4485afe7bb68f92c255f9680709d:db1924e5e9889fc1b1b1a87d6f335bcd,17a6e6ef02f74d9bbce4640371d40000:7a89315d2ec84875901dce2d3044556c
-https://livetv.hotstar.com/mp1/gec-india-1540057045/a73567ab8abd4680bc8206dd0c625cb0/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=222b4db1f81eada1a59677d56adc0059:d7115457b363c8428f792c937b0a2ff5,2d02bf6e8d4688331ada229ca2c8beb9:4e2d892d2afcc47fb90317068cbe4aa6,17a6e6ef02f74d9bbce4640371d40000:7a89315d2ec84875901dce2d3044556c
+https://livetv.hotstar.com/mp1/gec-india-1540057045/a73567ab8abd4680bc8206dd0c625cb0/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1260000018" tvg-language="Tamil" tvg-name="Star Vijay" tvg-logo="https://img10.hotstar.com/image/upload/f_auto tvg-chno="1008" ch-number="1008",q_90,w_1920/sources/r1/cms/prod/7409/567409-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}", Star Vijay (1008)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5302b94c671afadfc0c53c6f2d9d949a:052d139b4415c31275bb6286590ae71b,fc09554b576aa612ea941c15220acf00:2645df914a96e4385f888e41178f0d73,652811d06b3545a3a1f20c1b03700000:d3db194166ee44b3b5c9c719aa9cdd63
-https://livetv.hotstar.com/mp1/gec-india-1540057060/15ef978ea9f449a2a8c97f7c05e618c5/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=92ef5311540ef61f13dab85db94640fb:b64d3e4405e2f4636553fb6b0c21dca7,245971479877df517c2e58d96905a8e6:53020d42ad2e31908cd8f4c43cc5b744,652811d06b3545a3a1f20c1b03700000:d3db194166ee44b3b5c9c719aa9cdd63
+https://livetv.hotstar.com/mp1/gec-india-1540057060/15ef978ea9f449a2a8c97f7c05e618c5/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1260000019" tvg-language="Telugu" tvg-name="Star Maa Gold" tvg-logo="https://img10.hotstar.com/image/upload/f_auto tvg-chno="1009" ch-number="1009",q_90,w_1920/sources/r1/cms/prod/7408/567408-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}", Star Maa Gold (1009)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c9b3dbffb58e7e1d8f2b7e40695c6642:868768f732d61dd254aee66251752e55,60b34f657af931c58aeb0a9e0b847e3f:d778c11b8a99c89b0daa731643c215e0,ab4cba34a7084eddbd6edf6a16460000:fd1cb8f19b2e42838d4ace714427ec76
-https://livetv.hotstar.com/mp1/gec-india-1540057033/9680ef02a23e4d05a7d6afab10805ec4/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=a3cacd1bbecaabe29b5e94dec4ff6d31:26e131fcb463d217bfd03a034f606027,ab4cba34a7084eddbd6edf6a16460000:fd1cb8f19b2e42838d4ace714427ec76,07ba566e4520e2830da9524583ec5bac:43d0722d8de76a0fbbe6b81185a3c7d3
+https://livetv.hotstar.com/mp1/gec-india-1540057033/9680ef02a23e4d05a7d6afab10805ec4/index.mpd?start=2026-11-29T13%3A51%3A15|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1260000020" tvg-language="Hindi" tvg-name="Star Utsav" tvg-logo="https://img10.hotstar.com/image/upload/f_auto tvg-chno="1010" ch-number="1010",q_90,w_1920/sources/r1/cms/prod/7407/567407-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}", Star Utsav (1010)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=80d815dd728a2873fb4e92a542c9a95e:5f6ea15185133e0b6d96106051d20349,a9e43cbfd689c65da143ae904941f695:4212929e69dcb405145f2dab682b55cc,88f55cce9ba94df6b009f2433ef90000:6f33ae9e6fa24f95b82e538563b1cbaf
-https://livetv.hotstar.com/mp1/gec-india-1540057078/6a9d9dbd5cd84dd3ba89856288c589b3/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=88f55cce9ba94df6b009f2433ef90000:6f33ae9e6fa24f95b82e538563b1cbaf,a50792a37d3a220f28dc4cc344557f1d:0320d9baf55774591dadbe939d212cc0,b9505bc8b9556387f814582e021f5760:b275f4ff93d30ce65254197f09e8a15a
+https://livetv.hotstar.com/mp1/gec-india-1540057078/6a9d9dbd5cd84dd3ba89856288c589b3/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1260000024" tvg-language="English" tvg-name="Star Sports Select 2 HD" tvg-logo="https://img10.hotstar.com/image/upload/f_auto tvg-chno="1011" ch-number="1011",q_90,w_1920/sources/r1/cms/prod/7437/567437-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}", Star Sports Select 2 HD (1011)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2effd2e98f95492cb7418857bf610000:f0e42f1c91fb4b59bf6684cb4478d82e,554edc66707a71964d31f30b09438b78:fcf33f39bb27a86522418e963710b099,19850558acd4b3afd5cbaa904b9ed834:f45a33f8b78bb9bd237b99fab149595a
-https://livetv.hotstar.com/mp1/gec-india-1540065794/e2408fbafb9d4a5ab23775b69e5737d7/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=3a76188ebcc6a6c30cad6fb18f3af766:6cc0400ac22880937894ef0e3677d173,2effd2e98f95492cb7418857bf610000:f0e42f1c91fb4b59bf6684cb4478d82e,98a3ff666bb33880d8a204199cbee3fe:41f608918b08658ffe0d4fa8b7a7b8e0
+https://livetv.hotstar.com/mp1/gec-india-1540065794/e2408fbafb9d4a5ab23775b69e5737d7/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1260000025" tvg-language="Hindi" tvg-name="Star Sports 1 Hindi" tvg-logo="https://img10.hotstar.com/image/upload/f_auto tvg-chno="1012" ch-number="1012",q_90,w_1920/sources/r1/cms/prod/7433/567433-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}", Star Sports 1 Hindi (1012)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=81872faa1d6b45fa9045cdeb2e310000:9b88168e61274587a471962c46b94675,7aeefcbaa52102ad4c197bc499f5a4d6:733c7a876c9392fe3815ac1185e4a231,23ea5fc0e9648f0eca1d70fa1b06ba3e:7c05ebc3b3da5f803b4b2a7b4c7614e1
-https://livetv.hotstar.com/mp1/gec-india-1540065788/fa6a4f0005ef4f90ab24484d165b0aaf/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=81872faa1d6b45fa9045cdeb2e310000:9b88168e61274587a471962c46b94675,edb9c0af3f9522d65904f29cab1b00fb:6e17941e08646d58afc680b1f9de661c,781ec6d4c365ea5a2b540c4c3cdcf384:0386c45935d1e83119dbfcef33c1413e
+https://livetv.hotstar.com/mp1/gec-india-1540065788/fa6a4f0005ef4f90ab24484d165b0aaf/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1260000031" tvg-language="Hindi" tvg-name="Star Bharat" tvg-logo="https://img10.hotstar.com/image/upload/f_auto tvg-chno="1013" ch-number="1013",q_90,w_1920/sources/r1/cms/prod/7406/567406-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}", Star Bharat (1013)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b5ffd6d7a02adbb8452523c15b8a18aa:07dbc4b107de229c74a6c924132e0088,25516776db91ca84ed4c4590007cc4e4:d01074d564c0f41bd29d82f1662ef578,4271050207424ba8b3e65c602d7e0000:8fdd910f634b40fdb5bfde551e08fd6c
-https://livetv.hotstar.com/mp2/gec-india-1540057051/aa1fac3acfc244b4bbed73575a4a42da/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=351ffd3568f6a47b080e86ac23fafe89:70c06b402f314ffa1dc26d7ee01766e7,7e266e2a3886cf8a8ff6c4aefcf38c98:b52804794c277ba551c63274e40c29ed,4271050207424ba8b3e65c602d7e0000:8fdd910f634b40fdb5bfde551e08fd6c
+https://livetv.hotstar.com/mp2/gec-india-1540057051/aa1fac3acfc244b4bbed73575a4a42da/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1260000033" tvg-language="English" tvg-name="Star Sports 2" tvg-logo="https://img10.hotstar.com/image/upload/f_auto tvg-chno="1014" ch-number="1014",q_90,w_1920/sources/r1/cms/prod/7432/567432-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}", Star Sports 2 (1014)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1cdc2439b0285f0f08ecc7fca57e01f3:90af16ac8959586ed9e6f382282060d6,1509902c3838d594edb79404f5a2fc2e:0bd4f382832032c8927bdad0b15b800b,9dacc80134404c34ba184022c28d0000:982183fb4d9449c995859b7cff512092
-https://livetv.hotstar.com/mp2/gec-india-1540065785/a00717b1324f45eb814eec9e48a12db8/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=d521fe1d696744057ffc3b65a5673c2a:f539fcb1cfaac2d96500f7a11393da58,6f83a66f761559f2dabed3a6d0cfa762:0898fdb6be5f8cc3d59d04b592708cbf,9dacc80134404c34ba184022c28d0000:982183fb4d9449c995859b7cff512092
+https://livetv.hotstar.com/mp2/gec-india-1540065785/a00717b1324f45eb814eec9e48a12db8/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1260000034" tvg-language="English" tvg-name="Star Sports Select HD1" tvg-logo="https://img10.hotstar.com/image/upload/f_auto tvg-chno="1015" ch-number="1015",q_90,w_1920/sources/r1/cms/prod/7435/567435-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}", Star Sports Select HD1 (1015)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=dd6bd550eef84e1193175885bb24bd1d:78c9155059688ea739c8ce845ac3b830,2aba87a0daaae4c93b5b8a3eb83180fb:351d58e04e49249b2bb881e5876e3fcc,1f64a24b3950468497390155c4880000:68f788aced6c4ecb89108f22fe9ee087
-https://livetv.hotstar.com/mp2/gec-india-1540065791/8bb5cd7a8e274186977473a6771d9352/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=e45040141c0ef0fed7c3a420693beb26:3d7d0c8c0c047fe8cbb5300706f972ce,d504efc94cc2649d58083dc8ebca050b:c752bb414ca12b8778c6fa3f7b9229b6,1f64a24b3950468497390155c4880000:68f788aced6c4ecb89108f22fe9ee087
+https://livetv.hotstar.com/mp2/gec-india-1540065791/8bb5cd7a8e274186977473a6771d9352/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1260000035" tvg-language="English" tvg-name="Star Sports 1" tvg-logo="https://img10.hotstar.com/image/upload/f_auto tvg-chno="1016" ch-number="1016",q_90,w_1920/sources/r1/cms/prod/7430/567430-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}", Star Sports 1 (1016)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=79718303342f7b614aa0b1881c8f4fda:19c901953f75ae714afe9f5cfa099e9e,8f76973feb624cb3279f0c75d877ff76:2002ed093e0cb1a137390683927816eb,b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f
-https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=66834b7520e745c014c8c19e740bcbc3:224d3674e9ce23fc0c2cd9f8f0cdc256,ecca044a37593365ede6998cd120dc0d:09f12b5c70a811fa3f837a7a293d0c4f,b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f
+https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1260000039" tvg-language="Bengali" tvg-name="Star Jalsha Movies" tvg-logo="https://img10.hotstar.com/image/upload/f_auto tvg-chno="1017" ch-number="1017",q_90,w_1920/sources/r1/cms/prod/7404/567404-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}", Star Jalsha Movies (1017)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7404a75bff71fe935b9ba36be46dc160:3ac115ec8fe129e8b793a46acbb0ca5f,5607044db1b2d176df950409cd144ef2:713f186230376e0644b332fa727dfed4,a515368ea6bc4d76a1aebc22f4660000:e46451b6cdae433ab6e719f39dcc449e
-https://livetv.hotstar.com/mp2/gec-india-1540057027/39127b380adb405e8de434e10e20c3a6/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=271d33a901f6b18e4b28587b3c021ba9:4b5e102caf0e39bdfa1f9a38a344a152,a515368ea6bc4d76a1aebc22f4660000:e46451b6cdae433ab6e719f39dcc449e,89cfbc87461c8ff9809bdd27190d84bc:737735375b0ed9529593c227619a39b9
+https://livetv.hotstar.com/mp2/gec-india-1540057027/39127b380adb405e8de434e10e20c3a6/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1260000040" tvg-language="Hindi" tvg-name="Star Gold" tvg-logo="https://img10.hotstar.com/image/upload/f_auto tvg-chno="1018" ch-number="1018",q_90,w_1920/sources/r1/cms/prod/7403/567403-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}", Star Gold (1018)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c3c8fd55071348e9992be759ceab0000:b894ad9ee2ad483fb2a5b71db0434bfc,98f55472abaf82ca787a7e7e89c8c1d6:0e5c82df074f749696395f0486a51913,d9e927cef0cfa3430442084aafd678da:f93795a36c326366d2c0fc430fd3ca43
-https://livetv.hotstar.com/mp2/gec-india-1540057030/0bbcb34798fd454a81c3502fb652911e/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=d4d01c6ae74ec393dc9811649fe1ec9f:eb6346ab7a6c3f40fb4ecbf4529e5a1b,9e0218cb10b7d923038d8b2d444f3062:03729ad0b4e91d753e7789dbb94c5e7b,c3c8fd55071348e9992be759ceab0000:b894ad9ee2ad483fb2a5b71db0434bfc
+https://livetv.hotstar.com/mp2/gec-india-1540057030/0bbcb34798fd454a81c3502fb652911e/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1260000042" tvg-language="Malayalam" tvg-name="Asianet Movies" tvg-logo="https://img10.hotstar.com/image/upload/f_auto tvg-chno="1019" ch-number="1019",q_90,w_1920/sources/r1/cms/prod/7400/567400-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}", Asianet Movies (1019)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=53e552bf422a4feeb017e38ba43e0000:9cf91549836b4ce98e9d8137591dd38e,854df2978f89debe46cc28a00b5aaea6:45eae11d204e34598acc95efbdca08a5,728878da70221106bb622a2e96ad49c1:dcf18fcc5e2659f7798bb04575cd6184
-https://livetv.hotstar.com/mp1/gec-india-1540057039/96454b89b9cd49df822108b6975a1a60/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=4fbc18ea015795fadcd08960b9333b72:08a71cea32454eb69121b094c52d89dc,53e552bf422a4feeb017e38ba43e0000:9cf91549836b4ce98e9d8137591dd38e,139404c35fae66b0efee146371c91e50:67f0e7063d67a8b7c94842020f6b936e
+https://livetv.hotstar.com/mp1/gec-india-1540057039/96454b89b9cd49df822108b6975a1a60/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1260000043" tvg-language="Kannada" tvg-name="Star Suvarna Plus" tvg-logo="https://img10.hotstar.com/image/upload/f_auto tvg-chno="1020" ch-number="1020",q_90,w_1920/sources/r1/cms/prod/7399/567399-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}", Star Suvarna Plus (1020)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=da50037ba9189b7c5c5e99b6c4c3afab:48202cb1ee51d6f4f71843794d1ed079,ffcedf61e9544d1da7db98277a290000:cea7c92c93f04c6daaf31e2fda5e6809,e98f06d0e0ddd0fe2e3ebe55e8fa7a45:a136251c17b8f7c5c62663caa4107170
-https://livetv.hotstar.com/mp2/gec-india-1540057081/5c13f17d142c4963a1c7bd54fcd421d5/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=3c3406ffc03d9ce89f0b57500123ae23:e1b958e4b1272d4e3e6e521eb8a373ae,60b1630332ef0eaf0d36f63570d91a7e:ef2ed9753c1a66c912a633e58bd88c25,ffcedf61e9544d1da7db98277a290000:cea7c92c93f04c6daaf31e2fda5e6809
+https://livetv.hotstar.com/mp2/gec-india-1540057081/5c13f17d142c4963a1c7bd54fcd421d5/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540068250" tvg-language="English" tvg-name="Star Sports 2" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7957/1783000567957-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="1021" ch-number="1021",Star Sports 2 (1021)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3b4a97adfe615cf7179cb8212a577ca2:52b28c67ad01baffb2128fb6ed32b6fc,14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1,60beb06b8ce3b2e99b070049982c2556:f6758984b81644ee94eac9e7e71203e4
-https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1,f37e39cf19a835453934bfad4e1fa1c4:adc84e302014aede66843c99a0591fca,141ff90fe8e3ce50bf28e35dc06d469e:85ce04ede7eee0d895b409c59e4005c8
+https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540068334" tvg-language="Tamil" tvg-name="Star Sports 1 Tamil" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/6839/1782284756839-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="1022" ch-number="1022",Star Sports 1 Tamil (1022)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf,1545527603383a41e3498e96175c53f9:dabea4952dc88e1c9448d0bc6e39c8e7,6e7afba992ccde19c19e519c1bc7aafa:980cc996b7f95313aef7c6897ef11da3
-https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=b29ddc9eeff9ce9376fb74f689d5450d:bb08262788367b8a0988e09cc89823ed,4614720af1128756cd834c8a9cdd7fb7:f32bc1135a83b212ea7dfc3b889f53ba,01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf
+https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540075050" tvg-language="English" tvg-name="Nat Geo Wild" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/5075/1785250005075-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="1023" ch-number="1023",Nat Geo Wild (1023)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4e8413145f93222ee3fe12fc4d5ff5d2:63cc0cdc64666c8b3d2a5c3821ec35f3,0f4f997a5f3846ec96fcceace11f0000:2a797cb86086466ebdb11f0fa9e7d701,26a571f4dd657c1cc683f18785bb0590:86c8cbee388cdb22e7109f231db90be5
-https://livetv.hotstar.com/mp2/gec-india-1540075050/4249b1f5294741fe9b93bb703122f7b3/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=0fd71aef7a43d177f1b52493fea3709e:4bc7d4a0aafb9932659dafd77f92bf6e,64f296d0a4b503547d5207d364f57aad:397604f0672cd679dee896860e53440a,0f4f997a5f3846ec96fcceace11f0000:2a797cb86086466ebdb11f0fa9e7d701
+https://livetv.hotstar.com/mp2/gec-india-1540075050/4249b1f5294741fe9b93bb703122f7b3/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540075730" tvg-language="English" tvg-name="National Geographic" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/3329/1786019023329-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="1024" ch-number="1024",National Geographic (1024)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=63f7479a58ff4a11b914c73ee8ed0000:1f605aa9695f4b8b8fee9172c0fc6f2d,16aa55c14b186a3b41738ddded829880:1df50e805c6be1b6a6a4e29a41d4fb7f,e1183d1f5d82a2c70b8f37e93de4ed7c:42a5df94ba473fe8439deec8b06d3db0
-https://livetv.hotstar.com/mp2/gec-india-1540075730/d4acfd4b06c24abe9dfad81671da1582/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=63f7479a58ff4a11b914c73ee8ed0000:1f605aa9695f4b8b8fee9172c0fc6f2d,61e7fbe0a5f588eae07bb303a346666b:c35f7105b01f5a06182c6533efbe8128,9ed9689e7b169db6663ff30f4b1cdf01:98f76886235627792eeec6dd49622650
+https://livetv.hotstar.com/mp2/gec-india-1540075730/d4acfd4b06c24abe9dfad81671da1582/index.mpd?start=2026-11-29T13%3A51%3A17|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="3694429" tvg-language="Hindi" tvg-name="Colors HD" tvg-logo="https://v3img.voot.com/resizeMedium tvg-chno="1025" ch-number="1025",w_1090,h_613/v3Storage/assets/colors---16x9-1714557869344.jpg" CATCH-UP-FAILED="null", Colors HD (1025)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -589,73 +589,73 @@ https://livetv.hotstar.com/out/v1/llg-tv-mum/1540074041_tamil_d9a18e9d/gec-india
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=91d997aae2b7d1a2091aa09edc7aa53e:66b785b42c3473d16095828b91049b42,d1c97972b8424f2474ce94336a87d76a:3862e26b71867bdd355a8720c70a23f5,00000000000000000000000000000000:00000000000000000000000000000000
+#KODIPROP:inputstream.adaptive.license_key=811856a1cdeb0da6826a2cdb7263b5ce:7dbc47fe6ae7212aaa39f43a6d020b6f,00000000000000000000000000000000:00000000000000000000000000000000,caff8a37931d5abed3a17e69fb5318df:4a87501fc85b28f3caeef2335062b94b
 https://d1iwj24qiokrul.cloudfront.net/live/media/9X_Jalwa/dash_fta/9X_Jalwa.mpd
 #EXTINF:-1 tvg-id="HE_F_11424" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/18981b21fabf41f9832523ad441963f8/version/0" tvg-chno="1070" ch-number="1070",9XM (1070)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=01a553112bfc66e82c12ba5fcd98082b:f545abfa3c1a8eca89c5aa879712a049,faa1174066e2e186625a4d34901f265d:d691dd4c7dab3baea22dfbb2ea631d6a,00000000000000000000000000000000:00000000000000000000000000000000
+#KODIPROP:inputstream.adaptive.license_key=efa3e940a593ed794a00054102ee6c2d:9bb4d6de66fd7e7f93aa3d8a8f400a2b,00000000000000000000000000000000:00000000000000000000000000000000,173f9b8ac88e03d2de9abb102ad741d4:05cc1ec6b4c3cfcff7a5292dcb291455
 https://d1iwj24qiokrul.cloudfront.net/live/media/9XM/dash_fta/9XM.mpd
 #EXTINF:-1 tvg-id="HE_F_10007" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9ac9516189654175bffc220b723e928d/version/0" tvg-chno="1071" ch-number="1071",DD Bharti (1071)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=00000000000000000000000000000000:00000000000000000000000000000000,3e58d6a9d3399b61c0bc7ff15674bdff:fbc88d54f6483114ea7e80fc2e9d727e,e99d2d71e39ccde2e23699db264078a9:04ab6ec8b93b80d6d5437cac61703aa1
+#KODIPROP:inputstream.adaptive.license_key=50e7964d1ccbf8b7560897a4d2d18425:eb5f418b665681bff0dd1ccbebc9f4f9,00000000000000000000000000000000:00000000000000000000000000000000,34186569778b59a0a3533689b1899a97:7d1fc4dad6f9e6d140e46ce3e5129317
 https://d1iwj24qiokrul.cloudfront.net/live/media/DD_Bharti/dash_fta/DD_Bharti.mpd
 #EXTINF:-1 tvg-id="HE_F_10010" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/28b8bef7e39548d0ab6ab86d4bbb5e88/version/0" tvg-chno="1072" ch-number="1072",DD National (1072)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=79266111a0697b98fae979eba6213551:312b13a26eb7a5cb088155a885d6a3c5,00000000000000000000000000000000:00000000000000000000000000000000,d2c5cdf53b512e1404e9a53856c56067:681c0b4a6e77ae8e3936d7882d3a31ce
+#KODIPROP:inputstream.adaptive.license_key=b01665afa876989d0966c991011290b3:53c40d0631cacbcfc486e0b89b7da76c,4b850d26fb95981da804965c34af31fc:b0d0a7a13e4368043f215082121e1587,00000000000000000000000000000000:00000000000000000000000000000000
 https://d1iwj24qiokrul.cloudfront.net/live/media/DD_National/dash_fta/DD_National.mpd
 #EXTINF:-1 tvg-id="HE_F_11822" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9bc111a3d6f04e5bad9483462ed48e28/version/0" tvg-chno="1073" ch-number="1073",Music India (1073)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8f8efda5f1c4885e74ffaf90de0af2fa:e69d4621c62909aa1fe7f89cc34d93f5,45d88928a897bfb1846a8c0126e0877f:54d7a90260f94f5e43bb4fc0872c6166,00000000000000000000000000000000:00000000000000000000000000000000
+#KODIPROP:inputstream.adaptive.license_key=87eaa0301fc9177f65b7ee7bc8618532:9fdd1d0ba134c5a128c22ec4be056127,00000000000000000000000000000000:00000000000000000000000000000000,be814b03d1132e38b02ffdf889b2fdf1:8fb064523dca14c64e6fe90d95fa9eee
 https://d1iwj24qiokrul.cloudfront.net/live/media/Music_India/dash_fta/Music_India.mpd
 #EXTINF:-1 tvg-id="HE_F_11423" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9c50bb3d0a9341a1a631f1423591afef/version/0" tvg-chno="1074" ch-number="1074",News Nation (1074)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5dbacde130add7a75d0bf2a4b4cab7b7:06dde09e9b34eab757a546cc8f1447ff,d31dd2f2712d7617f8f434146f7d8751:0988f90160dfc3ddb4b148e515ee14c5,00000000000000000000000000000000:00000000000000000000000000000000
+#KODIPROP:inputstream.adaptive.license_key=4fc46b82e18cec78d69f96dd8109b270:2d249df47df837710ef4be753d15a3e8,77f985b14f2edf7ba8251ee813af2084:5991caa0532e5a1539c992173a2b01aa,00000000000000000000000000000000:00000000000000000000000000000000
 https://d1iwj24qiokrul.cloudfront.net/live/media/News_Nation/dash_fta/News_Nation.mpd
 #EXTINF:-1 tvg-id="HE_F_11113" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/ca626f335d7647178e790a05cf1c9ffa/version/0" tvg-chno="1075" ch-number="1075",Sansad TV 1 (1075)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5f965af7233cf8f8ff79c43a55b58731:cf8f9cd9fdf38bbe9dc885873b4f8901,00000000000000000000000000000000:00000000000000000000000000000000,8371bcf40c75055687c4083cb0a560ac:f89b8bc8f684be05df43a3aef7767175
+#KODIPROP:inputstream.adaptive.license_key=00000000000000000000000000000000:00000000000000000000000000000000,63ad7319e091394672819f9d4bb8db0d:c124ca6ddbdeff6e5d1cb3c2f8f9ecb4,d91a285d15237445dbedc9caeaff0e72:8782fd4ae74eec00cdea805211be9c8a
 https://d1iwj24qiokrul.cloudfront.net/live/media/Sansad_TV_HD/dash_fta/Sansad_TV_HD.mpd
 #EXTINF:-1 tvg-id="HE_E_11622" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/4250427f57894b2c904cdd96bbd418ac/version/0" tvg-chno="1076" ch-number="1076",Zee 24 GHANTA (1076)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8d96d7540c654ba0a45d97446292ec95:5b86e3baed24e6f3272400311847b34f,b6b8cef5b85906073cfb85053d67e037:65bfffa7cb6ff132f756242167b18534,c837a0cac1f8c4bb667753b057879039:6c4f4afe6ce9ff481cedddf55d738446
+#KODIPROP:inputstream.adaptive.license_key=d8e51557c6b58479c463b4ffca5cd226:7ce8200ddd2dc8a7bc524dbde450e77e,b7f2b0b691e2a4bc5c08ba1fc0842238:53a8e6e5827ed2872a198b6b0fb55944,8d96d7540c654ba0a45d97446292ec95:5b86e3baed24e6f3272400311847b34f
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Twenty_Four_Ghanta/dash/Zee_Twenty_Four_Ghanta.mpd
 #EXTINF:-1 tvg-id="HE_E_11623" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/34108078d7874122b00072cb48a6968a/version/0" tvg-chno="1078" ch-number="1078",Zee Action (1078)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=08d540f91241be3d564a8b68390dd89a:57c73622ce69cd539705fd129dd8c3a4,031187b44418984f55a2d15e092e1b98:fee9529c1e4572847f422f427a8c02c4,e3822a9690b04a43b99a6d6efe9291df:da3bc6b60cccdfb4bae89999bd19c364
+#KODIPROP:inputstream.adaptive.license_key=6d668dda238189b528b589a35a4d7ef1:db3b9e6719d497b35734e92ba3bf450b,e3822a9690b04a43b99a6d6efe9291df:da3bc6b60cccdfb4bae89999bd19c364,3c5aafa8e3340e8a141e8cf64618bffe:310aea11952086deac45b3f14d59ef34
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Action/dash/Zee_Action.mpd
 #EXTINF:-1 tvg-id="HE_E_11726" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/fa440859759342b48006f01bf79df2b6/version/0" tvg-chno="1080" ch-number="1080",Zee Anmol (1080)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=87433d1f05a1418985e7cabe5397db09:bfcce0a4bdcc6e9375d04da9c4ba12a2,f63740c2bfaee8ff8f5a30e2410a59fe:437cba78fb0c10708b649c6569edcbee,142615955bf9e8e8a757de01e9892b6e:8ef8b489d8327fecf27952b96c1f31b8
+#KODIPROP:inputstream.adaptive.license_key=93b5cc7b42e1005b288cc5828aefb79c:b5603bb6c8820c9939fe82c72f07726e,ee74efae78d4217bb98e59e0e1ee1d8c:ebb95a125b57be0746e98458b4833381,87433d1f05a1418985e7cabe5397db09:bfcce0a4bdcc6e9375d04da9c4ba12a2
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Anmol/dash/Zee_Anmol.mpd
 #EXTINF:-1 tvg-id="HE_E_11524" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/b9a50d8fab3541af81681eb6bd385eaf/version/0" tvg-chno="1081" ch-number="1081",Zee Anmol Cinema (1081)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1da36fd752b1e17716948fd1369cbca3:a1dc6247f8bd75679878d00d49ca7041,1ec19f482ec34c624c4d98e75dfd4911:b2a493917d72e097b4ef9a8e875f5060,d5b6b4b86dbb4059bb7d8c50ad3e5a6d:b13a5c78fb09e6f3db2bd81cd296b83d
+#KODIPROP:inputstream.adaptive.license_key=48f45b3e5b52b169efcd2a3c41d31841:c51b36f88de24f1b6e4de5ea1f42de3e,d5b6b4b86dbb4059bb7d8c50ad3e5a6d:b13a5c78fb09e6f3db2bd81cd296b83d,66d7b93fb07362536ae57e28a76b26d2:04595702225b9d17d64a1b017e9fad9c
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Anmol_Cinema/dash/Zee_Anmol_Cinema.mpd
 #EXTINF:-1 tvg-id="HE_E_11727" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/097a839840ae4dd3acde3233b9a05a78/version/0" tvg-chno="1082" ch-number="1082",Zee Biskope (1082)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a55e71b32f89b6efee1529c775ad0e09:09975639524a2ef2247aaf9b21198e82,424bbfbf16a943549474d6da8d697944:f1ba4cde69c0348fb1079c1c47930bce,4db7d09f8e44a5aa13fa0ef4dd449eff:0af008c40ba03bd04357ec8c8266ece3
+#KODIPROP:inputstream.adaptive.license_key=62005a5efbceadb9732261692c0b9fc5:92380740e7791aa37ec5d1ce29f15cbc,424bbfbf16a943549474d6da8d697944:f1ba4cde69c0348fb1079c1c47930bce,66ccb75c5d605172477fb4be2a5340e1:8fc5a3508ec9606936ecf66a6384b9c9
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Biskope/dash/Zee_Biskope.mpd
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo9cZGt3VJujNhF5G4hLRy4LMC6LVznt8J_xVguOvDzw&s=10" group-title="Live events" tvg-chno="1084" ch-number="1084", (1084)
 #KODIPROP:inputstream=inputstream.adaptive
@@ -675,61 +675,31 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Biskope/dash/Zee_Biskope.mp
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
 
-#EXTINF:-1 tvg-id="1090557402_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" tvg-chno="1088" ch-number="1088",Sony: India vs New Zealand [ENG] (1088)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=null:null
-https://liveakmt-p-md.slivcdn.com/hls/live/2119931/cricodi_2911/ENG/master.m3u8?hdnea=exp=1796038541~acl=/*~id=95355461964476890013122592696175~hmac=e73a868d4d5f98d4c8aa41f67780633059369bc170c67b2fe4ef14241f6b46e0
-#EXTINF:-1 tvg-id="1090557402_HIN" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" tvg-chno="1089" ch-number="1089",Sony: India vs New Zealand [HIN] (1089)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=null:null
-https://liveakmt-p-md.slivcdn.com/hls/live/2119921/cricodi_2911/HIN/master.m3u8?hdnea=exp=1796038541~acl=/*~id=95355461964476890013122592696175~hmac=e73a868d4d5f98d4c8aa41f67780633059369bc170c67b2fe4ef14241f6b46e0
-#EXTINF:-1 tvg-id="1090557402_TAM" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" tvg-chno="1090" ch-number="1090",Sony: India vs New Zealand [TAM] (1090)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=null:null
-https://liveakmt-p-md.slivcdn.com/hls/live/2119931/cricodi_2911/ENG/master.m3u8?hdnea=exp=1796038541~acl=/*~id=95355461964476890013122592696175~hmac=e73a868d4d5f98d4c8aa41f67780633059369bc170c67b2fe4ef14241f6b46e0
-#EXTINF:-1 tvg-id="1090557402_TEL" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" tvg-chno="1091" ch-number="1091",Sony: India vs New Zealand [TEL] (1091)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=null:null
-https://liveakmt-p-md.slivcdn.com/hls/live/2119931/cricodi_2911/ENG/master.m3u8?hdnea=exp=1796038541~acl=/*~id=95355461964476890013122592696175~hmac=e73a868d4d5f98d4c8aa41f67780633059369bc170c67b2fe4ef14241f6b46e0
-#EXTINF:-1 tvg-id="1090557402_KAN" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" tvg-chno="1092" ch-number="1092",Sony: India vs New Zealand [KAN] (1092)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=null:null
-https://liveakmt-p-md.slivcdn.com/hls/live/2119931/cricodi_2911/ENG/master.m3u8?hdnea=exp=1796038541~acl=/*~id=95355461964476890013122592696175~hmac=e73a868d4d5f98d4c8aa41f67780633059369bc170c67b2fe4ef14241f6b46e0
-#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/66RZfCPg/Screenshot-2024-01-15-22-01-44-34-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1093" ch-number="1093",TNT Sports 1 (1093)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/66RZfCPg/Screenshot-2024-01-15-22-01-44-34-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1088" ch-number="1088",TNT Sports 1 (1088)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/rsYyzsV2/Screenshot-2024-01-15-23-11-32-86-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1095" ch-number="1095",TNT Sports 2 (1095)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/rsYyzsV2/Screenshot-2024-01-15-23-11-32-86-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1089" ch-number="1089",TNT Sports 2 (1089)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/NFWhWHGF/Screenshot-2024-01-15-23-12-20-61-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1096" ch-number="1096",TNT Sports 3 (1096)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/NFWhWHGF/Screenshot-2024-01-15-23-12-20-61-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1090" ch-number="1090",TNT Sports 3 (1090)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
-#EXTINF:-1 group-title="Live events" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/6b/TNT_Sports_4_logo.png" tvg-chno="1097" ch-number="1097",TNT Sports 4 (1097)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/6b/TNT_Sports_4_logo.png" tvg-chno="1091" ch-number="1091",TNT Sports 4 (1091)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
-#EXTINF:-1 group-title="Live events" tvg-logo="https://dnl.tntsports.co.uk/sd/img/structured-data/tntsports.jpg" tvg-chno="1098" ch-number="1098",TNT Sports 5 (1098)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://dnl.tntsports.co.uk/sd/img/structured-data/tntsports.jpg" tvg-chno="1092" ch-number="1092",TNT Sports 5 (1092)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -739,103 +709,103 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=71227e13be1944e294f364a0df062258:d4b279ed9c324da7b44aedc3eb26e4b0,30ca02345e151dee6c6c7568bc5d6324:f0f2b41027fafc98247e8300b445218c,ae1f62543afdd47a627c12e6c27e25f7:28308f2f7ec2b2ec404414cf08e371fe
+#KODIPROP:inputstream.adaptive.license_key=a37747f8ed6b4ef9265f4757de734697:f4341fec81274793618081e52c1c5619,6e551b57ad5982b7dce28b47d837274a:a2446ff149a1e025acbc046b30174b5e,71227e13be1944e294f364a0df062258:d4b279ed9c324da7b44aedc3eb26e4b0
 https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_PUNJABI/dash/ZEE_PUNJABI.mpd
 #EXTINF:-1 tvg-id="HE_F_11521" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/2481ada1cd354fe3a5b6abed499a2191/version/0" tvg-chno="1185" ch-number="1185",9X Tashan (1185)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=00000000000000000000000000000000:00000000000000000000000000000000,ed87f2bbb72ee4e2cbd64c8ace21173f:55d87b91dd096b111c6dbfbebf6781b5,8a3607ced44ddee335d1def63020370f:b0a9f706c7da7d2a4a9c66581b768a55
+#KODIPROP:inputstream.adaptive.license_key=548e88baf7452f98d5e599dbb162346d:63481c86b4b0579d9e2274842dc64663,e9e0a8c786b188889e34ea6d13bbad9a:4758bea585a642768cdf4091f4e24a08,00000000000000000000000000000000:00000000000000000000000000000000
 https://d1iwj24qiokrul.cloudfront.net/live/media/9X_Tashan/dash_fta/9X_Tashan.mpd
 #EXTINF:-1 tvg-id="HE_E_11630" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/6f2eafd18aa04eb8a8e9e712d7f68929/version/0" tvg-chno="1190" ch-number="1190",Zee Punjab Haryana Himachal (1190)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d6abbe55a6464328a9826c768303b6ac:91e815eb2148ced49ae95d1ffb6f4e46,824a5d042983282ef78edea08da9802d:70f298e50abe7a90d0d1a39ea27f1fa4,d05d543f39e60922bad664362608f2c9:ddc924f945522af79fc9cafdbac491df
+#KODIPROP:inputstream.adaptive.license_key=cbd0f28d4d6c2f6a7d7123c5526e9f61:111d6badd1f5100a07c56f0c29da1d7c,3194f90244b609d3dd5737cae5b278bc:f6cacd8c21874fe82381c58261af0d6a,d6abbe55a6464328a9826c768303b6ac:91e815eb2148ced49ae95d1ffb6f4e46
 https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_PUNJAB_HARYANA_HIMACHAL/dash/ZEE_PUNJAB_HARYANA_HIMACHAL.mpd
 #EXTINF:-1 tvg-id="HE_E_11405" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9d03463ae16544f2b87dd2e173b22685/version/0" tvg-chno="1201" ch-number="1201",Zee Marathi HD (1201)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e6d8801cea7048729fa771d5ada9f2ac:6a165d8ad0d0b5134c0445330cba5694,3795af2660a22851b53c72219bbe4c02:c64b098f026fb4ca8080d9a270dbbc03,7e04f38ecdba62666bc7cd013bb064ef:38819c51df707ba87ddfa4e2525870c9
+#KODIPROP:inputstream.adaptive.license_key=38922b7baafebf7755a49a511d9d7fe4:1e400f2940e26848c9724bbe7dfe9cc8,ce235f7da1a422d79ce11a146be0e16d:d16576d97419bcca06b8c93be06e2ce3,e6d8801cea7048729fa771d5ada9f2ac:6a165d8ad0d0b5134c0445330cba5694
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Marathi_HD/dash/Zee_Marathi_HD.mpd
 #EXTINF:-1 tvg-id="HE_E_11626" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/4c0723e870914be8b9e77207a96227cd/version/0" tvg-chno="1204" ch-number="1204",Zee Yuva (1204)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6cb0bf3684be476aa288c273781d3e71:4d4529afada54ed94346425261fee3bd,6f62630da95e25ac50679f6ad98efc99:bcacfb6921d873f5023a1c2e1ad20791,dabe73776a9a4d05bc402fac5b821056:9116032a008b9d53046a5953c1947e60
+#KODIPROP:inputstream.adaptive.license_key=6380830fcf14c428bc03412a11708610:7c7936ac61152ddfa4ace9e6460a9c63,89e21ceeb88f0e4a639a2e555cb7f2da:bd3a493aa315663f4f53c47241efeddb,dabe73776a9a4d05bc402fac5b821056:9116032a008b9d53046a5953c1947e60
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Yuva/dash/Zee_Yuva.mpd
 #EXTINF:-1 tvg-id="1540068310" tvg-language="Marathi" tvg-name="Star Pravah" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/5780/1782291675780-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="1206" ch-number="1206",Star Pravah (1206)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f7efc99766e643e687b1a228ae000000:6d45b6ab1b2840be943c8a99e8a0a0e5,a68c4ee3d3cbeee04674b86b10e44738:01fa98b3ef099a81bd2cdd4137efc41a,149bc93577d149598617b48bcb71a6e2:142fd41e9ed9b0a08be22327ff9d3dfd
-https://livetv.hotstar.com/mp1/gec-india-1540068310/f72c707651fa4b55a913511378ee7d09/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=8a14ae30deab587094d7c159ca0b5175:b3e71b8d2fb26ece2201b99d1026fc2a,f7efc99766e643e687b1a228ae000000:6d45b6ab1b2840be943c8a99e8a0a0e5,b220658d84b91b18f6b7938419a26e29:191671b4d1309ef20a48e4f265829b72
+https://livetv.hotstar.com/mp1/gec-india-1540068310/f72c707651fa4b55a913511378ee7d09/index.mpd?start=2026-11-29T13%3A51%3A17|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="HE_F_11427" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/a924cd82e1d44b9cad4a6f62daee5126/version/0" tvg-chno="1213" ch-number="1213",Fakt Marathi (1213)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e5b202b8a3826147fb00912be65d9e08:82c234a9088a4d5e83e537c11c889716,00000000000000000000000000000000:00000000000000000000000000000000,86ac0131c7091d74972450b4fb97ac28:d201d3f2ab77a515d70b620d0dfcb022
+#KODIPROP:inputstream.adaptive.license_key=97d7b587005aa840e01656c82087a61a:5e756e2089366dbb0adcf4e0fd35ac5d,00000000000000000000000000000000:00000000000000000000000000000000,48a234127ff89c0c48b837499943a017:4545d63019508605fccddba7b265f8da
 https://d1iwj24qiokrul.cloudfront.net/live/media/Fakt_Marathi/dash_fta/Fakt_Marathi.mpd
 #EXTINF:-1 tvg-id="HE_E_11406" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/8afbf5d35d83410e9ee9597d9645d3be/version/0" tvg-chno="1230" ch-number="1230",Zee Talkies HD (1230)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2ad35e2092d6491d97c9c49ce042b124:46b8fc6f3886e9e44dedb617a0144291,fb3cd7c2ba695edfdec895edc17e9201:b4ba89647abd64a0c425891d523e8b92,8ba966f4ed7f57466992f385973f5359:465dd4a9d8ae0bd107b03e09eaf43bcb
+#KODIPROP:inputstream.adaptive.license_key=fae968a7f9e7c69ddb68529ea178918d:0f9e90491fcd721e5dfee3aa7eb86283,14f4ae2cf1f7f11c580d01df9d1d8d8e:ed50c1a21b2299ee1c17cbe472858c01,2ad35e2092d6491d97c9c49ce042b124:46b8fc6f3886e9e44dedb617a0144291
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Talkies_HD/dash/Zee_Talkies_HD.mpd
 #EXTINF:-1 tvg-id="HE_F_11426" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/1da89d8c25f0491e8ed1a9c1d0b716fb/version/0" tvg-chno="1243" ch-number="1243",9X Jhakaas (1243)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=00000000000000000000000000000000:00000000000000000000000000000000,453c069c16eeb5016264ba9189a9fa0d:438cc4a9e2904a9fbdda55bb17dca568,85bd4c2e47d25a6b95194f013de45d8d:836d536fe0415bd5cdba1fd65d2c898c
+#KODIPROP:inputstream.adaptive.license_key=00000000000000000000000000000000:00000000000000000000000000000000,8877ae7a81edb1d784cff8ec81a22f8b:499a30fc0c81312e2f3df96075bd80dd,f85216feee095e930cd0bd86a8408715:c2fe5b35a83b8eb4674f7c3a65788df8
 https://d1iwj24qiokrul.cloudfront.net/live/media/9X_Jhakaas/dash_fta/9X_Jhakaas.mpd
 #EXTINF:-1 tvg-id="HE_E_11722" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9e787a13afa1447abde693bf57f7f9db/version/0" tvg-chno="1302" ch-number="1302",Zee Sarthak (1302)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=79430dcd3d5546e69a8153cc8ae6d65c:7e95df0d1aef3bd073096cc6338968d7,b45a80c507abfce16cc741e9d3c3d577:16f01f5449ba995de132bf8df97d1d56,c02a5adef55ff01200ea2e2915306ca9:c8af97189fb4af9e5299795a508ae70b
+#KODIPROP:inputstream.adaptive.license_key=a018199920cdf7cc77ac5c4b4b806cb1:5964e7b35c7bc46571cc0ec646521160,79430dcd3d5546e69a8153cc8ae6d65c:7e95df0d1aef3bd073096cc6338968d7,24771285f94160fdc42a21e93c388f32:e20131ece4e048ddd1189f3bec751091
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Sarthak/dash/Zee_Sarthak.mpd
 #EXTINF:-1 tvg-id="1540069651" tvg-language="Odia" tvg-name="Star Kiran" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7412/1782282697412-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="1309" ch-number="1309",Star Kiran (1309)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b81f831b7b2f4173aa16f7ec64340000:17b89f2c4e754dac87b91981a6cd7ad2,51fbc8e7ce56a31871f20d64c2ac7bd4:bb4a753194a23ba659c18efbfe192404,24e6bbc3402b11482db046eaf2da6877:7d81c7ea34d0876fd454ccd1f2ae5d32
-https://livetv.hotstar.com/mp1/gec-india-1540069651/f206d1cfa6ca42db9ed1b9921b67bbf4/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=87eeb5b17e8f5566bcc221060547101f:1bbd033d1f799547d1bd601eaa97fa89,b81f831b7b2f4173aa16f7ec64340000:17b89f2c4e754dac87b91981a6cd7ad2,2e1b2d91b656f34570088027e4303c02:d9e312e29e7b00dcab1a504ed16b12ed
+https://livetv.hotstar.com/mp1/gec-india-1540069651/f206d1cfa6ca42db9ed1b9921b67bbf4/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540068265" tvg-language="Bengali" tvg-name="Star Jalsha" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4452/1782290464452-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="1404" ch-number="1404",Star Jalsha (1404)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=158cce0e56c4c2ea51804acba3832456:1180654610291edf8676b853ae7c5f55,7b3fce725f17ccd5f70ef13405ddb90e:9199aef974714c09d3b26b3155038998,2042ab988f5e4d95b03f9a01933c0000:3873b7044900428cb019fee9d14fd14a
-https://livetv.hotstar.com/mp2/gec-india-1540068265/c4602383aada4e3fb92f0f0740187c66/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=2042ab988f5e4d95b03f9a01933c0000:3873b7044900428cb019fee9d14fd14a,bbfaa9c4cd6b5e3f98984e2596802a98:6e958f5ffd1c2d1963df4f5ef2d12c54,834c2c2aadb3429c2f12995ffcb94cd1:871e62803c341d78e4ce830055992946
+https://livetv.hotstar.com/mp2/gec-india-1540068265/c4602383aada4e3fb92f0f0740187c66/index.mpd?start=2026-11-29T13%3A51%3A17|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="HE_E_11403" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/1828756c935c477bbf35f5d5d556fac8/version/0" tvg-chno="1408" ch-number="1408",Zee Bangla HD (1408)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b83145e60275a434d84a512bd7159079:1ec1e00a3743280c5b366770f411ce09,7482a28e82c199caf5dcdd76960abb5b:c731163a7c8b3570563ef2e3800d3a60,27b1bf9ca5a545c7a6181c0bb78ccc05:10856365943534ad9a03db1c4ec93ad1
+#KODIPROP:inputstream.adaptive.license_key=27b1bf9ca5a545c7a6181c0bb78ccc05:10856365943534ad9a03db1c4ec93ad1,11057474ef43703abaee3704da599959:796d364ea3e2542f2caf71c5a6767c69,71c87a00dca0c8732fad1423b522dfbf:b2b93df26047fb37535449a09e2384fd
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bangla_HD/dash/Zee_Bangla_HD.mpd
 #EXTINF:-1 tvg-id="HE_E_11629" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/f508a6918aac461382774c4a34f50c30/version/0" tvg-chno="1433" ch-number="1433",Zee Bangla Sonar (1433)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=956dd9f11ebe4d2ab810433866b4128f:e605f5eb7062d332ebe973d0ae3e01e6,09a7c4c19791c9fce064b5829b339d03:5ebe3f6fd1f617e1665a323a3ddb1523,1d0fff0c16a67e3822270515496f0998:e5230ac932057477fe1dc5c30d80a52d
+#KODIPROP:inputstream.adaptive.license_key=956dd9f11ebe4d2ab810433866b4128f:e605f5eb7062d332ebe973d0ae3e01e6,3b76411d1eb3a4373d8f55bf1b8a1d2c:e64b773809751129ca235712bf3961e5,d2e81c6dd3def433c9716fdf9b5ccd6a:020c129829a44a6aa95e3c352dc2578b
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bangla_Cinema/dash/Zee_Bangla_Cinema.mpd
 #EXTINF:-1 tvg-id="1540068271" tvg-language="Bengali" tvg-name="Colors Bangla Cinema" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4599/1782289524599-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="1439" ch-number="1439",Colors Bangla Cinema (1439)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=165d679fbdc14e1a25ba281698a3743f:ea0c59b9d16e3a3072cc8b1484167c76,01c12a7218654c38b7b38eaeb40e0000:41eca141f03640a3b8fede56336cffcf,7c598544f3ff96863f8f81b45babdc45:893e9201f4f168b1b64cd00c7d7a77bf
-https://livetv.hotstar.com/mp2/gec-india-1540068271/e4f7e2acf07c457ea414f7c3cfbbf57c/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=01c12a7218654c38b7b38eaeb40e0000:41eca141f03640a3b8fede56336cffcf,47ba891e88eac4156100897e34974e89:e4260162e3e279422f6159316e0e3303,76b707f0a66322045bf385c8486cffd9:aea9c0e6aa892dd9a4e1b8c2b7edf0d5
+https://livetv.hotstar.com/mp2/gec-india-1540068271/e4f7e2acf07c457ea414f7c3cfbbf57c/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540068768" tvg-language="Marathi" tvg-name="Colors Marathi" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/5106/1782291335106-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="1457" ch-number="1457",Colors Marathi (1457)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9f6c73c23559ab49132210ce2105527f:cb4c6bd98254a5337a1f871511d0783c,a808e1839e21a9fe91085bad2fd9843a:30abeedda2e488d74891ebb720925f7d,7baa28b028744858b64a7077e3f00000:8fcb860f70bc41b98e11cb7aee4f221b
-https://livetv.hotstar.com/mp2/gec-india-1540068768/c31f5cd2f90344c99600a92bac207188/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=e40786f978b584b09811fbcf04330e71:ecd807b5b20d17ddbaeea7adf630998b,9409ebb3bd09eaeba1a195f828e39bce:3a5dd7674a8f5b6e96f8f22dc84bdb74,7baa28b028744858b64a7077e3f00000:8fcb860f70bc41b98e11cb7aee4f221b
+https://livetv.hotstar.com/mp2/gec-india-1540068768/c31f5cd2f90344c99600a92bac207188/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="HE_F_11823" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/032d38ed29b54e51a6e0575bd9e0d837/version/0" tvg-chno="1573" ch-number="1573",Sangeet Bhojpuri (1573)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=00000000000000000000000000000000:00000000000000000000000000000000,d5cae1219f34eaa1fd752a2648807415:aa5faf0c8a0cca82360c83b7ea21999f,92bd601cce210118a174a21222fea757:6bf8bee2e73be78011cf076c3786fcec
+#KODIPROP:inputstream.adaptive.license_key=41e60b8e5d61d7944e55d797dc63d5c1:8ae6f4fa4dc90875e68cfac89b42a273,00000000000000000000000000000000:00000000000000000000000000000000,42a92dce0816b640f64f4a9753f94edc:62f6c8670a73e69a22ab1f5c5d04b754
 https://d1iwj24qiokrul.cloudfront.net/live/media/Sangeet_Bhojpuri/dash_fta/Sangeet_Bhojpuri.mpd
 #EXTINF:-1 tvg-id="1271387931" tvg-language="Odia" tvg-name="News18 Oriya" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/3133/1751015493133-h" CATCH-UP-FAILED="null" tvg-chno="1765" ch-number="1765",News18 Oriya (1765)
 #KODIPROP:inputstream=inputstream.adaptive
@@ -845,137 +815,137 @@ https://jcevents.hotstar.com/bpk-tv/JS_News18Odia/JioHotstar/JS_News18Odia.m3u8|
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0f09070447aaba26af60ad51325f083f:3183898dbb3c30be2ee488a9d3b85f19,ed0f34b262a88b475dac824f1b5d7f64:3244f21ef2e7e69ef5588500743e8ede,6e8ac9c358014b88ab8bae9c5fc70000:7c8ae76486624b8eaa7e24b852e08abc
-https://livetv.hotstar.com/mp2/gec-india-1540068274/3c19d12531e5431d9bc02d243fcdde3e/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=6e8ac9c358014b88ab8bae9c5fc70000:7c8ae76486624b8eaa7e24b852e08abc,92b594761312bff129c022a358cce7ac:a23af96957e3ed871aa00e146a332b58,c9885c4017cb316230877b2e7b19f32f:57e4b5ae5573ce13ff3eae7d1497239a
+https://livetv.hotstar.com/mp2/gec-india-1540068274/3c19d12531e5431d9bc02d243fcdde3e/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="HE_F_11425" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/ebd2edebccb641a58ae57956dd4ccfb8/version/0" tvg-chno="1851" ch-number="1851",Sangeet Bangla (1851)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0c7a17a7d72ecf2ba9878a1d2429e6e9:09ebf7cc593f34fd6ff1f6ca89929683,00000000000000000000000000000000:00000000000000000000000000000000,641002c6a81c09a0922bdf45c399ead6:08407a1cbf4267d6c835483f7c6ae95e
+#KODIPROP:inputstream.adaptive.license_key=0ada3e81423856915e3260420f605df3:bf0ea424a7f04e8371109ebb39492dbc,14822b5b65a24d550d18c15cb7a49c21:d316dd2e8c6cbb0a2441fed8f3d3a258,00000000000000000000000000000000:00000000000000000000000000000000
 https://d1iwj24qiokrul.cloudfront.net/live/media/Sangeet_Bangla/dash_fta/Sangeet_Bangla.mpd
 #EXTINF:-1 tvg-id="1540068277" tvg-language="Telugu" tvg-name="Star Maa" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1759/1782290731759-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="2359" ch-number="2359",Star Maa (2359)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=35fa89d15c2ebd3aa5239ef9abf568bf:17b654aef7b15281718962989ed1a5fc,70e7e0443f80490d1f61e46f2f8d6b6f:fc486d75fb4456008a8252d0de4088b6,3a6865c2eb484c57806a76e2719b0000:97c95a3bbfd344d9a16d96bad4f42ad7
-https://livetv.hotstar.com/mp1/gec-india-1540068277/f9eb70f10233442f82a6e3c4e8b2df70/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=033c02b7e0fc94ad1ec44c54dbda6b74:ac1b3053c0f567271406ddbe4037b5aa,3a6865c2eb484c57806a76e2719b0000:97c95a3bbfd344d9a16d96bad4f42ad7,448c9c75c757c749f455c1eeca815f7a:579f1c07f63382aacc0f7a941a812c99
+https://livetv.hotstar.com/mp1/gec-india-1540068277/f9eb70f10233442f82a6e3c4e8b2df70/index.mpd?start=2026-11-29T13%3A51%3A17|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="HE_E_11409" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/3e8e7c08dedc48ee9ed67fc0bc4ecf76/version/0" tvg-chno="2362" ch-number="2362",Zee Telugu HD (2362)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1be65be5554f18233b1cd248bd69fa1b:6c8b263edfe10db0f66ab6ec7de2f87c,3e5baf7324994196882138f19573dbc4:4e258c29231cd7eda720656e85c142f3,768fd44187f4823d8e802f1f060b353c:ce80b507c274a2bcb5f99f4cf5ba229d
+#KODIPROP:inputstream.adaptive.license_key=0be97c85e2f7165ccbf60869e097624e:4fb45401349c315b9ea82ccb0ac6d1ba,3e5baf7324994196882138f19573dbc4:4e258c29231cd7eda720656e85c142f3,8aad1cbe2686ccbab4f9fdfde15203fa:0beaa6135ac886aaafadbd70c2a00c18
 https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_Telugu_HD/dash/ZEE_Telugu_HD.mpd
 #EXTINF:-1 tvg-id="1540068286" tvg-language="Telugu" tvg-name="Maa Movies" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2722/1782288522722-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="2403" ch-number="2403",Maa Movies (2403)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1d02febffe45a25260501639049ce164:6bde8bb3f4a79d28a94f89d856fec7e2,62d20ba9f71fab7d9de881ed52490958:8254d5efce7c9cc3f5ea324482ea65c8,c559e8b9079a458eadd5e9c7dbb40000:b6f184b3e9734b328773686363bfc465
-https://livetv.hotstar.com/mp1/gec-india-1540068286/7f555c63f0854f7b8737681943681333/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=e8310213c10624e2c4c19e135c89e5fb:812bb38af5db2c4cced4d811db544db5,c559e8b9079a458eadd5e9c7dbb40000:b6f184b3e9734b328773686363bfc465,49321f6a91359ab872312f64ccf9357a:d7f58b30908796400a273f9083e5b0b9
+https://livetv.hotstar.com/mp1/gec-india-1540068286/7f555c63f0854f7b8737681943681333/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="HE_E_11411" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/a33211ad359a4cba8b23144e4081ff68/version/0" tvg-chno="2404" ch-number="2404",Zee Cinemalu HD (2404)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c0d6c71a0ef49ab24b975fd393b31fb0:77afad256636a8d51338f5367dc59763,0c9f3ae5b54c4921bab49b88f0b8df99:abd705652ba6fc8dd875fb62134a3085,12a44aa0ee9a37bb8d3e97ad8ce9d4be:c93b49d20250bfd633591b411b3767bd
+#KODIPROP:inputstream.adaptive.license_key=19e9a8862a6c8ab674b530cdf71d8c4f:4d015bda6f03321b599eb68e8f2100b5,fe93997c3b1d2d5fbb378fba972ad5eb:e8ec79dd156b033c222e84ad19978ec9,0c9f3ae5b54c4921bab49b88f0b8df99:abd705652ba6fc8dd875fb62134a3085
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Cinemalu_HD/dash/Zee_Cinemalu_HD.mpd
 #EXTINF:-1 tvg-id="1540068280" tvg-language="Telugu" tvg-name="Star Sports 1 Telugu" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/6361/1782284846361-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="2433" ch-number="2433",Star Sports 1 Telugu (2433)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=51628ecc52b4ea62348ff529a51bae14:0c688ff0f4ef53b5000e3266e45a2b2b,4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc,c7c4a7bb673c979f93d386298be79573:7ae90fe5a5ac1ab99ceff47195e94051
-https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=f2ca7701cefc003e0d8091b6935d7b21:5152dad028c5c967b1ab870fd21cc215,97e319e76b862f3637e1093acbfbb55a:c021a14d08b1aef67193d8bf4139a2ae,4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc
+https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="HE_E_11407" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/37b5fbe79db34171a1873cf889458149/version/0" tvg-chno="2608" ch-number="2608",Zee Kannada HD (2608)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8c8b8c83b27e492e8194fa392215594d:87d175d049ffedbde6ec1e07388dba81,75249e8e841d99effcfb73e7ed346a5c:52b2754ecf6fd986a6689cc1b2802ae9,e926a57e8032bd59a24cb5817c56b3d2:2e4e35027b81fa519a495f186c5c1da8
+#KODIPROP:inputstream.adaptive.license_key=38d060939c8edb64c7cb6cd9a56dc986:fd11bbde5e108ee350c174d2fa684051,8c8b8c83b27e492e8194fa392215594d:87d175d049ffedbde6ec1e07388dba81,f25144fc6deeac18a53deb7755e1745e:63ad46acd64bb489cb6aaff0d4c25a4a
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Kannada_HD/dash/Zee_Kannada_HD.mpd
 #EXTINF:-1 tvg-id="1540068319" tvg-language="Kannada" tvg-name="Star Suvarna" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/6396/1782290646396-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="2611" ch-number="2611",Star Suvarna (2611)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=93684d663ab36664b6ca6e1521e8ee13:f846d121d8e680ddac9028c206f1de86,29ad85dbfd2e5eed0fc30c6ef98bdf7d:415c8319b78556a50b78cbaf41546555,d33b34f86a214120a3850f04a11e0000:36245c3005ce4f94a6d927d435508019
-https://livetv.hotstar.com/mp2/gec-india-1540068319/ae448c47ad3e4f2c9059f6fcfe4fbdc9/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=8e3735484156907f7175822ad5b62701:444c6ce9a71642fcc02b23c0b690866c,8f0a0c965934f6dcda961ba8a2b8c2e3:b65e415dd97b4ee31a9fab4c2b8d42cf,d33b34f86a214120a3850f04a11e0000:36245c3005ce4f94a6d927d435508019
+https://livetv.hotstar.com/mp2/gec-india-1540068319/ae448c47ad3e4f2c9059f6fcfe4fbdc9/index.mpd?start=2026-11-29T13%3A51%3A17|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540068316" tvg-language="Kannada" tvg-name="Colors Kannada" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/3440/1782291243440-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="2617" ch-number="2617",Colors Kannada (2617)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2427721df70c4992b6e2cf7d2abf0000:fb1d4dc6142344278550d82972ae003b,ff7999721379db0c7b2b4497b77652e2:c7c8f36bc376d6b845b3d6b1e55334f0,f8a53498fe2e6370f2a5378fc6ca0b23:0affbf88be79bdfd53aa596433cf7c21
-https://livetv.hotstar.com/mp1/gec-india-1540068316/2933e227fb43430cad08b7778ec85e41/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=2427721df70c4992b6e2cf7d2abf0000:fb1d4dc6142344278550d82972ae003b,f4e2c87847e8a11ee315759c78bc1590:b6b2f472a75bd8962b92a19c6c0343a3,0c581cd1580bfff6d4ac01d70b04bc67:4053516342f87c9e6e05b6ed70b97101
+https://livetv.hotstar.com/mp1/gec-india-1540068316/2933e227fb43430cad08b7778ec85e41/index.mpd?start=2026-11-29T13%3A51%3A17|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540068720" tvg-language="Kannada" tvg-name="Colors Super" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/6181/1782290986181-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="2619" ch-number="2619",Colors Super (2619)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b3eb9d890c5c46f4b35595337c070000:c57a0ca2eeda41eeb83a0246d116c1d6,b41d1453febe1794a899be41cea99835:8ba35e07f9e14cd67e73628e4017c6fc,4d165fdbbf96af35d562cd1f0ce13055:398e42f400cd3d96abac470cf3a45435
-https://livetv.hotstar.com/mp2/gec-india-1540068720/b22b29885f2f408eb20ab6e2c04615b0/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=b3eb9d890c5c46f4b35595337c070000:c57a0ca2eeda41eeb83a0246d116c1d6,c100b50fd3a8ad778d88486d30f96d21:df4045048d9b4e70f9dd6b0030e36b3b,c8765855eb19f5f89f9e8a3539ce671c:4deefbec8e33ec1ce0ea3fcf7277b53b
+https://livetv.hotstar.com/mp2/gec-india-1540068720/b22b29885f2f408eb20ab6e2c04615b0/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="HE_E_11627" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/c3166a46bb1945638c6c62bd2aa8bff5/version/0" tvg-chno="2641" ch-number="2641",Zee Power (2641)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=392fe0b430b74ac496e0887fad627380:f030c6e5de3f402a6427396b867ecaf7,5992b296a89e121aa321bb330c1e5d1b:136855ef6e46df2d874fe7cfa7295f86,9758e1706e49fc87b23c6c4f0f9320ca:40318147c97770896f06a2e448d6a71b
+#KODIPROP:inputstream.adaptive.license_key=392fe0b430b74ac496e0887fad627380:f030c6e5de3f402a6427396b867ecaf7,8a576581e67fa0c19c589530ce558231:f35137eee9d35e740ef76c2c15bc5875,6f05e8fde631ea1bee7df995a2b674e7:c06d13c5bf52c5dd7bf37021827caee8
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Power/dash/Zee_Power.mpd
 #EXTINF:-1 tvg-id="1540068328" tvg-language="Kannada" tvg-name="Colors Kannada Cinema" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/3489/1782291093489-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="2645" ch-number="2645",Colors Kannada Cinema (2645)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f61b43f2b3a34a5daafacc05b7a30000:7105b6b6de914502a54667970e2dc9c0,75d817c9c831c38990f39213a222ba06:b8b6cdd6845030958f52bad2cb8a810d,5def6818f458b73513a326f5df1b64c4:e3f6ecabb21786a5d75fb2a8ef8649bb
-https://livetv.hotstar.com/mp1/gec-india-1540068328/abfd5d76e8844bf9bd7807b3bf21f757/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=1ef1f49fc4f9a81c1f5e091dc6d8b1a3:0b5d2011d923cff725600017be167880,f61b43f2b3a34a5daafacc05b7a30000:7105b6b6de914502a54667970e2dc9c0,4437aa94c5f3a63e9a14baa5208704f8:947aa4d458dde122c7d91b27b91b35d6
+https://livetv.hotstar.com/mp1/gec-india-1540068328/abfd5d76e8844bf9bd7807b3bf21f757/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540068322" tvg-language="Kannada" tvg-name="Star Sports 1 Kannada" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/8138/1782284928138-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="2675" ch-number="2675",Star Sports 1 Kannada (2675)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=07e6fefa514c22884cd919ce9159b8e8:e00c2f55fda3f2596801769fc3b69802,e82a4d2615bd95b266c0d3bb69f4fd3a:8b4271c68f251492ee7b516ee4d55b43,eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065
-https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065,0e11ab4c75903c1fe49d046286082490:6a11c37855e6671dade8e28e7353c307,495c9fe6d63194ee1f647e5c523fda97:99cce9861632a7e549d7e4921c8a8823
+https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540068325" tvg-language="Kannada" tvg-name="Star Sports 2 Kannada" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4797/1783000974797-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="2677" ch-number="2677",Star Sports 2 Kannada (2677)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ae315fa52d544372a525f8b947a50000:8224183f754244c09664e825535aea4e,2549caa96103a355ba00f6f06ad7684c:8301e2dd516288761b67f7a3e8fb1cef,9484218253b61bd7529a5e05e80244c0:3b6a96debd31e41c2dcc37339d4cee90
-https://livetv.hotstar.com/mp2/gec-india-1540068325/822fe9161d924f25a8f14d9a4e6f1b34/index.mpd?start=2026-11-29T12%3A01%3A32|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=ae315fa52d544372a525f8b947a50000:8224183f754244c09664e825535aea4e,d04ce8799c686e025287c0e95fa2cfeb:5afe7fe3faa300539a1e2cfb4b9fb7f0,0f002668bec2d6e539ead4052503d984:ca95a4a7d805c7c3ced56c8f21f11242
+https://livetv.hotstar.com/mp2/gec-india-1540068325/822fe9161d924f25a8f14d9a4e6f1b34/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540068331" tvg-language="Tamil" tvg-name="Star Vijay" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/698/1782289770698-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="2861" ch-number="2861",Star Vijay (2861)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1ec5b05ee0adcbe1f65ef9e9613970fb:32ea60f2e357dfd3e7fde41e2979cefc,4bb3ac6223d0ab177b18ff8226f558d3:d168c876fa87b475b1165873439bbb52,3d16a12b7fe0423d87e00c231d710000:f6aeb5898e5c4d8bab629a9de8befa12
-https://livetv.hotstar.com/mp1/gec-india-1540068331/e2defeea709d42799aee76fe0d59bbe8/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=0889a5d1158bc577bb21548aef1138a4:4656c652a5d28db6f72b62afa651b13b,799158fc89b977faa8ed876dce18c4e9:3520e8a6d370640af10cd65db69351f7,3d16a12b7fe0423d87e00c231d710000:f6aeb5898e5c4d8bab629a9de8befa12
+https://livetv.hotstar.com/mp1/gec-india-1540068331/e2defeea709d42799aee76fe0d59bbe8/index.mpd?start=2026-11-29T13%3A51%3A17|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="HE_E_11414" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/5c9c11bbbda849479e58f8759e1fc4d5/version/0" tvg-chno="2862" ch-number="2862",Zee Tamil HD (2862)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=388925c5771b3b42b07fcbd39c903d45:936a6b129a4de1547d5cb3caf4c5eddf,7ad879ac3ecc19648983db09e54e77b0:7d12e5fa407236605053aacfd6d1ab4c,44bfebc8f59f435e8caab70b66225fea:f72e481c26a122302825751c3193ede4
+#KODIPROP:inputstream.adaptive.license_key=b83059fe98ec0644383cd227e7b12b17:9386fc932efcebfb3b0af094a7388253,005c4c44d067641b793dd3cfee9a685e:11b1f339ea8088277c165a6ca70f47a5,44bfebc8f59f435e8caab70b66225fea:f72e481c26a122302825751c3193ede4
 https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_Tamil_HD/dash/ZEE_Tamil_HD.mpd
 #EXTINF:-1 tvg-id="1540068340" tvg-language="Tamil" tvg-name="Vijay Super" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/1929/1782285031929-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="2869" ch-number="2869",Vijay Super (2869)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=975e6e021dc6e88da382cba73025ae9e:b6b941a86d58f3340e0ccb91dc403fba,2ed5c01916f531448600b86ddb72357d:ebcd2e405b0ae5ab29517ece4686660a,08e4a1c2f55d4ed4878110a640920000:23dc3107bf284a0dbd93b1dc9f142459
-https://livetv.hotstar.com/mp1/gec-india-1540068340/fcf299d934c2434b812dbf26d16355e8/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=08e4a1c2f55d4ed4878110a640920000:23dc3107bf284a0dbd93b1dc9f142459,c8e2988d4d13a592a81b9eb403e7df14:f071690ffd76ad6c4e0495d426b3c014,752c1fadf6bd724ac335de5fd241a6a0:ef412bce4e1b2998020405bb89aaad97
+https://livetv.hotstar.com/mp1/gec-india-1540068340/fcf299d934c2434b812dbf26d16355e8/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="HE_E_11728" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/cef53bf4b0cd4d79913452f6f645c13f/version/0" tvg-chno="2911" ch-number="2911",Zee Thirai (2911)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4627ac77b39e25dbce8658ea081ad5fd:d2630a23b303674d0d5316d55dc08a22,fcdb190519d3486ba1cd18eededdc0ec:7704c99473d6e7e99cb468531d9c0b33,a20a14fc87bd2825e17987356b8e934e:1107b12ba36d96dd94417c645b586e30
+#KODIPROP:inputstream.adaptive.license_key=07d707b81c89e3483b5705e1cff5b72c:9947c339af99bc1ba738d6dc5ba8a2ea,ee025c1c97297773f2ecf4ca4a85d95e:d36b5e4ca93e37b6d101bde64b9303b2,fcdb190519d3486ba1cd18eededdc0ec:7704c99473d6e7e99cb468531d9c0b33
 httpS://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Thirai_SD/dash/Zee_Thirai_SD.mpd
 #EXTINF:-1 tvg-id="1540068259" tvg-language="Malayalam" tvg-name="Asianet" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7408/1782289617408-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="3109" ch-number="3109",Asianet (3109)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c122dc0f7ac878365b9a47600fd53829:b8cf58c37f4f4f355104b7d1bb72b41f,31a5c9e538e0462b9424921dd21d0000:117c7548f5574b638411c138fd3e2ed6,7d869ccb985d0dc792222160a01153ad:82a2c46df392b2a949addc1e39ca905d
-https://livetv.hotstar.com/mp1/gec-india-1540068259/16bbee01f356442bb4ec4d6b021c20e2/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=c922e0e3701a273d96fd3d76a328c104:0ff0aa837da80cf303a93522e84a80da,31a5c9e538e0462b9424921dd21d0000:117c7548f5574b638411c138fd3e2ed6,dbaab4307d6f3f7bb07c37540ab7d216:119758193d688e67200e0e4714f2bb7d
+https://livetv.hotstar.com/mp1/gec-india-1540068259/16bbee01f356442bb4ec4d6b021c20e2/index.mpd?start=2026-11-29T13%3A51%3A17|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="HE_E_11412" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/cb2d529482614186a8ba29d47346902b/version/0" tvg-chno="3110" ch-number="3110",Zee Keralam HD (3110)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fccd0c9f2c68e58ff7e9328493d8893c:031c0a4e45a92debff1f28dfc7aa5977,8a4d0b9f683e41649c2d03029899ba1a:810236860eaac21da1fe4cacd934c8f4,4fdb34850a32dcf29d3081fe063e06dd:80bc26074bc75beeeaf8870f7f81d6b0
+#KODIPROP:inputstream.adaptive.license_key=8a4d0b9f683e41649c2d03029899ba1a:810236860eaac21da1fe4cacd934c8f4,be34d23b1a3c4e62c0d3df801df284a8:074caa25cb5aab7efbf0db4ce884f823,37eb3763d2887ca8bfc5fbde05fe30fe:c303b3c69fcf0335049c9fff12e706d9
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Keralam_HD/dash/Zee_Keralam_HD.mpd
 #EXTINF:-1 tvg-id="1540068714" tvg-language="Malayalam" tvg-name="Asianet Plus" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/9207/1782286239207-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="3119" ch-number="3119",Asianet Plus (3119)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=24366bd25759e2309aa671b82f17805a:e75357f47ce189f69b43dd60901a47aa,5720d9d2e105feff0100340c515a7af6:70e2cb1c4642d741a068c7732d03d22e,bfe3e4a7670e416d85261d002c3a0000:25955bb289a94ef5978ffa689eea066d
-https://livetv.hotstar.com/mp2/gec-india-1540068714/d1405aea010f40739f1521c6c5b48fc0/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=bfe3e4a7670e416d85261d002c3a0000:25955bb289a94ef5978ffa689eea066d,57764907b179ac6e5f77e5b7ee315191:4f968179fea81fad84d995f49b845e67,4e84b75d5b5fc3796acf79257ef3432f:0f41800246f6490abb5ab603499b0181
+https://livetv.hotstar.com/mp2/gec-india-1540068714/d1405aea010f40739f1521c6c5b48fc0/index.mpd?start=2026-11-29T13%3A51%3A17|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
 #EXTINF:-1 tvg-id="1540068262" tvg-language="Malayalam" tvg-name="Asianet Movies" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7227/1782288617227-h" catchup-type="append" catchup-days="14" catchup-source="&start={utc}&end={utcend}" tvg-chno="3153" ch-number="3153",Asianet Movies (3153)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7ff88784bde3bf4816e65dde905af059:3b078fd15a89ec61ba5a3fc12b910894,9096c77b75fb750576c68e658a4e546d:d69375097dc590a809c6af694b9559e0,6622e3b665db40be8b755150ff6e0000:4f4ab9edf51d4d39acff73b6dacb0b47
-https://livetv.hotstar.com/mp1/gec-india-1540068262/e4a83726042d44a4bf478be1a852b2a8/index.mpd?start=2026-11-29T12%3A01%3A33|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
+#KODIPROP:inputstream.adaptive.license_key=34194bfc2222390d6579272a41e2edf9:736e4cf455920c28abea78a1109725df,6622e3b665db40be8b755150ff6e0000:4f4ab9edf51d4d39acff73b6dacb0b47,7a8778d94bdbbfbf13de707b1838741f:93e38c33a7338d319779fa1f982727bf
+https://livetv.hotstar.com/mp1/gec-india-1540068262/e4a83726042d44a4bf478be1a852b2a8/index.mpd?start=2026-11-29T13%3A51%3A16|User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&Accept-Encoding=identity&X-Denver-Secure=true&Host=livetv.hotstar.com&Connection=Keep-Alive&Cookie=hdntl=exp=1796083206~acl=%2f*~id=6325537d0796d3f656af21c9b8c59dab~data=hdntl~hmac=d51ea7d00d08818dbc6ed176f38fa3ef860f6bd9dea7e3abbf604a05aac86f7f
