@@ -41,77 +41,87 @@ jobs:
         run: |
           cd jiotv_work
           python -u -c '
-          import os, re, requests
+          import os, re, time, requests
           from concurrent.futures import ThreadPoolExecutor, as_completed
 
-          sources = [
-              "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=4000&country=IN&ssl=all&anonymity=all",
+          SOURCES = [
+              "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=5000&country=IN&ssl=all&anonymity=all",
               "https://proxylist.geonode.com/api/proxy-list?country=IN&protocols=http%2Chttps&limit=100&page=1&sort_by=lastChecked&sort_type=desc",
               "https://www.proxy-list.download/api/v1/get?type=http&country=IN",
-              "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt",
-              "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
           ]
+
+          HEADERS = {
+              "User-Agent": "plaYtv/7.1.5 (Linux;Android 14) ExoPlayerLib/2.11.7",
+              "os": "android",
+              "devicetype": "phone",
+          }
+
+          TEST_URL = "https://jiotvapi.cdn.jio.com/apis/v1.3/getMobileChannelList/get/?os=android&devicetype=phone"
 
           candidates = []
           seen = set()
 
-          def add_proxy(p):
-              p = p.strip()
-              if not p.startswith("http"):
+          def add_proxy(raw):
+              p = raw.strip()
+              if not p.startswith("http://") and not p.startswith("https://"):
                   p = f"http://{p}"
-              if re.match(r"^http://\d{1,3}(\.\d{1,3}){3}:\d{2,5}$", p) and p not in seen:
+              if re.match(r"^https?://\d{1,3}(\.\d{1,3}){3}:\d{2,5}$", p) and p not in seen:
                   seen.add(p)
                   candidates.append(p)
 
-          for url in sources:
+          for url in SOURCES:
               try:
-                  r = requests.get(url, timeout=8)
-                  if r.status_code != 200:
-                      continue
-                  if "geonode" in url:
-                      for item in r.json().get("data", []):
-                          ip, port = item.get("ip"), item.get("port")
-                          if ip and port:
-                              add_proxy(f"{ip}:{port}")
-                  else:
-                      for line in r.text.splitlines():
-                          add_proxy(line)
-              except Exception:
-                  pass
+                  r = requests.get(url, timeout=10)
+                  if r.status_code == 200:
+                      if "geonode" in url:
+                          for item in r.json().get("data", []):
+                              ip, port = item.get("ip"), item.get("port")
+                              if ip and port:
+                                  add_proxy(f"{ip}:{port}")
+                      else:
+                          for line in r.text.splitlines():
+                              add_proxy(line)
+              except Exception as e:
+                  print(f"[WARN] Source failed ({url[:40]}...): {e}")
 
-          candidates = candidates[:80]
-          print(f"Testing {len(candidates)} candidate proxies in parallel...")
+          print(f"Total unique IN candidates: {len(candidates)}")
 
-          test_url = "https://jiotvapi.cdn.jio.com/apis/v1.3/getMobileChannelList/get/?os=android&devicetype=phone"
-
-          def check_proxy(p):
+          def test_one(proxy):
+              t0 = time.time()
               try:
                   resp = requests.get(
-                      test_url,
-                      proxies={"http": p, "https": p},
-                      timeout=3,
+                      TEST_URL,
+                      headers=HEADERS,
+                      proxies={"http": proxy, "https": proxy},
+                      timeout=6,
                   )
-                  if resp.status_code == 200 and "result" in resp.text:
-                      return p
+                  ms = int((time.time() - t0) * 1000)
+                  if resp.status_code == 200 and ("result" in resp.text or "code" in resp.text):
+                      return (ms, proxy, resp.status_code)
               except Exception:
                   return None
               return None
 
-          working = None
-          with ThreadPoolExecutor(max_workers=20) as ex:
-              futures = [ex.submit(check_proxy, p) for p in candidates]
+          working = []
+          with ThreadPoolExecutor(max_workers=25) as pool:
+              futures = [pool.submit(test_one, p) for p in candidates]
               for fut in as_completed(futures):
                   res = fut.result()
                   if res:
-                      working = res
-                      break
+                      working.append(res)
+
+          working.sort(key=lambda x: x[0])
 
           if working:
-              os.environ["HTTP_PROXY"] = working
-              os.environ["HTTPS_PROXY"] = working
-              print("Using working proxy:", working)
+              print(f"Found {len(working)} working proxies (fastest first):")
+              for ms, p, code in working[:10]:
+                  print(f"  {p}  -->  {ms} ms (HTTP {code})")
+              fastest = working[0][1]
+              os.environ["HTTP_PROXY"] = fastest
+              os.environ["HTTPS_PROXY"] = fastest
+              print("Using fastest proxy:", fastest)
           else:
-              print("No working proxy found; running direct.")
+              print("No working Indian proxy found from these lists right now; running direct.")
 
           exit_code = os.system("python -u jio_mpd.py --out jio.m3u")
           raise SystemExit(exit_code >> 8 if exit_code > 255 else exit_code)
