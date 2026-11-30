@@ -5,36 +5,36 @@
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
 
-#EXTINF:-1 tvg-id="1090557266_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" tvg-chno="1088" ch-number="1088",Sony: ACC Men's Asia Cup Rising Stars [ENG] (1088)
+#EXTINF:-1 tvg-id="1090557402_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" tvg-chno="1088" ch-number="1088",Sony: India vs New Zealand [ENG] (1088)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://liveakmt-p-md.slivcdn.com/hls/live/2119931/cricodi_2911/ENG/master.m3u8?hdnea=exp=1795995268~acl=/*~id=52868812221016895563563140172937~hmac=b35a1612b2c4a3f12e2a410a5fef74838804e954b8f0e981e4a679d76f5bfdcd
-#EXTINF:-1 tvg-id="1090557266_HIN" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" tvg-chno="1089" ch-number="1089",Sony: ACC Men's Asia Cup Rising Stars [HIN] (1089)
+https://liveakmt-p-md.slivcdn.com/hls/live/2119931/cricodi_2911/ENG/master.m3u8?hdnea=exp=1796038541~acl=/*~id=95355461964476890013122592696175~hmac=e73a868d4d5f98d4c8aa41f67780633059369bc170c67b2fe4ef14241f6b46e0
+#EXTINF:-1 tvg-id="1090557402_HIN" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" tvg-chno="1089" ch-number="1089",Sony: India vs New Zealand [HIN] (1089)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://liveakmt-p-md.slivcdn.com/hls/live/2119921/cricodi_2911/HIN/master.m3u8?hdnea=exp=1795995268~acl=/*~id=52868812221016895563563140172937~hmac=b35a1612b2c4a3f12e2a410a5fef74838804e954b8f0e981e4a679d76f5bfdcd
-#EXTINF:-1 tvg-id="1090557266_TAM" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" tvg-chno="1090" ch-number="1090",Sony: ACC Men's Asia Cup Rising Stars [TAM] (1090)
+https://liveakmt-p-md.slivcdn.com/hls/live/2119921/cricodi_2911/HIN/master.m3u8?hdnea=exp=1796038541~acl=/*~id=95355461964476890013122592696175~hmac=e73a868d4d5f98d4c8aa41f67780633059369bc170c67b2fe4ef14241f6b46e0
+#EXTINF:-1 tvg-id="1090557402_TAM" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" tvg-chno="1090" ch-number="1090",Sony: India vs New Zealand [TAM] (1090)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://liveakmt-p-md.slivcdn.com/hls/live/2119931/cricodi_2911/ENG/master.m3u8?hdnea=exp=1795995268~acl=/*~id=52868812221016895563563140172937~hmac=b35a1612b2c4a3f12e2a410a5fef74838804e954b8f0e981e4a679d76f5bfdcd
-#EXTINF:-1 tvg-id="1090557266_TEL" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" tvg-chno="1091" ch-number="1091",Sony: ACC Men's Asia Cup Rising Stars [TEL] (1091)
+https://liveakmt-p-md.slivcdn.com/hls/live/2119931/cricodi_2911/ENG/master.m3u8?hdnea=exp=1796038541~acl=/*~id=95355461964476890013122592696175~hmac=e73a868d4d5f98d4c8aa41f67780633059369bc170c67b2fe4ef14241f6b46e0
+#EXTINF:-1 tvg-id="1090557402_TEL" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" tvg-chno="1091" ch-number="1091",Sony: India vs New Zealand [TEL] (1091)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://liveakmt-p-md.slivcdn.com/hls/live/2119931/cricodi_2911/ENG/master.m3u8?hdnea=exp=1795995268~acl=/*~id=52868812221016895563563140172937~hmac=b35a1612b2c4a3f12e2a410a5fef74838804e954b8f0e981e4a679d76f5bfdcd
-#EXTINF:-1 tvg-id="1090557266_KAN" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" tvg-chno="1092" ch-number="1092",Sony: ACC Men's Asia Cup Rising Stars [KAN] (1092)
+https://liveakmt-p-md.slivcdn.com/hls/live/2119931/cricodi_2911/ENG/master.m3u8?hdnea=exp=1796038541~acl=/*~id=95355461964476890013122592696175~hmac=e73a868d4d5f98d4c8aa41f67780633059369bc170c67b2fe4ef14241f6b46e0
+#EXTINF:-1 tvg-id="1090557402_KAN" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" tvg-chno="1092" ch-number="1092",Sony: India vs New Zealand [KAN] (1092)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://liveakmt-p-md.slivcdn.com/hls/live/2119931/cricodi_2911/ENG/master.m3u8?hdnea=exp=1795995268~acl=/*~id=52868812221016895563563140172937~hmac=b35a1612b2c4a3f12e2a410a5fef74838804e954b8f0e981e4a679d76f5bfdcd
+https://liveakmt-p-md.slivcdn.com/hls/live/2119931/cricodi_2911/ENG/master.m3u8?hdnea=exp=1796038541~acl=/*~id=95355461964476890013122592696175~hmac=e73a868d4d5f98d4c8aa41f67780633059369bc170c67b2fe4ef14241f6b46e0
 #EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/66RZfCPg/Screenshot-2024-01-15-22-01-44-34-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1093" ch-number="1093",TNT Sports 1 (1093)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
