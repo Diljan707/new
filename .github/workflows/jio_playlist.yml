@@ -42,51 +42,74 @@ jobs:
           cd jiotv_work
           python -u -c '
           import os, re, requests
+          from concurrent.futures import ThreadPoolExecutor, as_completed
 
           sources = [
-              "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=3000&country=IN&ssl=all&anonymity=all",
+              "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=4000&country=IN&ssl=all&anonymity=all",
+              "https://proxylist.geonode.com/api/proxy-list?country=IN&protocols=http%2Chttps&limit=100&page=1&sort_by=lastChecked&sort_type=desc",
+              "https://www.proxy-list.download/api/v1/get?type=http&country=IN",
+              "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt",
               "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
           ]
-          proxies = []
+
+          candidates = []
+          seen = set()
+
+          def add_proxy(p):
+              p = p.strip()
+              if not p.startswith("http"):
+                  p = f"http://{p}"
+              if re.match(r"^http://\d{1,3}(\.\d{1,3}){3}:\d{2,5}$", p) and p not in seen:
+                  seen.add(p)
+                  candidates.append(p)
+
           for url in sources:
               try:
                   r = requests.get(url, timeout=8)
-                  if r.status_code == 200:
+                  if r.status_code != 200:
+                      continue
+                  if "geonode" in url:
+                      for item in r.json().get("data", []):
+                          ip, port = item.get("ip"), item.get("port")
+                          if ip and port:
+                              add_proxy(f"{ip}:{port}")
+                  else:
                       for line in r.text.splitlines():
-                          line = line.strip()
-                          if re.match(r"^\d{1,3}(\.\d{1,3}){3}:\d{2,5}$", line):
-                              proxies.append(f"http://{line}")
+                          add_proxy(line)
               except Exception:
                   pass
 
-          # Deduplicate and cap test count so runner never hangs
-          seen = set()
-          candidates = []
-          for p in proxies:
-              if p not in seen:
-                  seen.add(p)
-                  candidates.append(p)
-          candidates = candidates[:40]
-          print(f"Testing up to {len(candidates)} candidate proxies...")
+          candidates = candidates[:80]
+          print(f"Testing {len(candidates)} candidate proxies in parallel...")
+
+          test_url = "https://jiotvapi.cdn.jio.com/apis/v1.3/getMobileChannelList/get/?os=android&devicetype=phone"
+
+          def check_proxy(p):
+              try:
+                  resp = requests.get(
+                      test_url,
+                      proxies={"http": p, "https": p},
+                      timeout=3,
+                  )
+                  if resp.status_code == 200 and "result" in resp.text:
+                      return p
+              except Exception:
+                  return None
+              return None
 
           working = None
-          for p in candidates:
-              try:
-                  r = requests.get(
-                      "https://jiotvapi.cdn.jio.com/apis/v1.3/getMobileChannelList/get/?os=android&devicetype=phone",
-                      proxies={"http": p, "https": p},
-                      timeout=4,
-                  )
-                  if r.status_code == 200 and "result" in r.text:
-                      working = p
-                      print("Found working proxy:", p)
+          with ThreadPoolExecutor(max_workers=20) as ex:
+              futures = [ex.submit(check_proxy, p) for p in candidates]
+              for fut in as_completed(futures):
+                  res = fut.result()
+                  if res:
+                      working = res
                       break
-              except Exception:
-                  continue
 
           if working:
               os.environ["HTTP_PROXY"] = working
               os.environ["HTTPS_PROXY"] = working
+              print("Using working proxy:", working)
           else:
               print("No working proxy found; running direct.")
 
