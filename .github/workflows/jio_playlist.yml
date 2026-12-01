@@ -1,20 +1,19 @@
-name: Generate Safe Playlist
+name: jio
 
 on:
   schedule:
     - cron: "0 */4 * * *"
   workflow_dispatch:
   repository_dispatch:
-    types: [run-playlist]
+    types:
+      - jio
+
+permissions:
+  contents: write
 
 jobs:
-  build:
+  build-playlist:
     runs-on: ubuntu-latest
-
-    permissions:
-      contents: write
-      actions: write
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -22,67 +21,134 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.10"
+          python-version: "3.11"
 
       - name: Install dependencies
-        run: |
-          python3 -m pip install --upgrade pip
-          pip install requests beautifulsoup4 urllib3
+        run: python -m pip install --upgrade pip requests beautifulsoup4
 
-      - name: Write generator.py from Secret if provided
+      - name: Extract JioTV folder from secret
         env:
-          SCRIPT_CONTENT: ${{ secrets.GENERATOR_SCRIPT }}
+          JIO_FOLDER_B64: ${{ secrets.JIO_FOLDER_B64 }}
         run: |
-          python3 -c "
-          import os, shutil
-          content = os.environ.get('SCRIPT_CONTENT', '')
-          if content.strip():
-              with open('generator.py', 'w', encoding='utf-8') as f:
-                  f.write(content)
-              print('[+] Wrote generator.py from GENERATOR_SCRIPT secret.')
-          elif os.path.exists('generator.py'):
-              print('[*] Using existing generator.py in repo.')
-          elif os.path.exists('playlist.py'):
-              shutil.copyfile('playlist.py', 'generator.py')
-              print('[*] Copied playlist.py to generator.py.')
+          python -u -c '
+          import base64, io, os, tarfile
+          raw = os.environ["JIO_FOLDER_B64"].strip().encode("utf-8")
+          data = base64.b64decode(raw)
+          os.makedirs("jiotv_work", exist_ok=True)
+          with tarfile.open(fileobj=io.BytesIO(data), mode="r:gz") as tf:
+              tf.extractall("jiotv_work")
+          print("Extracted:", os.listdir("jiotv_work"))
+          '
+
+      - name: Find working Indian proxy and run jio_mpd.py
+        run: |
+          cd jiotv_work
+          python -u -c '
+          import os, re, time, requests
+          from concurrent.futures import ThreadPoolExecutor, as_completed
+
+          os.environ["NO_PROXY"] = "github.com,raw.githubusercontent.com,objects.githubusercontent.com,localhost,127.0.0.1"
+          os.environ["no_proxy"] = os.environ["NO_PROXY"]
+
+          SOURCES = [
+              "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=5000&country=IN&ssl=all&anonymity=all",
+              "https://proxylist.geonode.com/api/proxy-list?country=IN&protocols=http%2Chttps&limit=100&page=1&sort_by=lastChecked&sort_type=desc",
+              "https://www.proxy-list.download/api/v1/get?type=http&country=IN",
+          ]
+
+          HEADERS = {
+              "User-Agent": "plaYtv/7.1.5 (Linux;Android 14) ExoPlayerLib/2.11.7",
+              "os": "android",
+              "devicetype": "phone",
+          }
+
+          TEST_URL = "https://jiotvapi.cdn.jio.com/apis/v1.3/getMobileChannelList/get/?os=android&devicetype=phone"
+
+          candidates = []
+          seen = set()
+
+          def add_proxy(raw):
+              p = raw.strip()
+              if not p.startswith("http://") and not p.startswith("https://"):
+                  p = f"http://{p}"
+              if re.match(r"^https?://\d{1,3}(\.\d{1,3}){3}:\d{2,5}$", p) and p not in seen:
+                  seen.add(p)
+                  candidates.append(p)
+
+          for url in SOURCES:
+              try:
+                  r = requests.get(url, timeout=10)
+                  if r.status_code == 200:
+                      if "geonode" in url:
+                          for item in r.json().get("data", []):
+                              ip, port = item.get("ip"), item.get("port")
+                              if ip and port:
+                                  add_proxy(f"{ip}:{port}")
+                      else:
+                          for line in r.text.splitlines():
+                              add_proxy(line)
+              except Exception as e:
+                  print(f"[WARN] Source failed ({url[:40]}...): {e}")
+
+          print(f"Total unique IN candidates: {len(candidates)}")
+
+          def test_one(proxy):
+              t0 = time.time()
+              try:
+                  resp = requests.get(
+                      TEST_URL,
+                      headers=HEADERS,
+                      proxies={"http": proxy, "https": proxy},
+                      timeout=5,
+                  )
+                  ms = int((time.time() - t0) * 1000)
+                  if resp.status_code == 200 and ("result" in resp.text or "code" in resp.text):
+                      return (ms, proxy, resp.status_code)
+              except Exception:
+                  return None
+              return None
+
+          working = []
+          with ThreadPoolExecutor(max_workers=25) as pool:
+              futures = [pool.submit(test_one, p) for p in candidates]
+              for fut in as_completed(futures):
+                  res = fut.result()
+                  if res:
+                      working.append(res)
+
+          working.sort(key=lambda x: x[0])
+
+          if working:
+              print(f"Found {len(working)} working proxies (fastest first):")
+              for ms, p, code in working[:10]:
+                  print(f"  {p}  -->  {ms} ms (HTTP {code})")
+              fastest = working[0][1]
+              os.environ["HTTP_PROXY"] = fastest
+              os.environ["HTTPS_PROXY"] = fastest
+              print("Using fastest proxy:", fastest)
           else:
-              raise RuntimeError('No GENERATOR_SCRIPT secret, generator.py, or playlist.py found!')
-          "
+              print("No working Indian proxy found from these lists right now; running direct.")
 
-      - name: Run script
-        env:
-          EVENT_NAME: ${{ github.event_name }}
-          DISPATCH_PAYLOAD: ${{ toJson(github.event.client_payload) }}
-          PLAYLIST_URL_1: ${{ github.event.client_payload.playlist_url_1 || secrets.PLAYLIST_URL_1 }}
-          PLAYLIST_URL_2: ${{ github.event.client_payload.playlist_url_2 || secrets.PLAYLIST_URL_2 }}
-          PLAYLIST_URL_3: ${{ github.event.client_payload.playlist_url_3 || secrets.PLAYLIST_URL_3 }}
-          IP_TOKEN_URL_1: ${{ github.event.client_payload.ip_token_url_1 || secrets.IP_TOKEN_URL_1 }}
-          IP_TOKEN_URL_2: ${{ github.event.client_payload.ip_token_url_2 || secrets.IP_TOKEN_URL_2 }}
-          IP_TOKEN_URL_3: ${{ github.event.client_payload.ip_token_url_3 || secrets.IP_TOKEN_URL_3 }}
+          exit_code = os.system("python -u jio_mpd.py --out jio.m3u")
+          raise SystemExit(exit_code >> 8 if exit_code > 255 else exit_code)
+          '
+          if [ -f jio.m3u ]; then
+            cp jio.m3u ../jio.m3u
+          elif [ -f playlist.m3u ]; then
+            cp playlist.m3u ../jio.m3u
+          else
+            echo "No playlist generated"
+            exit 1
+          fi
+
+      - name: Commit and push updated jio.m3u
         run: |
-          python3 -c "
-          import os
-          print('Triggered by:', os.environ.get('EVENT_NAME'))
-          "
-          python3 generator.py
-
-      - name: Commit and push updated playlists
-        run: |
-          git config --global user.name "GitHub Actions Bot"
-          git config --global user.email "actions@github.com"
-
-          BRANCH=$(git rev-parse --abbrev-ref HEAD)
-          git pull --rebase origin "$BRANCH" || true
-
-          git add playlist.m3u live_events.m3u || true
-          git diff --staged --quiet || git commit -m "Update playlists automatically [skip ci]"
-          git push origin "HEAD:$BRANCH"
-
-      - name: Delete old workflow runs to save storage
-        if: always()
-        uses: Mattraks/delete-workflow-runs@v2
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          repository: ${{ github.repository }}
-          retain_days: 0
-          keep_minimum_runs: 1
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add jio.m3u
+          if git diff --staged --quiet; then
+            echo "No changes in jio.m3u"
+          else
+            git commit -m "Update jio.m3u"
+            git push
+          fi
