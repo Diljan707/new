@@ -5,7 +5,8 @@ on:
     - cron: "0 */4 * * *"
   workflow_dispatch:
   repository_dispatch:
-    types: [update-jio]
+    types:
+      - update-jio
 
 permissions:
   contents: write
@@ -46,7 +47,6 @@ jobs:
           import os, re, time, requests
           from concurrent.futures import ThreadPoolExecutor, as_completed
 
-          # Keep GitHub traffic direct so jiotv.json never fails on a flaky proxy
           os.environ["NO_PROXY"] = "github.com,raw.githubusercontent.com,objects.githubusercontent.com,localhost,127.0.0.1"
           os.environ["no_proxy"] = os.environ["NO_PROXY"]
 
