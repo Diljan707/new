@@ -10,7 +10,7 @@
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_mdh-800300010.m3u8?hdnea=st=1796402591~exp=1796402891~acl=*~id=f9a9e33d-d928-43b9-a643-b7ebcaeea1ab~hmac=fd26e182ed1574b73d3a6b2becddd3bba8b7e96852d9cae7d324c13ec9a0712b&originpath=/linear/hls/pa/event/K6bUQpoZT2yoiEaS3Fkm6w/stream/c7c0eed9-17f8-4a1c-869a-7372a1e78270:TUL/master.m3u8
+https://sonydaimenew.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_mdh-800300010.m3u8?hdnea=st=1796407295~exp=1796407595~acl=*~id=465f5eeb-bf17-4e01-a350-5ce2662acf4c~hmac=401d011bfcd8638ab75261e1c797ae859d830d62d145f0f8780d39755defb83a&originpath=/linear/hls/pa/event/K6bUQpoZT2yoiEaS3Fkm6w/stream/50a9b97c-8050-4d38-9275-c8fc7506fd46:MRN2/master.m3u8
 #EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/66RZfCPg/Screenshot-2024-01-15-22-01-44-34-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1089" ch-number="1089",TNT Sports 1 (1089)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
