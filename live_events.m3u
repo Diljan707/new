@@ -5,12 +5,12 @@
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
 
-#EXTINF:-1 tvg-id="1090557878_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030430/1796113933973310_DP-World_27_Australian-Open_Day-2_landscape_thumb.jpg" tvg-chno="1088" ch-number="1088",Sony: DP World Tour [ENG] (1088)
+#EXTINF:-1 tvg-id="1090557879_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611719504995_DP-World_27_Nedbank-Golf-Challenge_Day2_landscape_thumb.jpg" tvg-chno="1088" ch-number="1088",Sony: DP World Tour [ENG] (1088)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120304/Golf_Cap0412/ENG/std_mdh-800300010.m3u8?hdnea=st=1796364099~exp=1796364399~acl=*~id=50304020-86db-49d1-87da-e90b7627c040~hmac=23ab723b47576b65b3d160433c4cd9a73e9b94876b3e607cf404d519fea643bb&originpath=/linear/hls/pa/event/Qm2GMP-bRE-qZiaZKmfvmQ/stream/e9f5f526-31c9-4f94-be4b-b71d81780fbb:ATL/master.m3u8
+https://sonydaimenew.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/std_mdh-800300010.m3u8?hdnea=st=1796369880~exp=1796370180~acl=*~id=ea9e1d36-5099-4e06-ad1d-24c5561cf80c~hmac=875399e2c1717c85d55d2cdd40041d5a269b7e77f9d4e65686f1c77cf88a5b1c&originpath=/linear/hls/pa/event/wdO8mORMRqi8l7ztwLnBiw/stream/ebb5cd23-d4f1-4894-921a-18f34552e286:ATL/master.m3u8
 #EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/66RZfCPg/Screenshot-2024-01-15-22-01-44-34-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1089" ch-number="1089",TNT Sports 1 (1089)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
