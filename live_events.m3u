@@ -10,7 +10,7 @@
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120303/Golf_Cap0512/ENG/std_mdh-800300010.m3u8?hdnea=st=1796437223~exp=1796437523~acl=*~id=f96cd8a3-260a-44d8-b43e-3db4088505a2~hmac=f2e59b69b7ced39d487a5a155d80a65554b50810e61c050c729c73e663ac208a&originpath=/linear/hls/pa/event/GdXyj0gmRmGkNncprYKFBQ/stream/f426c5f2-167c-4ea5-b653-b28b2c504268:TUL/master.m3u8
+https://sonydaimenew.akamaized.net/hls/live/2120303/Golf_Cap0512/ENG/std_mdh-800300010.m3u8?hdnea=st=1796450487~exp=1796450787~acl=*~id=800074d9-0f85-459d-aafe-453fd0938b3a~hmac=4846b993c85be5a6d772fa4b45b0a9ad55d3be79f36fee9d97493841d4f79e8e&originpath=/linear/hls/pa/event/GdXyj0gmRmGkNncprYKFBQ/stream/bc53f80c-4e30-4999-be18-d28a1be0de21:MRN2/master.m3u8
 #EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/66RZfCPg/Screenshot-2024-01-15-22-01-44-34-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1089" ch-number="1089",TNT Sports 1 (1089)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
