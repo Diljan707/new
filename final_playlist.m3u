@@ -4,14 +4,14 @@
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://dishmt.slivcdn.com/hls/live/2011671/SETHD/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH_SET_HD/2011671/SETHD/master.m3u8&adstack=MT-SSB&contentId=1000196515&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796689467~acl=*~id=15567844846284293467~hmac=7a480ff7308ebdc2347c93120fcec5b4e492118b3bde23a87f4035513db065b1&sku_name=Free
+https://dishmt.slivcdn.com/hls/live/2011671/SETHD/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH_SET_HD/2011671/SETHD/master.m3u8&adstack=MT-SSB&contentId=1000196515&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796691594~acl=*~id=15567844846284293467~hmac=ecb0c1bc0a7a72d5b9e07576c4cd0829e706eb2bc31458089f78d1fe18cb81f6&sku_name=Free
 
 #EXTINF:-1 tvg-id="8411791" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/a3b4f2b49a784a2ea6cbe0187b6de1fd/version/0",Sony SAB HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://dishmt.slivcdn.com/hls/live/2011749/SABHD/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH_SAB_HD/2011749/SABHD/master.m3u8&adstack=MT-SSB&contentId=1000196517&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796689467~acl=*~id=15567844846284293467~hmac=7a480ff7308ebdc2347c93120fcec5b4e492118b3bde23a87f4035513db065b1&sku_name=Free
+https://dishmt.slivcdn.com/hls/live/2011749/SABHD/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH_SAB_HD/2011749/SABHD/master.m3u8&adstack=MT-SSB&contentId=1000196517&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796691597~acl=*~id=15567844846284293467~hmac=9ec82c98685397d16fd8d1f9ffb8883204133f7fb3a0678d06ec1f61f436e136&sku_name=Free
 
 #EXTINF:-1 tvg-id="9487113" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/5348d74e05694732a49866a8378156d5/version/0",&Tv HD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -53,7 +53,7 @@ https://dw7qrjodgoy3w.cloudfront.net/live/media1/NEWS18_India/dash/NEWS18_India.
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://dishmt.slivcdn.com/hls/live/2011741/SonyPalSD/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH_PAL_SD/2011741/SonyPalSD/master.m3u8&adstack=MT-SSB&contentId=1000196514&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796689476~acl=*~id=15567844846284293467~hmac=f8309829f89f92f834bb3e46dc10a9e0657d3fc4e7bfe716825d7e6752ba8006&sku_name=Free
+https://dishmt.slivcdn.com/hls/live/2011741/SonyPalSD/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH_PAL_SD/2011741/SonyPalSD/master.m3u8&adstack=MT-SSB&contentId=1000196514&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796691612~acl=*~id=15567844846284293467~hmac=6c38a0383d404f2b145419de12aa742f345c51e576ce8bdf1161498cc2e1acf5&sku_name=Free
 
 #EXTINF:-1 tvg-id="9487112" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/75364a7b9f09477b9ee80016a6440b6b/version/0",&Pictures HD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -95,14 +95,14 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Cinema_HD/dash/Zee_Cinema_H
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://dishmt.slivcdn.com/hls/live/2011670/SonyMaxhd/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH_MAX_HD/2011670/SonyMaxhd/master.m3u8&adstack=MT-SSB&contentId=1000198052&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796689485~acl=*~id=15567844846284293467~hmac=69c7f6b17ecef3762f7bd3f129ca4983aa3550ef441c1dbaa8ed4e2e301ff3a5&sku_name=Free
+https://dishmt.slivcdn.com/hls/live/2011670/SonyMaxhd/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH_MAX_HD/2011670/SonyMaxhd/master.m3u8&adstack=MT-SSB&contentId=1000198052&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796691626~acl=*~id=15567844846284293467~hmac=e1ecf8ea141341d1ca10107cab47929f46580d51233f6e1fc1b5f9eb1b714fb1&sku_name=Free
 
 #EXTINF:-1 tvg-id="8411793" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/85de9e07019e4f58b4f939c68e5737af/version/0",Sony MAX 2
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://dishmt.slivcdn.com/hls/live/2011908/MAX2/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH_MAX2SD/2011908/MAX2/master.m3u8&adstack=MT-SSB&contentId=1000196522&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796689485~acl=*~id=15567844846284293467~hmac=69c7f6b17ecef3762f7bd3f129ca4983aa3550ef441c1dbaa8ed4e2e301ff3a5&sku_name=Free
+https://dishmt.slivcdn.com/hls/live/2011908/MAX2/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH_MAX2SD/2011908/MAX2/master.m3u8&adstack=MT-SSB&contentId=1000196522&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796691627~acl=*~id=15567844846284293467~hmac=625ea41b963a81eac4f21a0caffd1ddbab6b7518ae55e0e25f86fa5c0e92c2f6&sku_name=Free
 
 #EXTINF:-1 tvg-id="9624885" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/74146d693d6640009a5ed2db2e0c9643/version/0",Anmol Cinema 2
 #KODIPROP:inputstream=inputstream.adaptive
@@ -123,7 +123,7 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Anmol_Cinema/dash/Zee_Anmol
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://dishmt.slivcdn.com/hls/live/2011745/SonyMaxSD/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH_MAX_SD/2011745/SonyMaxSD/master.m3u8&adstack=MT-SSB&contentId=1000196518&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796689489~acl=*~id=15567844846284293467~hmac=61bb5442b3425b294121781965a871cec063e018cfcd87fb279db1761e4e6429&sku_name=Free
+https://dishmt.slivcdn.com/hls/live/2011745/SonyMaxSD/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH_MAX_SD/2011745/SonyMaxSD/master.m3u8&adstack=MT-SSB&contentId=1000196518&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796691642~acl=*~id=15567844846284293467~hmac=e41b36393496354864ce39fd1c7ff3add55a2bdb1a92bd5d60436b5bbd9350a1&sku_name=Free
 
 #EXTINF:-1 tvg-id="9624883" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/a4225f7d32c549638e3c8926a78079e6/version/0",Big Magic
 #KODIPROP:inputstream=inputstream.adaptive
@@ -137,7 +137,7 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Big_Magic/dash/Big_Magic.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://dishmt.slivcdn.com/hls/live/2011906/SonyWah/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH_WAH_SD/2011906/SonyWah/master.m3u8&adstack=MT-SSB&contentId=1000196519&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796689492~acl=*~id=15567844846284293467~hmac=7852ceec47da7770890b59e2056a141e957eabe9cefb92eaefeac9af648b0228&sku_name=Free
+https://dishmt.slivcdn.com/hls/live/2011906/SonyWah/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH_WAH_SD/2011906/SonyWah/master.m3u8&adstack=MT-SSB&contentId=1000196519&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796691657~acl=*~id=15567844846284293467~hmac=ba8109d6162fd59d0f5e1b4f10242679650b56281cce5cce4e2e7b558a010a53&sku_name=Free
 
 #EXTINF:-1 tvg-id="9487091" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/8ec419e798e644fca91ae4e11f182a1c/version/0",Zing
 #KODIPROP:inputstream=inputstream.adaptive
@@ -172,35 +172,35 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/9X_Jalwa/dash_fta/9X_Jalwa.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://dishmt.slivcdn.com/hls/live/2011748/PIXHD/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH_PIX_HD/2011748/PIXHD/master.m3u8&adstack=MT-SSB&contentId=1000198051&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796689496~acl=*~id=15567844846284293467~hmac=41836cae789a375e79dd30b5b366a67aa706867e81070cc9b42f1f579f9ceee7&sku_name=Free
+https://dishmt.slivcdn.com/hls/live/2011748/PIXHD/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH_PIX_HD/2011748/PIXHD/master.m3u8&adstack=MT-SSB&contentId=1000198051&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796691669~acl=*~id=15567844846284293467~hmac=814cdc652e64aa2cc7e2cd6aafb2b92b73438c67c5e9bd23cd9dbc37419b5e0a&sku_name=Free
 
 #EXTINF:-1 tvg-id="8411789" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/4103265cc2b241e995af6b88d5d5018d/version/1",Sony  Sports Ten 1 HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://dishmt.slivcdn.com/hls/live/2011747/TEN1HD/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH-TEN-1HD/2011747/TEN1HD/master.m3u8&adstack=MT-SSB&contentId=1000196527&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796689497~acl=*~id=15567844846284293467~hmac=dea9a68a36b1862143f99ffef23062f1aaae6b4d0a90903bd477aa10c326716c&sku_name=Free
+https://dishmt.slivcdn.com/hls/live/2011747/TEN1HD/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH-TEN-1HD/2011747/TEN1HD/master.m3u8&adstack=MT-SSB&contentId=1000196527&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796691676~acl=*~id=15567844846284293467~hmac=c4359728b891dbe2dcf06406dc6bf714813ecacf9f2d62ae77fd1df67aed0508&sku_name=Free
 
 #EXTINF:-1 tvg-id="8411794" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/d96e78f3aa6345f3948e79cf0519a724/version/0",Sony Sports Ten 2 HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://dishmt.slivcdn.com/hls/live/2020434/TEN2HD/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH-TEN-2HD/2020434/TEN2HD/master.m3u8&adstack=MT-SSB&contentId=1000196526&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796689497~acl=*~id=15567844846284293467~hmac=dea9a68a36b1862143f99ffef23062f1aaae6b4d0a90903bd477aa10c326716c&sku_name=Free
+https://dishmt.slivcdn.com/hls/live/2020434/TEN2HD/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH-TEN-2HD/2020434/TEN2HD/master.m3u8&adstack=MT-SSB&contentId=1000196526&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796691678~acl=*~id=15567844846284293467~hmac=753949e7c40e3e5d6b5917c09b13261dbd127f64417b62ff4150338f87949c3c&sku_name=Free
 
 #EXTINF:-1 tvg-id="8411803" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/802e9ef66e73464183105bc24aa6005e/version/0",Sony Sports Ten 3 HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH-TEN-3HD/2020591/TEN3HD/master.m3u8&adstack=MT-SSB&contentId=1000196525&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796689498~acl=*~id=15567844846284293467~hmac=3c7d8dc8056df1935d9bea8c7aaa4366fd021a3fe0b237fbd8a4c5281218de44&sku_name=Free
+https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH-TEN-3HD/2020591/TEN3HD/master.m3u8&adstack=MT-SSB&contentId=1000196525&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796691679~acl=*~id=15567844846284293467~hmac=d131ba55eaffc21f46cdf8d59c8fdf167dfd0a64fddae3d82dddf854b5ce2920&sku_name=Free
 
 #EXTINF:-1 tvg-id="8411788" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/2e1aca52a19c43febb0219c68511083b/version/0",Sony Sports Ten 5 HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://dishmt.slivcdn.com/hls/live/2020593/SONYSIXHD/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH-SIX-HD/2020593/SONYSIXHD/master.m3u8&adstack=MT-SSB&contentId=1000196528&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796689498~acl=*~id=15567844846284293467~hmac=3c7d8dc8056df1935d9bea8c7aaa4366fd021a3fe0b237fbd8a4c5281218de44&sku_name=Free
+https://dishmt.slivcdn.com/hls/live/2020593/SONYSIXHD/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH-SIX-HD/2020593/SONYSIXHD/master.m3u8&adstack=MT-SSB&contentId=1000196528&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796691679~acl=*~id=15567844846284293467~hmac=d131ba55eaffc21f46cdf8d59c8fdf167dfd0a64fddae3d82dddf854b5ce2920&sku_name=Free
 
 #EXTINF:-1 tvg-id="9450546" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/83301da1b2174c6fadf435b5bdab6b90/version/0",Eurosport HD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -319,7 +319,7 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bihar_Jharkhand/dash/Zee_Bi
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://dishmt.slivcdn.com/hls/live/2011740/SonyMarathi/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH_MARATHI_SD/2011740/SonyMarathi/master.m3u8&adstack=MT-SSB&contentId=1000196521&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796689515~acl=*~id=15567844846284293467~hmac=fade88be864ac688ffc531da0111e242c26397bcedd024b65aa23dfec2de2deb&sku_name=Free
+https://dishmt.slivcdn.com/hls/live/2011740/SonyMarathi/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH_MARATHI_SD/2011740/SonyMarathi/master.m3u8&adstack=MT-SSB&contentId=1000196521&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796691725~acl=*~id=15567844846284293467~hmac=842b69f3829d5c6d224c767b26ff2011b19ee804da7abc35411db917e8b6b1fc&sku_name=Free
 
 #EXTINF:-1 tvg-id="9825963" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/3dd06e1b5f9f498987b4bad81a153c56/version/0",Zee MP Chattisgarh
 #KODIPROP:inputstream=inputstream.adaptive
@@ -410,7 +410,7 @@ https://wbd.skandha.tv/Turbo_India/Turbo_India.isml/.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://dishmt.slivcdn.com/hls/live/2011907/SonyBBCEarthHD/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH_BBC_EARTH/2011907/SonyBBCEarthHD/master.m3u8&adstack=MT-SSB&contentId=1000198050&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796689533~acl=*~id=15567844846284293467~hmac=883ecdab8f477945a82aa8072d03910a686525dd0f2684553ebd76ab0b1c2571&sku_name=Free
+https://dishmt.slivcdn.com/hls/live/2011907/SonyBBCEarthHD/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH_BBC_EARTH/2011907/SonyBBCEarthHD/master.m3u8&adstack=MT-SSB&contentId=1000198050&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796691784~acl=*~id=15567844846284293467~hmac=380bea14b8a40641b53dd5ee0ca1de157c92db50f242f29662cd11609b29bfa0&sku_name=Free
 
 #EXTINF:-1 tvg-id="9450548" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/54f22094a214425ba0b1c095cd0c5c0c/version/0",TLC HD World India
 #KODIPROP:inputstream=inputstream.adaptive
@@ -592,7 +592,7 @@ https://live-kanaknews.videostech.cloud/master.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://dishmt.slivcdn.com/hls/live/2011641/SonyAathSD/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH_AATH_SD/2011641/SonyAathSD/master.m3u8&adstack=MT-SSB&contentId=1000196520&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796689563~acl=*~id=15567844846284293467~hmac=f940402d554d5dee146b1afe55de3f8e7c878272a465d92dccd4e62fc01f2526&sku_name=Free
+https://dishmt.slivcdn.com/hls/live/2011641/SonyAathSD/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH_AATH_SD/2011641/SonyAathSD/master.m3u8&adstack=MT-SSB&contentId=1000196520&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796691837~acl=*~id=15567844846284293467~hmac=fea3e32008e02cc532b5a5492978b3ff848c21fdd7c34cefdb4bc5f27e7c8736&sku_name=Free
 
 #EXTINF:-1 tvg-id="9504796" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/dd74c3cd17ff4baca804bce74b811384/version/0",Zee Bangla HD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -676,7 +676,7 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Cinemalu_HD/dash/Zee_Cinema
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH-TEN-4HD/2020589/ten4hd/master.m3u8&adstack=MT-SSB&contentId=1000196524&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796689578~acl=*~id=15567844846284293467~hmac=0ed662875a15e8469c6cd7255626a6526e85f43ce216cfb88ae21a15512f3a3f&sku_name=Free
+https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH-TEN-4HD/2020589/ten4hd/master.m3u8&adstack=MT-SSB&contentId=1000196524&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796691903~acl=*~id=15567844846284293467~hmac=28fa364d7c39bcba93d8b939fc7b21f0d0b40d7bc2b8dfc997da4bd7e434171e&sku_name=Free
 
 #EXTINF:-1 tvg-id="9811658" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/4259c7fc42c7460e80e074515ba425bf/version/0",HMTV
 #KODIPROP:inputstream=inputstream.adaptive
@@ -704,7 +704,7 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Power/dash/Zee_Power.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://dishmt.slivcdn.com/hls/live/2020589/ten4kannada/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH-TEN-4KAN/2020589/ten4hd/master.m3u8&adstack=MT-SSB&contentId=1090545738&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796689584~acl=*~id=15567844846284293467~hmac=ac13bb45db7c4f3df943a458de9414eceaf563a99214d0c2573305d46f0d035e&sku_name=Free
+https://dishmt.slivcdn.com/hls/live/2020589/ten4kannada/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH-TEN-4KAN/2020589/ten4hd/master.m3u8&adstack=MT-SSB&contentId=1090545738&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796691913~acl=*~id=15567844846284293467~hmac=0a18136098ddf176b14b9640555c265654f9510878161e088caaa63f5b9c2b38&sku_name=Free
 
 #EXTINF:-1 tvg-id="9811839" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/ca7916aaa4dc43a8b8a8fdfcb1201fe8/version/0",Power TV
 #KODIPROP:inputstream=inputstream.adaptive
@@ -746,7 +746,7 @@ httpS://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Thirai_SD/dash/Zee_Thirai_S
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH-TEN-4SD/2020437/ten4sd/master.m3u8&adstack=MT-SSB&contentId=1000198046&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796689588~acl=*~id=15567844846284293467~hmac=239f68886daa34c707abbfb2528fe15a8701fde2aaa384c7a1329030e06fa854&sku_name=Free
+https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?originpath=/v1/master/cf6c1a8acbbb40a9b94e083a0c84baaf7d037980/DISH-TEN-4SD/2020437/ten4sd/master.m3u8&adstack=MT-SSB&contentId=1000198046&cpCustomerId=6284293467&deviceId=DishLinearDigital-Server&partner=DishLinearDigital&partnerId=1556784484&platform=WEB&user-agent=Go-http-client/2.0&hdnea=exp=1796691922~acl=*~id=15567844846284293467~hmac=196cb74d4ff63523d533ae996d2018c182a0db05e1ac9412f6d89732e45cbfe9&sku_name=Free
 
 #EXTINF:-1 tvg-id="9811700" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/bce5d12b1bed46ec9556482ceb63b5f2/version/0",Makkal TV
 #KODIPROP:inputstream=inputstream.adaptive
