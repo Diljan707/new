@@ -5,97 +5,31 @@
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
 
-#EXTINF:-1 tvg-id="1090558118_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg" tvg-chno="1088" ch-number="1088",Sony: UEFA Champions League [ENG] (1088)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120308/Footlive0812/ENG/std_mdh-800300010.m3u8?hdnea=st=1796760461~exp=1796760761~acl=*~id=d34821c2-956c-48b2-bd7e-3676f83ca36f~hmac=f65a565bc2c7ab058f4ce1def967adcc92b4fccce8f98d9ae4ca16992206146a&originpath=/linear/hls/pa/event/TzRKgOexRau3vpsrjIUu1Q/stream/544942d1-b8cb-4f7f-994b-ec0531e1b813:DLS/master.m3u8
-#EXTINF:-1 tvg-id="1090558118_HIN" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg" tvg-chno="1089" ch-number="1089",Sony: UEFA Champions League [HIN] (1089)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120308/Footlive0812/ENG/std_mdh-800300010.m3u8?hdnea=st=1796760461~exp=1796760761~acl=*~id=8596294c-0ecb-4b4b-a58e-1a1347ea6b0a~hmac=cf86a7f7b5397bfdfba85e1b49c4ecfa29aa7ab82a5965a8d19a33d644b3c2df&originpath=/linear/hls/pa/event/TzRKgOexRau3vpsrjIUu1Q/stream/cb85a649-6a37-4098-a5eb-57ba005a6e66:DLS/master.m3u8
-#EXTINF:-1 tvg-id="1090558118_TAM" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg" tvg-chno="1090" ch-number="1090",Sony: UEFA Champions League [TAM] (1090)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120308/Footlive0812/ENG/std_mdh-800300010.m3u8?hdnea=st=1796760461~exp=1796760761~acl=*~id=565273fd-79ff-4ffd-9790-05149b87b116~hmac=5bc219949af472c518521d879f03a2ac128145abfea0d15cae05005d291a32de&originpath=/linear/hls/pa/event/TzRKgOexRau3vpsrjIUu1Q/stream/ca229fbe-e633-44c2-a9fc-8025ceb49d2f:DLS/master.m3u8
-#EXTINF:-1 tvg-id="1090558118_TEL" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg" tvg-chno="1091" ch-number="1091",Sony: UEFA Champions League [TEL] (1091)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120308/Footlive0812/ENG/std_mdh-800300010.m3u8?hdnea=st=1796760461~exp=1796760761~acl=*~id=d745fbf2-f4ab-41d1-9af6-92eeabd253fe~hmac=36985a6f7fe566904d45d9eae3695862d90bbf164ed9a57894491778255388a4&originpath=/linear/hls/pa/event/TzRKgOexRau3vpsrjIUu1Q/stream/0a62881b-5bc7-4146-a4a8-398514878c05:TUL/master.m3u8
-#EXTINF:-1 tvg-id="1090558118_KAN" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg" tvg-chno="1092" ch-number="1092",Sony: UEFA Champions League [KAN] (1092)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120308/Footlive0812/ENG/std_mdh-800300010.m3u8?hdnea=st=1796760461~exp=1796760761~acl=*~id=8157f368-aa7a-4015-b2dc-47d72ab5f718~hmac=43c1df27d9877213ba48efbb5b93bec7d3ac16bed2d7a61889af7192ca3099c7&originpath=/linear/hls/pa/event/TzRKgOexRau3vpsrjIUu1Q/stream/30673c26-ed2c-4c34-8fcc-db1e54e8fc3f:CHS/master.m3u8
-#EXTINF:-1 tvg-id="1090558117_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795619398975705_UCL26_Aston-Villa-vs-PSG_live_landscape_thumb.jpg" tvg-chno="1093" ch-number="1093",Sony: UEFA Champions League [ENG] (1093)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2094589/Footlive0812/ENG/std_mdh-800300010.m3u8?hdnea=st=1796760461~exp=1796760761~acl=*~id=bbf150ad-02d6-4d0e-9b81-6bcd90ff18fc~hmac=8bd91f6ceff5ece3a2d20589e472dfb73c9fa163621d595db88baeb9317227c3&originpath=/linear/hls/pa/event/PGdKeGkzQ4-je3AX8C8csw/stream/e6378a45-c111-4b9f-9b7a-9d15a3afe4e1:TUL/master.m3u8
-#EXTINF:-1 tvg-id="1090558120_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795672896301264_UCL26_Man-United-vs-RB-Leipzig_live_landscape_thumb.jpg" tvg-chno="1095" ch-number="1095",Sony: UEFA Champions League [ENG] (1095)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2094587/Footlive0812/ENG/std_mdh-800300010.m3u8?hdnea=st=1796760461~exp=1796760761~acl=*~id=d4a9dc3c-528a-4e67-ab35-9a5cb45a968c~hmac=9ae0134b0966604dd53d1c6bbed7f89802537827b5155a3c52957d98a9fbeb9f&originpath=/linear/hls/pa/event/u5QstzpKTJGWhEZbsA_7Ng/stream/bc2aa217-da8f-406b-a4a9-096e25717f51:DLS/master.m3u8
-#EXTINF:-1 tvg-id="1090558119_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030369/1795621942432121_UCL26_Bayern_vsSlavia-Praha_live_landscape_thumb.jpg" tvg-chno="1096" ch-number="1096",Sony: UEFA Champions League [ENG] (1096)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120303/Footlive0812/ENG/std_mdh-800300010.m3u8?hdnea=st=1796760461~exp=1796760761~acl=*~id=d17f78b5-2754-4314-bd43-520984854d86~hmac=706214da1bffe4cb07c41846f0e2e8075a5596596b7b507584f63e359f7eb7d0&originpath=/linear/hls/pa/event/QBKr7YPhS3mRxEVsxKqx4g/stream/36ae3557-670f-4aeb-ac01-228ab1f2a8b1:TUL/master.m3u8
-#EXTINF:-1 tvg-id="1090558116_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795619041141706_UCL26_Roma-vs-Sporting_live_landscape_thumb.jpg" tvg-chno="1097" ch-number="1097",Sony: UEFA Champions League [ENG] (1097)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120305/footlive0812/ENG/std_mdh-800300010.m3u8?hdnea=st=1796760461~exp=1796760761~acl=*~id=e92cd016-deff-4c1e-aab0-54fb780e81fd~hmac=ce2f4ad52164f9dbf85be2c02a88714ce47e17ca49bc714bc15c74f6cab02f96&originpath=/linear/hls/pa/event/FpkZw68FQKSEBeSHfi0nYA/stream/c9bb13e4-926f-485f-a413-860c15eda2ab:DLS/master.m3u8
-#EXTINF:-1 tvg-id="1090558115_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795615604861705_UCL26_Athens-FC-vs-Galatasaray_live_landscape_thumb.jpg" tvg-chno="1098" ch-number="1098",Sony: UEFA Champions League [ENG] (1098)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2018457/Footlive0812/ENG/std_mdh-800300010.m3u8?hdnea=st=1796760461~exp=1796760761~acl=*~id=3997133b-ddd0-4f47-bc08-d32040a49047~hmac=ea9c9109e8ba7f4da94622b1c1fc5933095a3f18f737e3b75f5a32dcedce7153&originpath=/linear/hls/pa/event/i3W424xBTFmjSHum4gdPbA/stream/39aa83eb-a073-4678-acc5-3e20c5f65546:DLS/master.m3u8
-#EXTINF:-1 tvg-id="1090558121_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795673357787264_UCL26_Napoli-vs-Club-Brugge_live_landscape_thumb.jpg" tvg-chno="1099" ch-number="1099",Sony: UEFA Champions League [ENG] (1099)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120304/Footlive0812/ENG/std_mdh-800300010.m3u8?hdnea=st=1796760461~exp=1796760761~acl=*~id=f3dc6e38-79dc-4c42-be1a-33d60724f608~hmac=0e8bf0c39d5a73c919039aed3c10658745f2cb9788ed09d3d402cdeb8d5b0148&originpath=/linear/hls/pa/event/NAeVYoCXSrmaDzKEBPucuw/stream/991f003a-2302-4d72-94a7-695bcbcc30a6:DLS/master.m3u8
-#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/66RZfCPg/Screenshot-2024-01-15-22-01-44-34-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1100" ch-number="1100",TNT Sports 1 (1100)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/66RZfCPg/Screenshot-2024-01-15-22-01-44-34-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1088" ch-number="1088",TNT Sports 1 (1088)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/rsYyzsV2/Screenshot-2024-01-15-23-11-32-86-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1101" ch-number="1101",TNT Sports 2 (1101)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/rsYyzsV2/Screenshot-2024-01-15-23-11-32-86-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1089" ch-number="1089",TNT Sports 2 (1089)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/NFWhWHGF/Screenshot-2024-01-15-23-12-20-61-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1102" ch-number="1102",TNT Sports 3 (1102)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/NFWhWHGF/Screenshot-2024-01-15-23-12-20-61-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1090" ch-number="1090",TNT Sports 3 (1090)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
-#EXTINF:-1 group-title="Live events" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/6b/TNT_Sports_4_logo.png" tvg-chno="1104" ch-number="1104",TNT Sports 4 (1104)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/6b/TNT_Sports_4_logo.png" tvg-chno="1091" ch-number="1091",TNT Sports 4 (1091)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
-#EXTINF:-1 group-title="Live events" tvg-logo="https://dnl.tntsports.co.uk/sd/img/structured-data/tntsports.jpg" tvg-chno="1106" ch-number="1106",TNT Sports 5 (1106)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://dnl.tntsports.co.uk/sd/img/structured-data/tntsports.jpg" tvg-chno="1092" ch-number="1092",TNT Sports 5 (1092)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
