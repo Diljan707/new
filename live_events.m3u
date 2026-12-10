@@ -10,7 +10,7 @@
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120308/criclive1012/ENG/std_mdh-800300010.m3u8?hdnea=st=1796870353~exp=1796870653~acl=*~id=08ead4aa-ab73-43e0-b8d5-7e92ce3908de~hmac=a4b9e12ef4b97f605e165ce2c7b4f79fbc4e24597dbe29dcb5e21a7fa860a81d&originpath=/linear/hls/pa/event/WJgwumb_T1WR_Qf4m5caZQ/stream/26fef2fc-daff-4d8b-93df-54425a06ee9f:DLS/master.m3u8
+https://sonydaimenew.akamaized.net/hls/live/2120308/criclive1012/ENG/std_mdh-800300010.m3u8?hdnea=st=1796882499~exp=1796882799~acl=*~id=142c5e09-e991-4111-ab54-535a11d2d35f~hmac=a0f668b6c167513371e92cf2aa3b0a4fceb3f33c11844d5818ec4b1ad0a4842a&originpath=/linear/hls/pa/event/WJgwumb_T1WR_Qf4m5caZQ/stream/0b8c45d8-02ee-4c1c-a640-d7e4a36539b8:ATL/master.m3u8
 #EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/66RZfCPg/Screenshot-2024-01-15-22-01-44-34-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1044" ch-number="1044",TNT Sports 1 (1044)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
