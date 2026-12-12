@@ -369,31 +369,61 @@ https://denverisalive.github.io/Intro/Denver/token_expired.m3u8|User-Agent=Hotst
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
 
-#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/66RZfCPg/Screenshot-2024-01-15-22-01-44-34-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1043" ch-number="1043",TNT Sports 1 (1043)
+#EXTINF:-1 tvg-id="1090559173_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg" tvg-chno="1043" ch-number="1043",Sony: UFC 335 - Oliveira vs Lopes [ENG] (1043)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=null:null
+https://sonydaimenew.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_mdh-800300010.m3u8?hdnea=st=1797119444~exp=1797119744~acl=*~id=61ea4b8d-bfc8-4a72-8de8-e5d3d4e5ce6d~hmac=6fef1f1318209ce930bdb4ff9a7ecf8051fb7c7ee342d2ab20903d461af26ba2&originpath=/linear/hls/pa/event/jRQlKg2DQWa70jsLHUtxGA/stream/53eb0889-f825-4d1c-bd87-8eedf9f5a9c8:CHS/master.m3u8
+#EXTINF:-1 tvg-id="1090559173_HIN" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg" tvg-chno="1044" ch-number="1044",Sony: UFC 335 - Oliveira vs Lopes [HIN] (1044)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=null:null
+https://sonydaimenew.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_mdh-800300010.m3u8?hdnea=st=1797119444~exp=1797119744~acl=*~id=816bebe8-2523-4735-be3c-417cd3e2b002~hmac=1b1701bcec55eb6572ea8545061c9ed2f4ba0c5e6d45765ceefadc9e83c87fb5&originpath=/linear/hls/pa/event/jRQlKg2DQWa70jsLHUtxGA/stream/5029eafa-08a1-4adc-851e-7a29bc3d2408:TUL/master.m3u8
+#EXTINF:-1 tvg-id="1090559173_TAM" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg" tvg-chno="1045" ch-number="1045",Sony: UFC 335 - Oliveira vs Lopes [TAM] (1045)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=null:null
+https://sonydaimenew.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_mdh-800300010.m3u8?hdnea=st=1797119444~exp=1797119744~acl=*~id=b6b883ef-9f5e-4880-88fc-9212586c1b79~hmac=8a61c4b0aa5b2e761d88590aa2837133fa56045afcc77ecbc208a3f3858eed18&originpath=/linear/hls/pa/event/jRQlKg2DQWa70jsLHUtxGA/stream/43a1ac55-b679-474b-8507-7f0a13009fcc:DLS/master.m3u8
+#EXTINF:-1 tvg-id="1090559173_TEL" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg" tvg-chno="1046" ch-number="1046",Sony: UFC 335 - Oliveira vs Lopes [TEL] (1046)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=null:null
+https://sonydaimenew.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_mdh-800300010.m3u8?hdnea=st=1797119444~exp=1797119744~acl=*~id=c1de2568-8ce4-41bc-88c6-cb54445b5e85~hmac=e6e312422587428eae743164f533938b9427deb99855dbd34b5c3149a563ee78&originpath=/linear/hls/pa/event/jRQlKg2DQWa70jsLHUtxGA/stream/36f5f661-c8ab-4b12-b842-695ffffda538:TUL/master.m3u8
+#EXTINF:-1 tvg-id="1090559173_KAN" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg" tvg-chno="1047" ch-number="1047",Sony: UFC 335 - Oliveira vs Lopes [KAN] (1047)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=null:null
+https://sonydaimenew.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_mdh-800300010.m3u8?hdnea=st=1797119444~exp=1797119744~acl=*~id=b0e08c13-5354-4641-892e-e54c2be978c1~hmac=41498edf50ea0c60ccf87c6b066ab8471fdc70ea62163422e271fb3058896cf1&originpath=/linear/hls/pa/event/jRQlKg2DQWa70jsLHUtxGA/stream/0f6e65fa-bfd3-4b40-bc7f-795238aca278:DLS/master.m3u8
+#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/66RZfCPg/Screenshot-2024-01-15-22-01-44-34-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1048" ch-number="1048",TNT Sports 1 (1048)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/rsYyzsV2/Screenshot-2024-01-15-23-11-32-86-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1044" ch-number="1044",TNT Sports 2 (1044)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/rsYyzsV2/Screenshot-2024-01-15-23-11-32-86-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1049" ch-number="1049",TNT Sports 2 (1049)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/NFWhWHGF/Screenshot-2024-01-15-23-12-20-61-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1045" ch-number="1045",TNT Sports 3 (1045)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/NFWhWHGF/Screenshot-2024-01-15-23-12-20-61-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1050" ch-number="1050",TNT Sports 3 (1050)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
-#EXTINF:-1 group-title="Live events" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/6b/TNT_Sports_4_logo.png" tvg-chno="1046" ch-number="1046",TNT Sports 4 (1046)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/6b/TNT_Sports_4_logo.png" tvg-chno="1052" ch-number="1052",TNT Sports 4 (1052)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
-#EXTINF:-1 group-title="Live events" tvg-logo="https://dnl.tntsports.co.uk/sd/img/structured-data/tntsports.jpg" tvg-chno="1047" ch-number="1047",TNT Sports 5 (1047)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://dnl.tntsports.co.uk/sd/img/structured-data/tntsports.jpg" tvg-chno="1053" ch-number="1053",TNT Sports 5 (1053)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
