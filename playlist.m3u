@@ -369,12 +369,12 @@ https://denverisalive.github.io/Intro/Denver/token_expired.m3u8|User-Agent=Hotst
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
 
-#EXTINF:-1 tvg-id="1090559047_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796797074812479_NZ-W_vs_BAN-W_2nd-T20I_live_landscape_thumb.jpg" tvg-chno="1043" ch-number="1043",Sony: Bangladesh Women's vs New Zealand [ENG] (1043)
+#EXTINF:-1 tvg-id="1090559048_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030965/1796980847093863_AWCU19_12Dec_UAE_vs_Nepal_live_landscape_thumb.jpg" tvg-chno="1043" ch-number="1043",Sony: DP World Women's U19 Asia Cup [ENG] (1043)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120301/criclive1112/ENG/std_mdh-800300010.m3u8?hdnea=st=1797033702~exp=1797034002~acl=*~id=c33f786d-f8c3-4f89-bab5-496ac5040aa0~hmac=36b62e98df2590b436bb842274338af68c0902bfac4080e298a6e2926dd4481d&originpath=/linear/hls/pa/event/K6bUQpoZT2yoiEaS3Fkm6w/stream/a30d9920-5ca7-4135-bc70-50b083798d14:DLS/master.m3u8
+https://sonydaimenew.akamaized.net/hls/live/2120303/criclive1212/ENG/std_mdh-800300010.m3u8?hdnea=st=1797053335~exp=1797053635~acl=*~id=430cbd37-b1a8-4829-bc26-6e572b4e7946~hmac=0e0193b2c1e819bb95615ae5b38a09a7539ecd892fb5f693a1a4d78d79bea88d&originpath=/linear/hls/pa/event/GdXyj0gmRmGkNncprYKFBQ/stream/c9f67b01-8e0a-47e1-898d-97fd90c7dbcb:CHS/master.m3u8
 #EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/66RZfCPg/Screenshot-2024-01-15-22-01-44-34-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1044" ch-number="1044",TNT Sports 1 (1044)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
