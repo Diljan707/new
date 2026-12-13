@@ -10,31 +10,31 @@
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_mdh-800300010.m3u8?hdnea=st=1797119444~exp=1797119744~acl=*~id=61ea4b8d-bfc8-4a72-8de8-e5d3d4e5ce6d~hmac=6fef1f1318209ce930bdb4ff9a7ecf8051fb7c7ee342d2ab20903d461af26ba2&originpath=/linear/hls/pa/event/jRQlKg2DQWa70jsLHUtxGA/stream/53eb0889-f825-4d1c-bd87-8eedf9f5a9c8:CHS/master.m3u8
+https://sonydaimenew.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_mdh-800300010.m3u8?hdnea=st=1797120098~exp=1797120398~acl=*~id=b0be2d04-7469-4e1f-a4a5-5f8c6f99bcd6~hmac=09798d7831d16f849f9e4275546c51adaff6db2d40d19d4f8eacfdde9143dc29&originpath=/linear/hls/pa/event/jRQlKg2DQWa70jsLHUtxGA/stream/fe7aed0c-bce2-4d36-b004-7ca981927c70:DLS/master.m3u8
 #EXTINF:-1 tvg-id="1090559173_HIN" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg" tvg-chno="1044" ch-number="1044",Sony: UFC 335 - Oliveira vs Lopes [HIN] (1044)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_mdh-800300010.m3u8?hdnea=st=1797119444~exp=1797119744~acl=*~id=816bebe8-2523-4735-be3c-417cd3e2b002~hmac=1b1701bcec55eb6572ea8545061c9ed2f4ba0c5e6d45765ceefadc9e83c87fb5&originpath=/linear/hls/pa/event/jRQlKg2DQWa70jsLHUtxGA/stream/5029eafa-08a1-4adc-851e-7a29bc3d2408:TUL/master.m3u8
+https://sonydaimenew.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_mdh-800300010.m3u8?hdnea=st=1797120098~exp=1797120398~acl=*~id=6cd740a1-af94-47fc-9cfa-ba64d3ebbf94~hmac=b072df17cbfb0e355b6c794ebc371ad8798cc3cfa42535b2934401458d1106c9&originpath=/linear/hls/pa/event/jRQlKg2DQWa70jsLHUtxGA/stream/fb59dfe8-0f2e-4f45-95b4-52df475f188c:DLS/master.m3u8
 #EXTINF:-1 tvg-id="1090559173_TAM" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg" tvg-chno="1045" ch-number="1045",Sony: UFC 335 - Oliveira vs Lopes [TAM] (1045)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_mdh-800300010.m3u8?hdnea=st=1797119444~exp=1797119744~acl=*~id=b6b883ef-9f5e-4880-88fc-9212586c1b79~hmac=8a61c4b0aa5b2e761d88590aa2837133fa56045afcc77ecbc208a3f3858eed18&originpath=/linear/hls/pa/event/jRQlKg2DQWa70jsLHUtxGA/stream/43a1ac55-b679-474b-8507-7f0a13009fcc:DLS/master.m3u8
+https://sonydaimenew.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_mdh-800300010.m3u8?hdnea=st=1797120098~exp=1797120398~acl=*~id=d3619c5d-21c4-47b2-832f-3d9d7e0ae85a~hmac=3571bfda82d9b673a06979b1440e5cd73634b5c0e688c54c442a25f4ef9943e3&originpath=/linear/hls/pa/event/jRQlKg2DQWa70jsLHUtxGA/stream/6fac6c67-53fc-4389-965a-8776800e1f23:DLS/master.m3u8
 #EXTINF:-1 tvg-id="1090559173_TEL" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg" tvg-chno="1046" ch-number="1046",Sony: UFC 335 - Oliveira vs Lopes [TEL] (1046)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_mdh-800300010.m3u8?hdnea=st=1797119444~exp=1797119744~acl=*~id=c1de2568-8ce4-41bc-88c6-cb54445b5e85~hmac=e6e312422587428eae743164f533938b9427deb99855dbd34b5c3149a563ee78&originpath=/linear/hls/pa/event/jRQlKg2DQWa70jsLHUtxGA/stream/36f5f661-c8ab-4b12-b842-695ffffda538:TUL/master.m3u8
+https://sonydaimenew.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_mdh-800300010.m3u8?hdnea=st=1797120098~exp=1797120398~acl=*~id=f1febf2e-a80b-4afe-8be7-2df4ad201cac~hmac=3ac754c7234edd8bb108ea149dc7978916a7219de2270d0bd2de2858a528bd59&originpath=/linear/hls/pa/event/jRQlKg2DQWa70jsLHUtxGA/stream/0cffed38-d891-4ec2-a6f7-8cb18d0541dd:DLS/master.m3u8
 #EXTINF:-1 tvg-id="1090559173_KAN" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg" tvg-chno="1047" ch-number="1047",Sony: UFC 335 - Oliveira vs Lopes [KAN] (1047)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_mdh-800300010.m3u8?hdnea=st=1797119444~exp=1797119744~acl=*~id=b0e08c13-5354-4641-892e-e54c2be978c1~hmac=41498edf50ea0c60ccf87c6b066ab8471fdc70ea62163422e271fb3058896cf1&originpath=/linear/hls/pa/event/jRQlKg2DQWa70jsLHUtxGA/stream/0f6e65fa-bfd3-4b40-bc7f-795238aca278:DLS/master.m3u8
+https://sonydaimenew.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_mdh-800300010.m3u8?hdnea=st=1797120097~exp=1797120397~acl=*~id=1b7954a8-95b1-4dad-8eb2-fe1ab3d38616~hmac=522a3f53a3d27745dafbf9917c6d5506d72eb02db3100d6fe0390bb6e0839af4&originpath=/linear/hls/pa/event/jRQlKg2DQWa70jsLHUtxGA/stream/9f0ce485-238a-4bc8-b643-47211acbf396:TUL/master.m3u8
 #EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/66RZfCPg/Screenshot-2024-01-15-22-01-44-34-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1048" ch-number="1048",TNT Sports 1 (1048)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
