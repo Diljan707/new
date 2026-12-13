@@ -369,61 +369,31 @@ https://denverisalive.github.io/Intro/Denver/token_expired.m3u8|User-Agent=Hotst
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
 
-#EXTINF:-1 tvg-id="1090559214_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030978/1796975026372392_AWCU19_13Dec_India_vs_Pakistan_live_landscape_thumb.jpg" tvg-chno="1043" ch-number="1043",Sony: DP World Women's U19 Asia Cup [ENG] (1043)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2005444/criclive1312/ENG/std_mdh-800300010.m3u8?hdnea=st=1797164760~exp=1797165060~acl=*~id=3c6e2542-eb7d-4799-b834-9262614dbddc~hmac=cd12397946ac1c60307bddb6e484e06bd387da6f4ace665509de4eef1f639f6f&originpath=/linear/hls/pa/event/X3j0O-G-QEaPSp8yNcP9Jg/stream/8e9de8bb-1d42-446d-a57b-b203c1553a14:ATL/master.m3u8
-#EXTINF:-1 tvg-id="1090559232_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796236612740912_ISL26_MumbaiCityFC_vs_EastBengalFC_landscape_thumb.jpg" tvg-chno="1044" ch-number="1044",Sony: MG Indian Super League [ENG] (1044)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2094587/Footlive1312/ENG/std_mdh-800300010.m3u8?hdnea=st=1797164760~exp=1797165060~acl=*~id=0074001b-e307-43e9-9cd6-f941fe86f152~hmac=758172961494a24cac6e2f97e69c5b741d730f864d7df81bd8aef558d4396839&originpath=/linear/hls/pa/event/mcFsMOePSZ-X9b-Fk-PSJg/stream/4a5c2a76-603f-4c94-ac13-af3eab3f8f22:TUL/master.m3u8
-#EXTINF:-1 tvg-id="1090559232_HIN" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796236612740912_ISL26_MumbaiCityFC_vs_EastBengalFC_landscape_thumb.jpg" tvg-chno="1045" ch-number="1045",Sony: MG Indian Super League [HIN] (1045)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2094587/Footlive1312/ENG/std_mdh-800300010.m3u8?hdnea=st=1797164760~exp=1797165060~acl=*~id=7dd287ee-da6f-4f2c-ae17-6b799da303e4~hmac=a50fe846138773ac5ee41994f582afda5ce47c2cf8cfd099aac3d6ad7fdae4ce&originpath=/linear/hls/pa/event/mcFsMOePSZ-X9b-Fk-PSJg/stream/0e6afaeb-a961-4f1a-8948-ebdf6fe57d58:CHS/master.m3u8
-#EXTINF:-1 tvg-id="1090559232_BEN" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796236612740912_ISL26_MumbaiCityFC_vs_EastBengalFC_landscape_thumb.jpg" tvg-chno="1046" ch-number="1046",Sony: MG Indian Super League [BEN] (1046)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2094587/Footlive1312/ENG/std_mdh-800300010.m3u8?hdnea=st=1797164760~exp=1797165060~acl=*~id=f79f59b8-91ed-43e9-9a14-4be1d73b9a95~hmac=25c081016d5e1874fb97927f0ed9fa11640e3dc0ed99e3f2de6b650baa90daa8&originpath=/linear/hls/pa/event/mcFsMOePSZ-X9b-Fk-PSJg/stream/823091df-39c3-4c3e-90bd-47e65dc24e1d:CHS/master.m3u8
-#EXTINF:-1 tvg-id="1090559204_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117693695905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day4_landscape_thumb.jpg" tvg-chno="1047" ch-number="1047",Sony: DP World Tour [ENG] (1047)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_mdh-800300010.m3u8?hdnea=st=1797164760~exp=1797165060~acl=*~id=d976a389-12c5-4a1c-98a3-9f274020eac8~hmac=f5d27aab39af2da155bc1cb2ba312657f1ca7a519a4acfe21d72db5576dbefa6&originpath=/linear/hls/pa/event/QxO1b6g6Rd62SkzeDMED4Q/stream/6b844597-bd18-4946-a740-969a0b5dbd24:CHS/master.m3u8
-#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/66RZfCPg/Screenshot-2024-01-15-22-01-44-34-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1048" ch-number="1048",TNT Sports 1 (1048)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/66RZfCPg/Screenshot-2024-01-15-22-01-44-34-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1043" ch-number="1043",TNT Sports 1 (1043)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/rsYyzsV2/Screenshot-2024-01-15-23-11-32-86-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1049" ch-number="1049",TNT Sports 2 (1049)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/rsYyzsV2/Screenshot-2024-01-15-23-11-32-86-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1044" ch-number="1044",TNT Sports 2 (1044)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/NFWhWHGF/Screenshot-2024-01-15-23-12-20-61-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1050" ch-number="1050",TNT Sports 3 (1050)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/NFWhWHGF/Screenshot-2024-01-15-23-12-20-61-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1045" ch-number="1045",TNT Sports 3 (1045)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
-#EXTINF:-1 group-title="Live events" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/6b/TNT_Sports_4_logo.png" tvg-chno="1052" ch-number="1052",TNT Sports 4 (1052)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/6b/TNT_Sports_4_logo.png" tvg-chno="1046" ch-number="1046",TNT Sports 4 (1046)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
-#EXTINF:-1 group-title="Live events" tvg-logo="https://dnl.tntsports.co.uk/sd/img/structured-data/tntsports.jpg" tvg-chno="1053" ch-number="1053",TNT Sports 5 (1053)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://dnl.tntsports.co.uk/sd/img/structured-data/tntsports.jpg" tvg-chno="1047" ch-number="1047",TNT Sports 5 (1047)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
