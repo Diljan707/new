@@ -5,12 +5,12 @@
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
 
-#EXTINF:-1 tvg-id="1090559289_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030982/1796989686460392_AWCU19_14Dec_Sri_Lanka_vs_UAE_live_landscape_thumb.jpg" tvg-chno="1043" ch-number="1043",Sony: DP World Women's U19 Asia Cup [ENG] (1043)
+#EXTINF:-1 tvg-id="1090559299_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030990/1796992736941902_AWCU19_14Dec_Bangladesh_vs_Nepal_live_landscape_thumb.jpg" tvg-chno="1043" ch-number="1043",Sony: DP World Women's U19 Asia Cup [ENG] (1043)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120304/criclive1412/ENG/std_mdh-800300010.m3u8?hdnea=st=1797228720~exp=1797229020~acl=*~id=179563e9-a370-4363-adc0-961cd699502b~hmac=de92132f3397840741843c5be6228ab71b7c415216a0e83170c4a27bd9f016d5&originpath=/linear/hls/pa/event/b2DHSaEXR6WJt3Lf1U2hbw/stream/f8e7dc02-60a9-446e-9733-a487fff7482b:DLS/master.m3u8
+https://sonydaimenew.akamaized.net/hls/live/2120306/criclive1412/ENG/std_mdh-800300010.m3u8?hdnea=st=1797249699~exp=1797249999~acl=*~id=ae6c3b42-0cec-404b-a9f2-6ff7c938bf7f~hmac=0151166ec80023012e881fc217649eb8b8edf173a181206ed3c021bb1be9d1f3&originpath=/linear/hls/pa/event/jrKIOZsGTju4MxXaWpgU3w/stream/4cc9a33d-79bf-4a61-bedd-84d284f8670e:ATL/master.m3u8
 #EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/66RZfCPg/Screenshot-2024-01-15-22-01-44-34-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1044" ch-number="1044",TNT Sports 1 (1044)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
