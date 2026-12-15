@@ -374,13 +374,13 @@ https://denverisalive.github.io/Intro/Denver/token_expired.m3u8|User-Agent=Hotst
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120303/criclive1512/ENG/std_mdh-800300010.m3u8?hdnea=st=1797309758~exp=1797310058~acl=*~id=d100cbd7-14c8-4230-aded-409d72f16572~hmac=1bbc2203a8eaa48396875b38b1a56c40d4867c98588c93a2d92fa2ad8866902a&originpath=/linear/hls/pa/event/alWqozasSNeEIxePgYc3Og/stream/8ebc6257-6252-41c0-8143-da04df1dd3e6:ATL/master.m3u8
+https://sonydaimenew.akamaized.net/hls/live/2120303/criclive1512/ENG/std_mdh-800300010.m3u8?hdnea=st=1797314501~exp=1797314801~acl=*~id=cb1c6990-6558-4fa9-9196-84f1d2b3fdd2~hmac=0cbabcaacc64833c35091f7569416f8e7397402d458b86a41f3b9fa11a393e13&originpath=/linear/hls/pa/event/alWqozasSNeEIxePgYc3Og/stream/bb12cb53-d394-4fd7-9ec3-bfbc4a433290:CHS/master.m3u8
 #EXTINF:-1 tvg-id="1090559312_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796797257141479_NZ-W_vs_BAN-W_3rd-T20I_live_landscape_thumb.jpg" tvg-chno="1044" ch-number="1044",Sony: Bangladesh Women's vs New Zealand [ENG] (1044)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120301/criclive1512/ENG/std_mdh-800300010.m3u8?hdnea=st=1797309758~exp=1797310058~acl=*~id=a3180f95-38c0-4902-91d6-a04c7f2728fe~hmac=05bba4c973d4fd33ad0f6db4487f561f4509e3965591344a08d0c98dfd8ea8ba&originpath=/linear/hls/pa/event/HbYHMQi6RayDq1OFZ_-O-Q/stream/273f8f44-d8a6-4725-97f2-134be1cd5c48:ATL/master.m3u8
+https://sonydaimenew.akamaized.net/hls/live/2120301/criclive1512/ENG/std_mdh-800300010.m3u8?hdnea=st=1797314501~exp=1797314801~acl=*~id=722f3c6c-1f0c-4734-afc3-f633b5a93de8~hmac=4e6d73d747312c3097460f87a920a512a7781145914df1ab40e4362c1aab9759&originpath=/linear/hls/pa/event/HbYHMQi6RayDq1OFZ_-O-Q/stream/3120d4aa-b4c5-4d4f-add5-702d97d9090a:MRN2/master.m3u8
 #EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/66RZfCPg/Screenshot-2024-01-15-22-01-44-34-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1045" ch-number="1045",TNT Sports 1 (1045)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
