@@ -5,37 +5,79 @@
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
 
-#EXTINF:-1 tvg-id="1090559490_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031034/1797141624427820_AWCU19_15Dec_Bangladesh_vs_UAE_live_landscape_thumb.jpg" tvg-chno="1043" ch-number="1043",Sony: DP World Women's U19 Asia Cup [ENG] (1043)
+#EXTINF:-1 tvg-id="1090559495_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238729745912_ISL26_ChennaiyinFC_vs_Inter_Kashi_landscape_thumb.jpg" tvg-chno="1043" ch-number="1043",Sony: MG Indian Super League [ENG] (1043)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120299/criclive1612/ENG/std_mdh-800300010.m3u8?hdnea=st=1797400897~exp=1797401197~acl=*~id=f4f5d75b-3414-41c3-9175-27ed89beb9fe~hmac=044b34d506bfd935bd451225301eb4a598b1efcdb1252063e27daa9fca4b7ed9&originpath=/linear/hls/pa/event/_wNibTTjRKGbTJkQbT7_mQ/stream/7d4e83cb-0ff5-4902-ad95-cee897ab0df5:ATL/master.m3u8
-#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/66RZfCPg/Screenshot-2024-01-15-22-01-44-34-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1044" ch-number="1044",TNT Sports 1 (1044)
+https://sonydaimenew.akamaized.net/hls/live/2120304/footlive1612/ENG/std_mdh-800300010.m3u8?hdnea=st=1797422498~exp=1797422798~acl=*~id=0ef83bd7-ac0f-49df-a4c8-7bb5a79cba17~hmac=2b864490d990a442c66486eac678523798d47a881de7f0fa32834af1166da9a8&originpath=/linear/hls/pa/event/Wp7eXX6qSw29MPdmXF3pxw/stream/e9760a98-df99-435e-bf63-68f33e0ce58b:DLS/master.m3u8
+#EXTINF:-1 tvg-id="1090559495_HIN" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238729745912_ISL26_ChennaiyinFC_vs_Inter_Kashi_landscape_thumb.jpg" tvg-chno="1044" ch-number="1044",Sony: MG Indian Super League [HIN] (1044)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=null:null
+https://sonydaimenew.akamaized.net/hls/live/2120304/footlive1612/ENG/std_mdh-800300010.m3u8?hdnea=st=1797422498~exp=1797422798~acl=*~id=e8ebb197-bbe0-4925-a058-62402bff1d87~hmac=fb60307a0cc1a2d5732002de610e840d5bdd7da5d6b93ea7758d9aa781ef4895&originpath=/linear/hls/pa/event/Wp7eXX6qSw29MPdmXF3pxw/stream/20986dbf-ed48-4385-b69f-c514dfeed506:CHS/master.m3u8
+#EXTINF:-1 tvg-id="1090559495_TAM" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238729745912_ISL26_ChennaiyinFC_vs_Inter_Kashi_landscape_thumb.jpg" tvg-chno="1045" ch-number="1045",Sony: MG Indian Super League [TAM] (1045)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=null:null
+https://sonydaimenew.akamaized.net/hls/live/2120304/footlive1612/ENG/std_mdh-800300010.m3u8?hdnea=st=1797422498~exp=1797422798~acl=*~id=f61a3618-531e-48e1-a74f-eb1027a2792a~hmac=e64f339485c252d5e8ed5faf9d8a6edef63872baad7384eb6b4fb5da20d2f85d&originpath=/linear/hls/pa/event/Wp7eXX6qSw29MPdmXF3pxw/stream/7eba128c-ef79-4456-9ed2-303cbd6320ff:DLS/master.m3u8
+#EXTINF:-1 tvg-id="1090559492_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031035/1797142168387720_AWCU19_15Dec_Sri_Lanka_vs_Nepal_live_landscape_thumb.jpg" tvg-chno="1046" ch-number="1046",Sony: DP World Women's U19 Asia Cup [ENG] (1046)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=null:null
+https://sonydaimenew.akamaized.net/hls/live/2120300/criclive1612/ENG/std_mdh-800300010.m3u8?hdnea=st=1797422498~exp=1797422798~acl=*~id=adace7b0-5a05-4e7a-b987-c14c328aebb2~hmac=5393283ef9db94ef3deea20dff6f61f1f457a12b42874714eda913296f9a7807&originpath=/linear/hls/pa/event/9A4DX-S5TZ620VNPpLJbng/stream/6e3d6d3c-787d-4ff8-8495-d4005c98372c:TUL/master.m3u8
+#EXTINF:-1 tvg-id="amzn1.dv.gti.9a508e9c-3989-4852-9400-b56bd1a9413c" group-title="Live events" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9a508e9c-3989-4852-9400-b56bd1a9413c/3/BOXART-16X9/en-US._UR1920 tvg-chno="1047" ch-number="1047",1080_.jpeg", Willow: South Africa Women vs. India Women (1047)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=51c613a7b3e5a4e6cf9ff5133c492db2:3d316c332b31bdcd70a27125199b5903
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/djyumx35kr/out/v1/c78923e5ce554ada8f36abb4f1b60ac4/cenc.mpd
+#EXTINF:-1 tvg-id="amzn1.dv.gti.45e19891-5eee-4ed9-ad07-12d6f5021ffc" group-title="Live events" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.45e19891-5eee-4ed9-ad07-12d6f5021ffc/2/BOXART-16X9/en-US._UR1920 tvg-chno="1048" ch-number="1048",1080_.jpeg", Willow: India vs. Sri Lanka (1048)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9aca61d1dfc0022931f4862a2f9f1447:b46dd995bd7b5e84b39e252ab2282060
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ph2lmfqirv/out/v1/cbe57a78295b4426b54dfc29cc56f728/cenc.mpd
+#EXTINF:-1 tvg-id="amzn1.dv.gti.9adf0435-4f9f-4799-bc92-03ce78e8fb18" group-title="Live events" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9adf0435-4f9f-4799-bc92-03ce78e8fb18/1/BOXART-16X9/en-US._UR1920 tvg-chno="1049" ch-number="1049",1080_.jpeg", Willow: Big Bash League 2026-27 - 3rd Match - Sydney Thunder vs Adelaide Strikers (1049)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8c114d6641c688fdab83fe7f9b68f38e:62e4e761a1ecb5cc365776e3a173ad97
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cr3dslzwft/out/v1/f82f91d32acc42e98bdfc1a92dde36ca/cenc.mpd
+#EXTINF:-1 tvg-id="amzn1.dv.gti.86b59a83-75cf-409f-a0ee-caeaa13d8791" group-title="Live events" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.86b59a83-75cf-409f-a0ee-caeaa13d8791/2/BOXART-16X9/en-US._UR1920 tvg-chno="1050" ch-number="1050",1080_.jpeg", Willow: ACC Women's U19 Asia Cup 2026 - 12th Match - Sri Lanka Women U19 vs Nepal Women U19 (1050)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d56f1a8deb6c90044c22adfc8efce24e:69ea1bc6782dd56542d5b72f46795cb8
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yer2up8p2r/out/v1/9da62882f49e4673844f4532eaec2c7d/cenc.mpd
+#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/66RZfCPg/Screenshot-2024-01-15-22-01-44-34-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1052" ch-number="1052",TNT Sports 1 (1052)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/rsYyzsV2/Screenshot-2024-01-15-23-11-32-86-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1045" ch-number="1045",TNT Sports 2 (1045)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/rsYyzsV2/Screenshot-2024-01-15-23-11-32-86-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1053" ch-number="1053",TNT Sports 2 (1053)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/NFWhWHGF/Screenshot-2024-01-15-23-12-20-61-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1046" ch-number="1046",TNT Sports 3 (1046)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/NFWhWHGF/Screenshot-2024-01-15-23-12-20-61-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1054" ch-number="1054",TNT Sports 3 (1054)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
-#EXTINF:-1 group-title="Live events" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/6b/TNT_Sports_4_logo.png" tvg-chno="1047" ch-number="1047",TNT Sports 4 (1047)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/6b/TNT_Sports_4_logo.png" tvg-chno="1055" ch-number="1055",TNT Sports 4 (1055)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
-#EXTINF:-1 group-title="Live events" tvg-logo="https://dnl.tntsports.co.uk/sd/img/structured-data/tntsports.jpg" tvg-chno="1048" ch-number="1048",TNT Sports 5 (1048)
+#EXTINF:-1 group-title="Live events" tvg-logo="https://dnl.tntsports.co.uk/sd/img/structured-data/tntsports.jpg" tvg-chno="1056" ch-number="1056",TNT Sports 5 (1056)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
