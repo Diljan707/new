@@ -4,12 +4,12 @@
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e33c8b553abe50be9e7b3536f9bbfd43:4cdeddb93a491aeeb422119a8b263e90,754cf3e4021a5e2997c5fcdf6bc898bf:80a6afbd389ed269422764429df41bf5,32ebf212e7a051e1b02a3db6b1c5442c:d5c1667b40545826889c80fddf0331f5,391267c7a2ca5f6bbb26fcce23dee0b0:40e1ff1238f5a0d8b37c4c50a057998d,4a669e9ffe1d593b8376483186535c06:bde05340e85fff154689f786d1176c24
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.0 (Linux;Android 16) ExoPlayerLib/2.11.7
-#EXTHTTP:{"cookie":"__hdnea__=st=1797746231~exp=1797767831~acl=/*~hmac=18275188d706beca286007a629effc5080937048997c7eb6fed2ce496a9ed552"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/CNBCTV18Prime_MOB/WDVLive/index.mpd?minrate=80000&maxrate=3024000&__hdnea__=st=1797746231~exp=1797746351~acl=/bpk-tv/CNBCTV18Prime_MOB/WDVLive/*~hmac=54994232ccbdd7ed5e75509181aee661f6f32ad03993c05786cfbf4990b7e857
+#EXTHTTP:{"cookie":"__hdnea__=st=1797748255~exp=1797769855~acl=/*~hmac=5aa1f186be772cc162ee1ab8ac82d41ef5e12926ed39e36155f34c2f318fcd5c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/CNBCTV18Prime_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="362" tvg-name="Star Sports 1 Hindi" group-title="JioTV", Star Sports 1 Hindi
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6bf7ac782bd15e5f83847b4246535b8b:41f7502596833282ceba47a554d220b0,43932001fb335e09ad03d891ec8fd796:cb162a62d9e4fb234752076777fdfabd,b0e997b2ecc45fbc80f07070ec05d231:07ab58cfb638f0fb23ec5026679a7b71,663accf7acfa522287962ef1bdd53529:5c3efcf912df511c0b34385527c43776,c0eeda4d3fdc5730b9c526562c08fa72:6f17d7d5edcb861ee58d251e49b713cb
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.0 (Linux;Android 16) ExoPlayerLib/2.11.7
-#EXTHTTP:{"cookie":"__hdnea__=st=1797746230~exp=1797767830~acl=/*~hmac=58a155b0f7b1b3d72837b1f7141ab31f5a3da8c37c4155ce181d1f2dbdd32bdb"}
-https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Sports_1_Hindi_MOB/WDVLive/index.mpd?minrate=80000&maxrate=2024000&__hdnea__=st=1797746238~exp=1797746358~acl=/bpk-tv/Star_Sports_1_Hindi_MOB/WDVLive/*~hmac=4391a4cb93f1e928c2fc4ecbad9ebaca3d8018525262833e37949b8b87c3e2f7
+#EXTHTTP:{"cookie":"__hdnea__=st=1797748255~exp=1797769855~acl=/*~hmac=5aa1f186be772cc162ee1ab8ac82d41ef5e12926ed39e36155f34c2f318fcd5c"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Sports_1_Hindi_MOB/WDVLive/index.mpd
