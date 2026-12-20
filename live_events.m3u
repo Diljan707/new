@@ -5,24 +5,24 @@
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
 
-#EXTINF:-1 tvg-id="1090560124_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031292/1797664549938972_AC26_womens_U19_final_SL_vs_INDIA_live_landscape_thumb.jpg" tvg-chno="1043" ch-number="1043",Sony: DP World Women's U19 Asia Cup [ENG] (1043)
+#EXTINF:-1 tvg-id="1090559960_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg" tvg-chno="1043" ch-number="1043",Sony: MG Indian Super League [ENG] (1043)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120299/criclive2012/ENG/std_mdh-800300010.m3u8?hdnea=st=1797768106~exp=1797768406~acl=*~id=ed197d44-ee91-4cf9-9e93-ae4f7a21f6ce~hmac=5b75859f9b1b7accb1873a4884b60148ac6cc54f83f7e7a231d22685896f8c09&originpath=/linear/hls/pa/event/_wNibTTjRKGbTJkQbT7_mQ/stream/30d086cf-b402-4c9b-89d7-5fa2b75a3530:DLS/master.m3u8
-#EXTINF:-1 tvg-id="1090559930_ENG" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg" tvg-chno="1044" ch-number="1044",Sony: MG Indian Super League [ENG] (1044)
+https://sonydaimenew.akamaized.net/hls/live/2120306/Footlive2012/ENG/std_mdh-800300010.m3u8?hdnea=st=1797775816~exp=1797776116~acl=*~id=ec4e7bd8-b888-4d16-be42-ef42d413b11d~hmac=1bddd18280ce95691385efec368f49047717ce68274de25df539f1d90ad0bb7d&originpath=/linear/hls/pa/event/R2KcKOOZR5WUO-4rur6G6Q/stream/294c6064-43d4-4f67-a4f6-b208535cea40:MRN2/master.m3u8
+#EXTINF:-1 tvg-id="1090559960_HIN" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg" tvg-chno="1044" ch-number="1044",Sony: MG Indian Super League [HIN] (1044)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_mdh-800300010.m3u8?hdnea=st=1797768105~exp=1797768405~acl=*~id=b8edc13a-8587-4fb6-b81c-d095c6e2885a~hmac=90e69ba430d69911fc47eb0daa8f6211c75550d9bbba888cdd8100e75d108986&originpath=/linear/hls/pa/event/HbYHMQi6RayDq1OFZ_-O-Q/stream/5be57fe7-529f-4061-9a0c-1afed9af4cb4:ATL/master.m3u8
-#EXTINF:-1 tvg-id="1090559930_HIN" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg" tvg-chno="1045" ch-number="1045",Sony: MG Indian Super League [HIN] (1045)
+https://sonydaimenew.akamaized.net/hls/live/2120306/Footlive2012/ENG/std_mdh-800300010.m3u8?hdnea=st=1797775816~exp=1797776116~acl=*~id=e93bdd06-ac5a-43bc-af8e-d74004a72cf8~hmac=e0d5916a3f0c6eb102268f74fb89849e3d82ee19075fd11fdb277d6161687bb1&originpath=/linear/hls/pa/event/R2KcKOOZR5WUO-4rur6G6Q/stream/b9b188cc-4954-4570-8f50-6f00add0f6f3:MRN2/master.m3u8
+#EXTINF:-1 tvg-id="1090559960_MAL" group-title="Live events" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg" tvg-chno="1045" ch-number="1045",Sony: MG Indian Super League [MAL] (1045)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=null:null
-https://sonydaimenew.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_mdh-800300010.m3u8?hdnea=st=1797768106~exp=1797768406~acl=*~id=0c9dca30-8495-46fa-a54e-6decad2403d5~hmac=615326293bd2d6596622668075a71690dd475b92eabbc6980c7effbc716accb9&originpath=/linear/hls/pa/event/HbYHMQi6RayDq1OFZ_-O-Q/stream/8f768131-faab-43ff-b97f-fa6ab048a975:DLS/master.m3u8
+https://sonydaimenew.akamaized.net/hls/live/2120306/Footlive2012/ENG/std_mdh-800300010.m3u8?hdnea=st=1797775816~exp=1797776116~acl=*~id=56e7c2f2-e0f1-41f1-b836-690d49a5d7d5~hmac=15301e03102c0a5e2c8c3cf28b1e9fa11623ad2bc364eaa6aa15dfbfc0cbfb0e&originpath=/linear/hls/pa/event/R2KcKOOZR5WUO-4rur6G6Q/stream/65f987cf-7f11-425c-8e3d-24e5d5fc7070:ATL/master.m3u8
 #EXTINF:-1 group-title="Live events" tvg-logo="https://i.postimg.cc/66RZfCPg/Screenshot-2024-01-15-22-01-44-34-40deb401b9ffe8e1df2f1cc5ba480b12.jpg" tvg-chno="1046" ch-number="1046",TNT Sports 1 (1046)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
