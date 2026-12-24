@@ -51,7 +51,6 @@ jobs:
 
       - name: Find Indian proxy and run jio_mpd.py
         env:
-          # SSL verify off (free proxy layi)
           REQUESTS_CA_BUNDLE: ""
           CURL_CA_BUNDLE: ""
           PYTHONHTTPSVERIFY: "0"
@@ -85,13 +84,9 @@ jobs:
           }
 
           JIO_URL = "https://tv.media.jio.com/apis/v2.2/getchannelurl/getchannelurl"
-          REFRESH_URL = "https://auth.media.jio.com/tokenservice/apis/v1/refreshtoken?langId=6"
           GEO_URL = "http://ip-api.com/json/?fields=countryCode"
           IP_PORT_RE = re.compile(r"(\d{1,3}(?:\.\d{1,3}){3}:\d{2,5})")
           PROTO_IP_PORT_RE = re.compile(r"((?:http|https)://\d{1,3}(?:\.\d{1,3}){3}:\d{2,5})")
-
-          # Max latency — 2000 ms
-          MAX_LATENCY_MS = 2000
 
           async def fetch_source(session, url, in_pool, fallback_pool):
               try:
@@ -147,22 +142,9 @@ jobs:
                           if jresp.status not in (200, 400, 401, 419):
                               return
 
-                      # 3) REFRESH_URL test (auth.media.jio.com)
-                      async with session.post(
-                          REFRESH_URL,
-                          headers=HEADERS,
-                          data="{}",
-                          proxy=proxy,
-                          ssl=False,
-                          timeout=aiohttp.ClientTimeout(total=5),
-                      ) as rresp:
-                          if rresp.status not in (200, 400, 401, 419):
-                              return
-
                       ms = int((time.perf_counter() - t0) * 1000)
-                      # Max latency check
-                      if ms <= MAX_LATENCY_MS:
-                          working.append((ms, proxy))
+                      # Har proxy accept — koi latency limit nahi
+                      working.append((ms, proxy))
                   except Exception:
                       pass
 
@@ -180,7 +162,7 @@ jobs:
                       candidates = list(in_pool)
                       if len(candidates) < 400:
                           candidates.extend([p for p in fallback_pool if p not in in_pool][: 600 - len(candidates)])
-                      print(f"Testing {len(candidates)} candidates (strict IN + Jio + auth + latency < {MAX_LATENCY_MS}ms)...")
+                      print(f"Testing {len(candidates)} candidates (strict IN + Jio, no latency limit)...")
                       sem = asyncio.Semaphore(300)
                       await asyncio.gather(*(test_indian_proxy(session, sem, p, working) for p in candidates))
                   if working:
@@ -196,10 +178,10 @@ jobs:
                   for ms, p in working[:10]:
                       print(f"  [IN] {p}  -->  {ms} ms")
 
-                  # Try TOP 5 proxies (sorted by latency)
+                  # Try TOP 10 proxies (sorted by latency)
                   success = False
-                  for idx, (ms, proxy) in enumerate(working[:5]):
-                      print(f"\n=== Trying proxy {idx+1}/5: {proxy} ({ms} ms) ===")
+                  for idx, (ms, proxy) in enumerate(working[:10]):
+                      print(f"\n=== Trying proxy {idx+1}/10: {proxy} ({ms} ms) ===")
                       os.environ["HTTP_PROXY"] = proxy
                       os.environ["HTTPS_PROXY"] = proxy
                       exit_code = os.system("python -u jio_mpd.py")
@@ -211,7 +193,7 @@ jobs:
                           print(f"❌ Failed with {proxy} (exit {exit_code}), trying next...")
 
                   if not success:
-                      print("❌ All 5 proxies failed")
+                      print("❌ All 10 proxies failed")
                       raise SystemExit(1)
               else:
                   print("WARNING: 0 verified Indian proxies found after 3 attempts!")
