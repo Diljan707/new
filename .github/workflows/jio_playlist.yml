@@ -35,10 +35,10 @@ jobs:
           import base64, io, os, tarfile
           raw = os.environ["JIO_FOLDER_B64"].strip().encode("utf-8")
           data = base64.b64decode(raw)
-          os.makedirs("jiotv_work", exist_ok=True)
           with tarfile.open(fileobj=io.BytesIO(data), mode="r:gz") as tf:
-              tf.extractall("jiotv_work")
-          print("Extracted:", os.listdir("jiotv_work"))
+              tf.extractall(".")
+          print("Extracted:", os.listdir("."))
+          print("jiotv_work contents:", os.listdir("jiotv_work"))
           '
 
       - name: Find Indian proxy and run jio_mpd.py
@@ -148,7 +148,6 @@ jobs:
 
           asyncio.run(main())
           '
-          # Copy output files
           if [ -f playlist.m3u ]; then
             cp playlist.m3u ../playlist.m3u
             echo "✅ playlist.m3u copied ($(wc -l < ../playlist.m3u) lines)"
