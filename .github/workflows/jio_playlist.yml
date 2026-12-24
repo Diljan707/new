@@ -42,7 +42,6 @@ jobs:
 
       - name: Find Indian proxy and run jio_mpd.py
         run: |
-          cd jiotv_work
           python -u -c '
           import asyncio, os, re, time, aiohttp
 
@@ -167,18 +166,10 @@ jobs:
           asyncio.run(main())
           '
           if [ -f playlist.m3u ]; then
-            cp playlist.m3u ../playlist.m3u
-            echo "✅ playlist.m3u copied ($(wc -l < ../playlist.m3u) lines)"
-          elif [ -f jio.m3u ]; then
-            cp jio.m3u ../playlist.m3u
-            echo "✅ jio.m3u → playlist.m3u"
+            echo "✅ playlist.m3u ready ($(wc -l < playlist.m3u) lines)"
           else
             echo "❌ No playlist generated"
             exit 1
-          fi
-          if [ -f playlist.json ]; then
-            cp playlist.json ../playlist.json
-            echo "✅ playlist.json copied"
           fi
 
       - name: Commit and push updated playlist
