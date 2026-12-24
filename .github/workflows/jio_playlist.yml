@@ -40,6 +40,15 @@ jobs:
           print("Extracted:", os.listdir("."))
           '
 
+      - name: Check script version
+        run: |
+          echo "=== jio_mpd.py size ==="
+          ls -la jio_mpd.py
+          echo "=== clean_url function ==="
+          grep -n "clean_url" jio_mpd.py || echo "❌ clean_url MISSING"
+          echo "=== got cookie from mblive ==="
+          grep -n "got cookie from mblive" jio_mpd.py || echo "❌ mblive cookie MISSING"
+
       - name: Find Indian proxy and run jio_mpd.py
         run: |
           python -u -c '
@@ -48,6 +57,7 @@ jobs:
           os.environ["NO_PROXY"] = "github.com,raw.githubusercontent.com,objects.githubusercontent.com,localhost,127.0.0.1"
           os.environ["no_proxy"] = os.environ["NO_PROXY"]
 
+          # 10 Indian proxy sources (100+ proxies each)
           IN_SOURCES = [
               "https://raw.githubusercontent.com/Dahono-com/free-proxy-list/main/countries/IN.txt",
               "https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/IN.txt",
@@ -55,7 +65,13 @@ jobs:
               "https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/countries/in/data.txt",
               "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/countries/IN/data.txt",
               "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=IN&ssl=all&anonymity=all",
+              "https://api.proxyscrape.com/v3/free-proxy-list/get?request=displayproxies&country=in&protocol=http&proxy_format=ipport&format=text&timeout=10000",
               "https://proxylist.geonode.com/api/proxy-list?country=IN&protocols=http%2Chttps&limit=500&page=1&sort_by=lastChecked&sort_type=desc",
+              "https://www.proxy-list.download/api/v1/get?type=http&country=IN",
+              "https://www.proxy-list.download/api/v1/get?type=https&country=IN",
+              "https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt",
+              "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
+              "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt",
           ]
 
           HEADERS = {
@@ -65,6 +81,7 @@ jobs:
           }
 
           JIO_URL = "https://tv.media.jio.com/apis/v2.2/getchannelurl/getchannelurl"
+          REFRESH_URL = "https://auth.media.jio.com/tokenservice/apis/v1/refreshtoken?langId=6"
           GEO_URL = "http://ip-api.com/json/?fields=countryCode"
           IP_PORT_RE = re.compile(r"(\d{1,3}(?:\.\d{1,3}){3}:\d{2,5})")
           PROTO_IP_PORT_RE = re.compile(r"((?:http|https)://\d{1,3}(?:\.\d{1,3}){3}:\d{2,5})")
@@ -103,12 +120,15 @@ jobs:
               async with sem:
                   t0 = time.perf_counter()
                   try:
+                      # 1) Geo check (IN)
                       async with session.get(GEO_URL, proxy=proxy, timeout=aiohttp.ClientTimeout(total=4)) as gresp:
                           if gresp.status != 200:
                               return
                           gdata = await gresp.json(content_type=None)
                           if gdata.get("countryCode") != "IN":
                               return
+
+                      # 2) JIO_URL test
                       async with session.post(
                           JIO_URL,
                           headers=HEADERS,
@@ -117,9 +137,23 @@ jobs:
                           ssl=False,
                           timeout=aiohttp.ClientTimeout(total=5),
                       ) as jresp:
-                          ms = int((time.perf_counter() - t0) * 1000)
-                          if jresp.status in (200, 400, 401, 419):
-                              working.append((ms, proxy))
+                          if jresp.status not in (200, 400, 401, 419):
+                              return
+
+                      # 3) REFRESH_URL test (auth.media.jio.com)
+                      async with session.post(
+                          REFRESH_URL,
+                          headers=HEADERS,
+                          data="{}",
+                          proxy=proxy,
+                          ssl=False,
+                          timeout=aiohttp.ClientTimeout(total=5),
+                      ) as rresp:
+                          if rresp.status not in (200, 400, 401, 419):
+                              return
+
+                      ms = int((time.perf_counter() - t0) * 1000)
+                      working.append((ms, proxy))
                   except Exception:
                       pass
 
@@ -137,7 +171,7 @@ jobs:
                       candidates = list(in_pool)
                       if len(candidates) < 400:
                           candidates.extend([p for p in fallback_pool if p not in in_pool][: 600 - len(candidates)])
-                      print(f"Testing {len(candidates)} candidates for strict countryCode == IN...")
+                      print(f"Testing {len(candidates)} candidates (strict IN + Jio + auth)...")
                       sem = asyncio.Semaphore(300)
                       await asyncio.gather(*(test_indian_proxy(session, sem, p, working) for p in candidates))
                   if working:
@@ -148,20 +182,31 @@ jobs:
               elapsed = round(time.perf_counter() - t_start, 2)
               working.sort(key=lambda x: x[0])
               print(f"Verified Indian proxies: {len(working)} (in {elapsed}s)")
+
               if working:
                   for ms, p in working[:10]:
                       print(f"  [IN] {p}  -->  {ms} ms")
-                  fastest = working[0][1]
-                  if fastest.startswith("https://"):
-                      fastest = fastest.replace("https://", "http://", 1)
-                  os.environ["HTTP_PROXY"] = fastest
-                  os.environ["HTTPS_PROXY"] = fastest
-                  print("Using verified Indian proxy:", fastest)
+
+                  # Try TOP 5 proxies (sorted by latency)
+                  success = False
+                  for idx, (ms, proxy) in enumerate(working[:5]):
+                      print(f"\n=== Trying proxy {idx+1}/5: {proxy} ({ms} ms) ===")
+                      os.environ["HTTP_PROXY"] = proxy
+                      os.environ["HTTPS_PROXY"] = proxy
+                      exit_code = os.system("python -u jio_mpd.py")
+                      if exit_code == 0:
+                          print(f"✅ Success with proxy {proxy}")
+                          success = True
+                          break
+                      else:
+                          print(f"❌ Failed with {proxy} (exit {exit_code}), trying next...")
+
+                  if not success:
+                      print("❌ All 5 proxies failed")
+                      raise SystemExit(1)
               else:
                   print("WARNING: 0 verified Indian proxies found after 3 attempts!")
-
-              exit_code = os.system("python -u jio_mpd.py")
-              raise SystemExit(exit_code >> 8 if exit_code > 255 else exit_code)
+                  raise SystemExit(1)
 
           asyncio.run(main())
           '
