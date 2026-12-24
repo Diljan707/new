@@ -51,13 +51,13 @@ jobs:
           os.environ["no_proxy"] = os.environ["NO_PROXY"]
 
           IN_SOURCES = [
-              "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=IN&ssl=all&anonymity=all",
-              "https://api.proxyscrape.com/v3/free-proxy-list/get?request=displayproxies&country=in&protocol=http&proxy_format=ipport&format=text&timeout=10000",
-              "https://proxylist.geonode.com/api/proxy-list?country=IN&protocols=http%2Chttps&limit=500&page=1&sort_by=lastChecked&sort_type=desc",
-              "https://www.proxy-list.download/api/v1/get?type=http&country=IN",
-              "https://www.proxy-list.download/api/v1/get?type=https&country=IN",
+              "https://raw.githubusercontent.com/Dahono-com/free-proxy-list/main/countries/IN.txt",
+              "https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/IN.txt",
+              "https://raw.githubusercontent.com/proxy-radar-com/free-proxy-list/main/countries/in.txt",
+              "https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/countries/in/data.txt",
               "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/countries/IN/data.txt",
-              "https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt",
+              "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=IN&ssl=all&anonymity=all",
+              "https://proxylist.geonode.com/api/proxy-list?country=IN&protocols=http%2Chttps&limit=500&page=1&sort_by=lastChecked&sort_type=desc",
           ]
 
           HEADERS = {
@@ -69,14 +69,15 @@ jobs:
           JIO_URL = "https://tv.media.jio.com/apis/v2.2/getchannelurl/getchannelurl"
           GEO_URL = "http://ip-api.com/json/?fields=countryCode"
           IP_PORT_RE = re.compile(r"(\d{1,3}(?:\.\d{1,3}){3}:\d{2,5})")
+          PROTO_IP_PORT_RE = re.compile(r"((?:http|https)://\d{1,3}(?:\.\d{1,3}){3}:\d{2,5})")
 
           async def fetch_source(session, url, in_pool, fallback_pool):
               try:
-                  async with session.get(url, timeout=aiohttp.ClientTimeout(total=8)) as resp:
+                  async with session.get(url, timeout=aiohttp.ClientTimeout(total=10)) as resp:
                       if resp.status != 200:
                           return
                       text = await resp.text(errors="ignore")
-                      is_in = ("country=IN" in url) or ("country=in" in url) or ("/IN/" in url)
+                      is_in = ("country=IN" in url) or ("country=in" in url) or ("/IN/" in url) or ("/in/" in url)
                       if "geonode" in url:
                           data = await resp.json(content_type=None)
                           for item in data.get("data", []):
@@ -84,6 +85,11 @@ jobs:
                               if ip and port:
                                   in_pool.add(f"http://{ip}:{port}")
                       else:
+                          for m in PROTO_IP_PORT_RE.findall(text):
+                              if is_in:
+                                  in_pool.add(m)
+                              else:
+                                  fallback_pool.add(m)
                           for m in IP_PORT_RE.findall(text):
                               p = f"http://{m}"
                               if is_in:
@@ -119,18 +125,26 @@ jobs:
 
           async def main():
               t_start = time.perf_counter()
-              in_pool = set()
-              fallback_pool = set()
-              connector = aiohttp.TCPConnector(limit=350, ssl=False, ttl_dns_cache=300)
-              async with aiohttp.ClientSession(connector=connector) as session:
-                  await asyncio.gather(*(fetch_source(session, u, in_pool, fallback_pool) for u in IN_SOURCES))
-                  candidates = list(in_pool)
-                  if len(candidates) < 400:
-                      candidates.extend([p for p in fallback_pool if p not in in_pool][: 600 - len(candidates)])
-                  print(f"Testing {len(candidates)} candidates for strict countryCode == IN...")
-                  working = []
-                  sem = asyncio.Semaphore(300)
-                  await asyncio.gather(*(test_indian_proxy(session, sem, p, working) for p in candidates))
+              working = []
+              for attempt in range(3):
+                  print(f"=== Proxy Attempt {attempt+1}/3 ===")
+                  in_pool = set()
+                  fallback_pool = set()
+                  connector = aiohttp.TCPConnector(limit=350, ssl=False, ttl_dns_cache=300)
+                  async with aiohttp.ClientSession(connector=connector) as session:
+                      await asyncio.gather(*(fetch_source(session, u, in_pool, fallback_pool) for u in IN_SOURCES))
+                      print(f"IN pool: {len(in_pool)}, fallback pool: {len(fallback_pool)}")
+                      candidates = list(in_pool)
+                      if len(candidates) < 400:
+                          candidates.extend([p for p in fallback_pool if p not in in_pool][: 600 - len(candidates)])
+                      print(f"Testing {len(candidates)} candidates for strict countryCode == IN...")
+                      sem = asyncio.Semaphore(300)
+                      await asyncio.gather(*(test_indian_proxy(session, sem, p, working) for p in candidates))
+                  if working:
+                      break
+                  print(f"Attempt {attempt+1}: 0 proxies, waiting 5s...")
+                  await asyncio.sleep(5)
+              
               elapsed = round(time.perf_counter() - t_start, 2)
               working.sort(key=lambda x: x[0])
               print(f"Verified Indian proxies: {len(working)} (in {elapsed}s)")
@@ -142,7 +156,8 @@ jobs:
                   os.environ["HTTPS_PROXY"] = fastest
                   print("Using verified Indian proxy:", fastest)
               else:
-                  print("WARNING: 0 verified Indian proxies found right now!")
+                  print("WARNING: 0 verified Indian proxies found after 3 attempts!")
+              
               exit_code = os.system("python -u jio_mpd.py")
               raise SystemExit(exit_code >> 8 if exit_code > 255 else exit_code)
 
