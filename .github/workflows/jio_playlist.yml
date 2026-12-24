@@ -14,6 +14,7 @@ permissions:
 jobs:
   build-playlist:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -24,7 +25,7 @@ jobs:
           python-version: "3.11"
 
       - name: Install dependencies
-        run: python -m pip install --upgrade pip requests beautifulsoup4 aiohttp
+        run: python -m pip install --upgrade pip requests pywidevine aiohttp
 
       - name: Extract JioTV folder from secret
         env:
@@ -40,7 +41,7 @@ jobs:
           print("Extracted:", os.listdir("jiotv_work"))
           '
 
-      - name: Find verified Indian proxy (for Cookie) and run jio_mpd.py
+      - name: Find Indian proxy and run jio_mpd.py
         run: |
           cd jiotv_work
           python -u -c '
@@ -49,7 +50,6 @@ jobs:
           os.environ["NO_PROXY"] = "github.com,raw.githubusercontent.com,objects.githubusercontent.com,localhost,127.0.0.1"
           os.environ["no_proxy"] = os.environ["NO_PROXY"]
 
-          # Strictly Indian (IN) proxy sources only
           IN_SOURCES = [
               "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=IN&ssl=all&anonymity=all",
               "https://api.proxyscrape.com/v3/free-proxy-list/get?request=displayproxies&country=in&protocol=http&proxy_format=ipport&format=text&timeout=10000",
@@ -66,7 +66,6 @@ jobs:
               "devicetype": "phone",
           }
 
-          # Jio playback API + Geo check to confirm true Indian IP
           JIO_URL = "https://tv.media.jio.com/apis/v2.2/getchannelurl/getchannelurl"
           GEO_URL = "http://ip-api.com/json/?fields=countryCode"
           IP_PORT_RE = re.compile(r"(\d{1,3}(?:\.\d{1,3}){3}:\d{2,5})")
@@ -98,19 +97,12 @@ jobs:
               async with sem:
                   t0 = time.perf_counter()
                   try:
-                      # 1. Verify IP is actually in India (IN)
-                      async with session.get(
-                          GEO_URL,
-                          proxy=proxy,
-                          timeout=aiohttp.ClientTimeout(total=4),
-                      ) as gresp:
+                      async with session.get(GEO_URL, proxy=proxy, timeout=aiohttp.ClientTimeout(total=4)) as gresp:
                           if gresp.status != 200:
                               return
                           gdata = await gresp.json(content_type=None)
                           if gdata.get("countryCode") != "IN":
                               return
-
-                      # 2. Verify Jio media API responds through this Indian proxy
                       async with session.post(
                           JIO_URL,
                           headers=HEADERS,
@@ -129,23 +121,18 @@ jobs:
               t_start = time.perf_counter()
               in_pool = set()
               fallback_pool = set()
-
               connector = aiohttp.TCPConnector(limit=350, ssl=False, ttl_dns_cache=300)
               async with aiohttp.ClientSession(connector=connector) as session:
                   await asyncio.gather(*(fetch_source(session, u, in_pool, fallback_pool) for u in IN_SOURCES))
-
                   candidates = list(in_pool)
                   if len(candidates) < 400:
                       candidates.extend([p for p in fallback_pool if p not in in_pool][: 600 - len(candidates)])
-
                   print(f"Testing {len(candidates)} candidates for strict countryCode == IN...")
                   working = []
                   sem = asyncio.Semaphore(300)
                   await asyncio.gather(*(test_indian_proxy(session, sem, p, working) for p in candidates))
-
               elapsed = round(time.perf_counter() - t_start, 2)
               working.sort(key=lambda x: x[0])
-
               print(f"Verified Indian proxies: {len(working)} (in {elapsed}s)")
               if working:
                   for ms, p in working[:10]:
@@ -156,30 +143,36 @@ jobs:
                   print("Using verified Indian proxy:", fastest)
               else:
                   print("WARNING: 0 verified Indian proxies found right now!")
-
-              exit_code = os.system("python -u jio_mpd.py --out jio.m3u")
+              exit_code = os.system("python -u jio_mpd.py")
               raise SystemExit(exit_code >> 8 if exit_code > 255 else exit_code)
 
           asyncio.run(main())
           '
-          if [ -f jio.m3u ]; then
-            cp jio.m3u ../jio.m3u
-          elif [ -f playlist.m3u ]; then
-            cp playlist.m3u ../jio.m3u
+          # Copy output files
+          if [ -f playlist.m3u ]; then
+            cp playlist.m3u ../playlist.m3u
+            echo "✅ playlist.m3u copied ($(wc -l < ../playlist.m3u) lines)"
+          elif [ -f jio.m3u ]; then
+            cp jio.m3u ../playlist.m3u
+            echo "✅ jio.m3u → playlist.m3u"
           else
-            echo "No playlist generated"
+            echo "❌ No playlist generated"
             exit 1
           fi
+          if [ -f playlist.json ]; then
+            cp playlist.json ../playlist.json
+            echo "✅ playlist.json copied"
+          fi
 
-      - name: Commit and push updated jio.m3u
+      - name: Commit and push updated playlist
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add jio.m3u
+          git add playlist.m3u playlist.json 2>/dev/null || true
           if git diff --staged --quiet; then
-            echo "No changes in jio.m3u"
+            echo "No changes"
           else
-            git commit -m "Update jio.m3u"
+            git commit -m "Update playlist $(date +%Y-%m-%d)"
             git pull --rebase --autostash origin main
             git push origin main
           fi
