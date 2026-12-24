@@ -38,7 +38,6 @@ jobs:
           with tarfile.open(fileobj=io.BytesIO(data), mode="r:gz") as tf:
               tf.extractall(".")
           print("Extracted:", os.listdir("."))
-          print("jiotv_work contents:", os.listdir("jiotv_work"))
           '
 
       - name: Find Indian proxy and run jio_mpd.py
@@ -86,6 +85,8 @@ jobs:
                                   in_pool.add(f"http://{ip}:{port}")
                       else:
                           for m in PROTO_IP_PORT_RE.findall(text):
+                              if m.startswith("https://"):
+                                  m = m.replace("https://", "http://", 1)
                               if is_in:
                                   in_pool.add(m)
                               else:
@@ -144,7 +145,7 @@ jobs:
                       break
                   print(f"Attempt {attempt+1}: 0 proxies, waiting 5s...")
                   await asyncio.sleep(5)
-              
+
               elapsed = round(time.perf_counter() - t_start, 2)
               working.sort(key=lambda x: x[0])
               print(f"Verified Indian proxies: {len(working)} (in {elapsed}s)")
@@ -152,12 +153,14 @@ jobs:
                   for ms, p in working[:10]:
                       print(f"  [IN] {p}  -->  {ms} ms")
                   fastest = working[0][1]
+                  if fastest.startswith("https://"):
+                      fastest = fastest.replace("https://", "http://", 1)
                   os.environ["HTTP_PROXY"] = fastest
                   os.environ["HTTPS_PROXY"] = fastest
                   print("Using verified Indian proxy:", fastest)
               else:
                   print("WARNING: 0 verified Indian proxies found after 3 attempts!")
-              
+
               exit_code = os.system("python -u jio_mpd.py")
               raise SystemExit(exit_code >> 8 if exit_code > 255 else exit_code)
 
