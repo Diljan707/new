@@ -87,6 +87,7 @@ jobs:
           }
 
           JIO_URL = "https://tv.media.jio.com/apis/v2.2/getchannelurl/getchannelurl"
+          AUTH_URL = "https://auth.media.jio.com/tokenservice/apis/v1/refreshtoken?langId=6"
           GEO_URL = "http://ip-api.com/json/?fields=countryCode"
           IP_PORT_RE = re.compile(r"(\d{1,3}(?:\.\d{1,3}){3}:\d{2,5})")
           PROTO_IP_PORT_RE = re.compile(r"((?:http|https)://\d{1,3}(?:\.\d{1,3}){3}:\d{2,5})")
@@ -141,6 +142,16 @@ jobs:
                       ) as jresp:
                           if jresp.status not in (200, 400, 401, 419):
                               return
+                      # 3) AUTH_URL test (refresh)
+                      async with session.post(
+                          AUTH_URL,
+                          headers={**HEADERS, "Content-Type": "application/json; charset=utf-8", "versionCode": "422"},
+                          data="{}",
+                          proxy=proxy, ssl=False,
+                          timeout=aiohttp.ClientTimeout(total=5),
+                      ) as aresp:
+                          if aresp.status not in (200, 400, 401, 419):
+                              return
                       ms = int((time.perf_counter() - t0) * 1000)
                       working.append((ms, proxy))
                   except Exception:
@@ -160,7 +171,7 @@ jobs:
                       candidates = list(in_pool)
                       if len(candidates) < 400:
                           candidates.extend([p for p in fallback_pool if p not in in_pool][: 600 - len(candidates)])
-                      print(f"Testing {len(candidates)} candidates (strict IN + Jio)...")
+                      print(f"Testing {len(candidates)} candidates (strict IN + Jio + Auth)...")
                       sem = asyncio.Semaphore(300)
                       await asyncio.gather(*(test_indian_proxy(session, sem, p, working) for p in candidates))
                   if working:
@@ -177,7 +188,7 @@ jobs:
                       print(f"  [IN] {p}  -->  {ms} ms")
 
                   success = False
-                  for idx, (ms, proxy) in enumerate(working[:20]):  # Try 20 proxies
+                  for idx, (ms, proxy) in enumerate(working[:20]):
                       print(f"\n=== Trying proxy {idx+1}/20: {proxy} ({ms} ms) ===")
                       os.environ["HTTP_PROXY"] = proxy
                       os.environ["HTTPS_PROXY"] = proxy
