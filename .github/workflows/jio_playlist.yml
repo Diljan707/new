@@ -52,7 +52,7 @@ jobs:
           print("Extracted:", os.listdir("."))
           '
 
-      - name: Fetch free IPs from source links, filter IN, run jio_mpd.py
+      - name: Fetch free IPs, prioritize IN pool, check stats, run jio_mpd.py
         env:
           REQUESTS_CA_BUNDLE: ""
           CURL_CA_BUNDLE: ""
@@ -66,7 +66,6 @@ jobs:
           os.environ["NO_PROXY"] = "github.com,raw.githubusercontent.com,objects.githubusercontent.com,localhost,127.0.0.1"
           os.environ["no_proxy"] = os.environ["NO_PROXY"]
 
-          # Free IP / proxy source links inside workflow
           SOURCE_URLS = [
               # ProxyScrape (IN + global)
               "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=8000&country=IN&ssl=all&anonymity=all",
@@ -143,6 +142,10 @@ jobs:
               port = int(m.group(2))
               return f"http://{m.group(1)}:{port}" if 1 <= port <= 65535 else None
 
+          def is_in_source(url: str) -> bool:
+              u = url.lower()
+              return any(k in u for k in ("country=in", "country-in", "/in.", "/in/", "india"))
+
           async def fetch_url(session, sem, url, pool):
               async with sem:
                   try:
@@ -174,21 +177,32 @@ jobs:
                   except Exception:
                       pass
 
-          async def check_in_proxy(session, sem, proxy, valid_in):
+          async def check_in_proxy(session, sem, proxy, valid_in, stats, require_geo=True):
               async with sem:
                   t0 = time.perf_counter()
+                  isp = ""
                   try:
-                      async with session.get(GEO_URL, proxy=proxy, timeout=aiohttp.ClientTimeout(total=4)) as r:
-                          if r.status != 200:
-                              return
-                          g = await r.json(content_type=None)
-                          if g.get("status") != "success" or g.get("countryCode") != "IN":
-                              return
+                      if require_geo:
+                          async with session.get(GEO_URL, proxy=proxy, timeout=aiohttp.ClientTimeout(total=4)) as r:
+                              if r.status == 429:
+                                  stats["geo_429"] += 1
+                                  return
+                              if r.status != 200:
+                                  stats["geo_err"] += 1
+                                  return
+                              g = await r.json(content_type=None)
+                              if g.get("status") != "success" or g.get("countryCode") != "IN":
+                                  stats["not_in"] += 1
+                                  return
+                              isp = (g.get("isp") or "")[:25]
+                              stats["in_geo"] += 1
+
                       async with session.post(
                           JIO_URL, headers=HEADERS, data={"channel_id": "144", "stream_type": "Seek"},
                           proxy=proxy, ssl=False, timeout=aiohttp.ClientTimeout(total=5),
                       ) as jr:
                           if jr.status not in (200, 400, 401, 419):
+                              stats["jio_fail"] += 1
                               return
                       async with session.post(
                           AUTH_URL,
@@ -196,24 +210,40 @@ jobs:
                           data="{}", proxy=proxy, ssl=False, timeout=aiohttp.ClientTimeout(total=5),
                       ) as ar:
                           if ar.status not in (200, 400, 401, 419):
+                              stats["auth_fail"] += 1
                               return
+
                       ms = (time.perf_counter() - t0) * 1000.0
-                      valid_in.append((ms, proxy, (g.get("isp") or "")[:25]))
+                      valid_in.append((ms, proxy, isp))
                   except Exception:
-                      pass
+                      stats["exc"] += 1
 
           async def main():
-              pool = set()
+              in_pool = set()
+              global_pool = set()
               connector = aiohttp.TCPConnector(limit=350, ssl=False, ttl_dns_cache=300)
               async with aiohttp.ClientSession(connector=connector) as session:
                   fsem = asyncio.Semaphore(25)
-                  await asyncio.gather(*(fetch_url(session, fsem, u, pool) for u in SOURCE_URLS))
-                  candidates = list(pool)
-                  print(f"Sources: {len(SOURCE_URLS)} | Candidates: {len(candidates)}")
+                  await asyncio.gather(*(
+                      fetch_url(session, fsem, u, in_pool if is_in_source(u) else global_pool)
+                      for u in SOURCE_URLS
+                  ))
 
+                  candidates = list(in_pool) + list(global_pool - in_pool)[:1500]
+                  print(f"Sources: {len(SOURCE_URLS)} | IN-tagged: {len(in_pool)} | Testing: {len(candidates)}")
+
+                  stats = {"in_geo": 0, "not_in": 0, "geo_429": 0, "geo_err": 0, "jio_fail": 0, "auth_fail": 0, "exc": 0}
                   valid_in = []
-                  tsem = asyncio.Semaphore(300)
-                  await asyncio.gather(*(check_in_proxy(session, tsem, p, valid_in) for p in candidates[:3000]))
+                  tsem = asyncio.Semaphore(60)
+                  await asyncio.gather(*(check_in_proxy(session, tsem, p, valid_in, stats, True) for p in candidates))
+                  print("Stats:", stats)
+
+                  # Fallback: if ip-api.com rate-limited (429) and IN-tagged pool has candidates, test Jio directly
+                  if not valid_in and stats["geo_429"] > 0 and in_pool:
+                      print("Geo rate-limited (429); retrying IN-tagged pool directly on Jio endpoints...")
+                      fb_stats = {"in_geo": 0, "not_in": 0, "geo_429": 0, "geo_err": 0, "jio_fail": 0, "auth_fail": 0, "exc": 0}
+                      await asyncio.gather(*(check_in_proxy(session, tsem, p, valid_in, fb_stats, False) for p in list(in_pool)[:500]))
+                      print("Fallback Stats:", fb_stats)
 
               valid_in.sort(key=lambda x: x[0])
               print(f"Valid Indian proxies: {len(valid_in)}")
