@@ -52,7 +52,7 @@ jobs:
           print("Extracted:", os.listdir("."))
           '
 
-      - name: Find latest Indian proxies (web APIs only + cache) and run jio_mpd.py
+      - name: Find STRICT Indian proxies (web APIs only + cache) and run jio_mpd.py
         env:
           REQUESTS_CA_BUNDLE: ""
           CURL_CA_BUNDLE: ""
@@ -66,33 +66,26 @@ jobs:
           os.environ["NO_PROXY"] = "github.com,raw.githubusercontent.com,objects.githubusercontent.com,localhost,127.0.0.1"
           os.environ["no_proxy"] = os.environ["NO_PROXY"]
 
-          # Dedicated Indian proxy web APIs (No GitHub repos)
-          IN_SOURCES = [
-              "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=8000&country=IN&ssl=all&anonymity=all",
-              "https://api.proxyscrape.com/v3/free-proxy-list/get?request=displayproxies&country=in&protocol=http&proxy_format=ipport&format=text&timeout=8000",
+          # Strictly India-filtered web APIs / pages (No GitHub repos)
+          STRICT_IN_SOURCES = [
+              "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=6000&country=IN&ssl=all&anonymity=all",
+              "https://api.proxyscrape.com/v3/free-proxy-list/get?request=displayproxies&country=in&protocol=http&proxy_format=ipport&format=text&timeout=6000",
               "https://proxylist.geonode.com/api/proxy-list?country=IN&protocols=http%2Chttps&limit=500&page=1&sort_by=lastChecked&sort_type=desc",
               "https://proxylist.geonode.com/api/proxy-list?country=IN&protocols=http%2Chttps&limit=500&page=2&sort_by=lastChecked&sort_type=desc",
               "https://www.proxy-list.download/api/v1/get?type=http&country=IN",
               "https://www.proxy-list.download/api/v1/get?type=https&country=IN",
-              "https://www.sslproxies.org/",
-              "https://free-proxy-list.net/",
-              "https://www.us-proxy.org/",
+              "https://proxy5.net/en/free-proxy/india",
+          ]
+
+          # Secondary web lists (only used if strict IN pool is empty; still verified with ip-api countryCode == IN)
+          SECONDARY_WEB_SOURCES = [
               "https://api.openproxylist.xyz/http.txt",
               "https://multiproxy.org/txt_all/proxy.txt",
               "https://rootjazz.com/proxies/proxies.txt",
               "https://proxy-spider.com/api/proxies.example.txt",
               "https://spys.me/proxy.txt",
-          ]
-
-          # Global fallback web APIs (still strictly geo-verified as IN)
-          FALLBACK_SOURCES = [
-              "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=8000&country=all&ssl=all&anonymity=all",
-              "https://api.proxyscrape.com/v3/free-proxy-list/get?request=displayproxies&protocol=http&proxy_format=ipport&format=text&timeout=8000",
-              "https://www.proxy-list.download/api/v1/get?type=http",
-              "https://www.proxy-list.download/api/v1/get?type=https",
-              "https://pubproxy.com/api/proxy?limit=20&format=txt&type=http",
-              "https://www.proxyscan.io/api/proxy?format=txt&type=http&limit=20",
-              "https://proxy5.net/en/free-proxy/india",
+              "https://www.sslproxies.org/",
+              "https://free-proxy-list.net/",
           ]
 
           HEADERS = {
@@ -103,7 +96,7 @@ jobs:
 
           JIO_URL = "https://tv.media.jio.com/apis/v2.2/getchannelurl/getchannelurl"
           AUTH_URL = "https://auth.media.jio.com/tokenservice/apis/v1/refreshtoken?langId=6"
-          GEO_URL = "http://ip-api.com/json/?fields=countryCode,query"
+          GEO_URL = "http://ip-api.com/json/?fields=status,countryCode,isp,query"
 
           IP_PORT_RE = re.compile(r"\b(\d{1,3}(?:\.\d{1,3}){3}:\d{2,5})\b")
           PROTO_IP_PORT_RE = re.compile(r"\b((?:http|https)://\d{1,3}(?:\.\d{1,3}){3}:\d{2,5})\b")
@@ -141,60 +134,56 @@ jobs:
                   fresh = [
                       item["proxy"]
                       for item in sorted(data, key=lambda x: x.get("ts", 0), reverse=True)
-                      if now - item.get("ts", 0) < 48 * 3600
+                      if now - item.get("ts", 0) < 24 * 3600
                   ]
                   out = []
                   for p in fresh:
                       vp = valid_proxy_url(p)
                       if vp and vp not in out:
                           out.append(vp)
-                  return out[:50]
+                  return out[:20]
               except Exception:
                   return []
 
           def save_cached_proxies(ranked: list[tuple[float, str]]):
               now = time.time()
-              records = [{"proxy": p, "score": round(score, 2), "ts": now} for score, p in ranked[:50]]
+              records = [{"proxy": p, "score": round(score, 2), "ts": now} for score, p in ranked[:25]]
               CACHE_FILE.write_text(json.dumps(records, indent=2))
 
-          async def fetch_source(session, url, pool, is_fallback=False, freshness_map=None):
+          async def fetch_source(session, url, pool, freshness_map):
               req_headers = {
                   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
               }
               try:
-                  async with session.get(url, headers=req_headers, timeout=aiohttp.ClientTimeout(total=12)) as resp:
+                  async with session.get(url, headers=req_headers, timeout=aiohttp.ClientTimeout(total=10)) as resp:
                       if resp.status != 200:
                           return
                       if "geonode" in url:
                           data = await resp.json(content_type=None)
                           now = time.time()
                           for item in data.get("data", []):
+                              if item.get("country") and item.get("country") != "IN":
+                                  continue
                               ip, port = item.get("ip"), item.get("port")
                               if ip and port:
                                   vp = valid_proxy_url(f"{ip}:{port}")
                                   if vp:
                                       pool.add(vp)
                                       last_checked = item.get("lastChecked")
-                                      if freshness_map is not None and isinstance(last_checked, (int, float)):
+                                      if isinstance(last_checked, (int, float)):
                                           age_h = max(0.0, (now - last_checked) / 3600.0)
                                           freshness_map[vp] = min(freshness_map.get(vp, 999.0), age_h)
                           return
 
                       text = await resp.text(errors="ignore")
-
-                      # 1) HTML table format (free-proxy-list.net, sslproxies.org, proxy5.net, etc.)
                       for ip, port in HTML_IP_PORT_RE.findall(text):
                           vp = valid_proxy_url(f"{ip}:{port}")
                           if vp:
                               pool.add(vp)
-
-                      # 2) http(s)://IP:PORT format
                       for m in PROTO_IP_PORT_RE.findall(text):
                           vp = valid_proxy_url(m)
                           if vp:
                               pool.add(vp)
-
-                      # 3) Plain IP:PORT format
                       for m in IP_PORT_RE.findall(text):
                           vp = valid_proxy_url(m)
                           if vp:
@@ -202,43 +191,45 @@ jobs:
               except Exception:
                   pass
 
-          async def test_indian_proxy(session, sem, proxy, freshness_map, results):
+          async def test_strict_indian_proxy(session, sem, proxy, freshness_map, results):
               async with sem:
                   t0 = time.perf_counter()
                   try:
                       # 1) Strict Geo check (IN)
-                      async with session.get(GEO_URL, proxy=proxy, timeout=aiohttp.ClientTimeout(total=4)) as gresp:
+                      async with session.get(GEO_URL, proxy=proxy, timeout=aiohttp.ClientTimeout(total=3.5)) as gresp:
                           if gresp.status != 200:
                               return
                           gdata = await gresp.json(content_type=None)
-                          if gdata.get("countryCode") != "IN":
+                          if gdata.get("status") != "success" or gdata.get("countryCode") != "IN":
                               return
-                      # 2) Jio channel endpoint reachability
+                      # 2) Jio channel URL API
                       async with session.post(
                           JIO_URL,
                           headers=HEADERS,
                           data={"channel_id": "144", "stream_type": "Seek"},
                           proxy=proxy,
                           ssl=False,
-                          timeout=aiohttp.ClientTimeout(total=5),
+                          timeout=aiohttp.ClientTimeout(total=4.5),
                       ) as jresp:
                           if jresp.status not in (200, 400, 401, 419):
                               return
-                      # 3) Jio auth refresh reachability
+                      # 3) Jio auth refresh API
                       async with session.post(
                           AUTH_URL,
                           headers={**HEADERS, "Content-Type": "application/json; charset=utf-8", "versionCode": "422"},
                           data="{}",
                           proxy=proxy,
                           ssl=False,
-                          timeout=aiohttp.ClientTimeout(total=5),
+                          timeout=aiohttp.ClientTimeout(total=4.5),
                       ) as aresp:
                           if aresp.status not in (200, 400, 401, 419):
                               return
                       ms = (time.perf_counter() - t0) * 1000.0
-                      age_h = freshness_map.get(proxy, 12.0)
-                      score = ms + (age_h * 40.0)
-                      results.append((score, ms, age_h, proxy))
+                      age_h = freshness_map.get(proxy, 6.0)
+                      isp = (gdata.get("isp") or "")[:28]
+                      # Prefer fast + fresh IN proxies
+                      score = ms + (age_h * 50.0)
+                      results.append((score, ms, age_h, proxy, isp))
                   except Exception:
                       pass
 
@@ -246,55 +237,56 @@ jobs:
               t_start = time.perf_counter()
               cached = load_cached_proxies()
               if cached:
-                  print(f"Loaded {len(cached)} cached recent Indian proxies")
+                  print(f"Loaded {len(cached)} cached IN proxies")
 
               ranked_all = []
-              for attempt in range(3):
-                  print(f"=== Proxy Attempt {attempt+1}/3 ===")
-                  in_pool = set(cached) if attempt == 0 else set()
-                  fallback_pool = set()
-                  freshness_map = {p: 0.5 for p in cached}
+              for attempt in range(2):
+                  print(f"=== Strict IN Proxy Attempt {attempt+1}/2 ===")
+                  strict_pool = set(cached) if attempt == 0 else set()
+                  secondary_pool = set()
+                  freshness_map = {p: 0.2 for p in cached}
 
                   connector = aiohttp.TCPConnector(limit=400, ssl=False, ttl_dns_cache=300)
                   async with aiohttp.ClientSession(connector=connector) as session:
                       await asyncio.gather(
-                          *(fetch_source(session, u, in_pool, False, freshness_map) for u in IN_SOURCES),
-                          *(fetch_source(session, u, fallback_pool, True, freshness_map) for u in FALLBACK_SOURCES),
+                          *(fetch_source(session, u, strict_pool, freshness_map) for u in STRICT_IN_SOURCES),
                       )
-                      print(f"IN pool: {len(in_pool)}, fallback pool: {len(fallback_pool)}")
+                      print(f"Strict IN pool: {len(strict_pool)}")
 
-                      candidates = list(in_pool)
-                      if len(candidates) < 500:
-                          extra = [p for p in fallback_pool if p not in in_pool]
-                          candidates.extend(extra[: 900 - len(candidates)])
+                      candidates = list(strict_pool)
+                      if len(candidates) < 150:
+                          await asyncio.gather(
+                              *(fetch_source(session, u, secondary_pool, freshness_map) for u in SECONDARY_WEB_SOURCES),
+                          )
+                          extra = [p for p in secondary_pool if p not in strict_pool]
+                          candidates.extend(extra[: 800 - len(candidates)])
+                          print(f"Added {min(len(extra), 800 - len(strict_pool))} secondary web candidates (total={len(candidates)})")
 
-                      print(f"Testing {len(candidates)} candidates (strict IN + Jio + Auth + freshness)...")
                       results = []
-                      sem = asyncio.Semaphore(320)
-                      await asyncio.gather(*(test_indian_proxy(session, sem, p, freshness_map, results) for p in candidates))
+                      sem = asyncio.Semaphore(350)
+                      await asyncio.gather(*(test_strict_indian_proxy(session, sem, p, freshness_map, results) for p in candidates))
 
                   if results:
                       results.sort(key=lambda x: x[0])
                       ranked_all = results
                       break
-                  print(f"Attempt {attempt+1}: 0 proxies, waiting 5s...")
-                  await asyncio.sleep(5)
+                  await asyncio.sleep(3)
 
               elapsed = round(time.perf_counter() - t_start, 2)
-              print(f"Verified Indian proxies: {len(ranked_all)} (in {elapsed}s)")
+              print(f"Verified STRICT Indian proxies: {len(ranked_all)} (in {elapsed}s)")
 
               if not ranked_all:
-                  print("WARNING: 0 verified Indian proxies found after 3 attempts!")
+                  print("WARNING: 0 verified strict Indian proxies found!")
                   raise SystemExit(1)
 
-              save_cached_proxies([(s, p) for s, _, _, p in ranked_all])
+              save_cached_proxies([(s, p) for s, _, _, p, _ in ranked_all])
 
-              for score, ms, age_h, p in ranked_all[:15]:
-                  print(f"  [IN] {p}  -->  {int(ms)} ms | age~{age_h:.1f}h | score={int(score)}")
+              for score, ms, age_h, p, isp in ranked_all[:15]:
+                  print(f"  [STRICT-IN] {p}  -->  {int(ms)} ms | age~{age_h:.1f}h | {isp}")
 
               success = False
-              for idx, (score, ms, age_h, proxy) in enumerate(ranked_all[:25]):
-                  print(f"\n=== Trying latest IN proxy {idx+1}/25: {proxy} ({int(ms)} ms, age~{age_h:.1f}h) ===")
+              for idx, (score, ms, age_h, proxy, isp) in enumerate(ranked_all[:25]):
+                  print(f"\n=== Trying STRICT IN proxy {idx+1}/25: {proxy} ({int(ms)} ms, {isp}) ===")
                   os.environ["HTTP_PROXY"] = proxy
                   os.environ["HTTPS_PROXY"] = proxy
                   exit_code = os.system("python -u jio_mpd.py")
@@ -306,7 +298,7 @@ jobs:
                       print(f"❌ Failed with {proxy} (exit {exit_code}), trying next...")
 
               if not success:
-                  print("❌ All 25 proxies failed")
+                  print("❌ All verified strict IN proxies failed (check cookie/session logic in jio_mpd.py)")
                   raise SystemExit(1)
 
           asyncio.run(main())
