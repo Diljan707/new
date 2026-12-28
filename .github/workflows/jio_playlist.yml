@@ -18,6 +18,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -50,34 +52,47 @@ jobs:
           print("Extracted:", os.listdir("."))
           '
 
-      - name: Find Indian proxy (multi-source) and run jio_mpd.py
+      - name: Find latest Indian proxies (web APIs only + cache) and run jio_mpd.py
         env:
           REQUESTS_CA_BUNDLE: ""
           CURL_CA_BUNDLE: ""
           PYTHONHTTPSVERIFY: "0"
         run: |
           python -u -c '
-          import asyncio, os, re, time, aiohttp
+          import asyncio, ipaddress, json, os, re, time
+          from pathlib import Path
+          import aiohttp
 
           os.environ["NO_PROXY"] = "github.com,raw.githubusercontent.com,objects.githubusercontent.com,localhost,127.0.0.1"
           os.environ["no_proxy"] = os.environ["NO_PROXY"]
 
+          # Dedicated Indian proxy web APIs (No GitHub repos)
           IN_SOURCES = [
-              "https://raw.githubusercontent.com/proxy-radar-com/free-proxy-list/main/countries/in.txt",
-              "https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/IN.txt",
-              "https://raw.githubusercontent.com/Dahono-com/free-proxy-list/main/countries/IN.txt",
-              "https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/countries/in/data.txt",
-              "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/countries/IN/data.txt",
-              "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=IN&ssl=all&anonymity=all",
-              "https://api.proxyscrape.com/v3/free-proxy-list/get?request=displayproxies&country=in&protocol=http&proxy_format=ipport&format=text&timeout=10000",
+              "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=8000&country=IN&ssl=all&anonymity=all",
+              "https://api.proxyscrape.com/v3/free-proxy-list/get?request=displayproxies&country=in&protocol=http&proxy_format=ipport&format=text&timeout=8000",
               "https://proxylist.geonode.com/api/proxy-list?country=IN&protocols=http%2Chttps&limit=500&page=1&sort_by=lastChecked&sort_type=desc",
+              "https://proxylist.geonode.com/api/proxy-list?country=IN&protocols=http%2Chttps&limit=500&page=2&sort_by=lastChecked&sort_type=desc",
               "https://www.proxy-list.download/api/v1/get?type=http&country=IN",
               "https://www.proxy-list.download/api/v1/get?type=https&country=IN",
-              "https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt",
-              "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
-              "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt",
-              "https://raw.githubusercontent.com/roosterkid/openproxylist/main/HTTPS_RAW.txt",
-              "https://raw.githubusercontent.com/Anonym0usWork1221/Free-Proxies/main/proxy_files/http_proxies.txt",
+              "https://www.sslproxies.org/",
+              "https://free-proxy-list.net/",
+              "https://www.us-proxy.org/",
+              "https://api.openproxylist.xyz/http.txt",
+              "https://multiproxy.org/txt_all/proxy.txt",
+              "https://rootjazz.com/proxies/proxies.txt",
+              "https://proxy-spider.com/api/proxies.example.txt",
+              "https://spys.me/proxy.txt",
+          ]
+
+          # Global fallback web APIs (still strictly geo-verified as IN)
+          FALLBACK_SOURCES = [
+              "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=8000&country=all&ssl=all&anonymity=all",
+              "https://api.proxyscrape.com/v3/free-proxy-list/get?request=displayproxies&protocol=http&proxy_format=ipport&format=text&timeout=8000",
+              "https://www.proxy-list.download/api/v1/get?type=http",
+              "https://www.proxy-list.download/api/v1/get?type=https",
+              "https://pubproxy.com/api/proxy?limit=20&format=txt&type=http",
+              "https://www.proxyscan.io/api/proxy?format=txt&type=http&limit=20",
+              "https://proxy5.net/en/free-proxy/india",
           ]
 
           HEADERS = {
@@ -88,123 +103,210 @@ jobs:
 
           JIO_URL = "https://tv.media.jio.com/apis/v2.2/getchannelurl/getchannelurl"
           AUTH_URL = "https://auth.media.jio.com/tokenservice/apis/v1/refreshtoken?langId=6"
-          GEO_URL = "http://ip-api.com/json/?fields=countryCode"
-          IP_PORT_RE = re.compile(r"(\d{1,3}(?:\.\d{1,3}){3}:\d{2,5})")
-          PROTO_IP_PORT_RE = re.compile(r"((?:http|https)://\d{1,3}(?:\.\d{1,3}){3}:\d{2,5})")
+          GEO_URL = "http://ip-api.com/json/?fields=countryCode,query"
 
-          async def fetch_source(session, url, in_pool, fallback_pool):
+          IP_PORT_RE = re.compile(r"\b(\d{1,3}(?:\.\d{1,3}){3}:\d{2,5})\b")
+          PROTO_IP_PORT_RE = re.compile(r"\b((?:http|https)://\d{1,3}(?:\.\d{1,3}){3}:\d{2,5})\b")
+          HTML_IP_PORT_RE = re.compile(r"<td>\s*(\d{1,3}(?:\.\d{1,3}){3})\s*</td>\s*<td>\s*(\d{2,5})\s*</td>", re.I)
+
+          CACHE_FILE = Path(".cache_in_proxies.json")
+
+          def valid_proxy_url(raw: str) -> str | None:
+              raw = raw.strip()
+              if raw.startswith("https://"):
+                  raw = "http://" + raw[8:]
+              elif not raw.startswith("http://"):
+                  raw = "http://" + raw
+              m = re.match(r"^http://(\d{1,3}(?:\.\d{1,3}){3}):(\d{2,5})$", raw)
+              if not m:
+                  return None
+              ip_s, port_s = m.group(1), m.group(2)
               try:
-                  async with session.get(url, timeout=aiohttp.ClientTimeout(total=10)) as resp:
+                  ip = ipaddress.ip_address(ip_s)
+                  if ip.is_private or ip.is_loopback or ip.is_reserved or ip.is_multicast:
+                      return None
+              except ValueError:
+                  return None
+              port = int(port_s)
+              if not (1 <= port <= 65535):
+                  return None
+              return f"http://{ip_s}:{port}"
+
+          def load_cached_proxies() -> list[str]:
+              if not CACHE_FILE.exists():
+                  return []
+              try:
+                  data = json.loads(CACHE_FILE.read_text())
+                  now = time.time()
+                  fresh = [
+                      item["proxy"]
+                      for item in sorted(data, key=lambda x: x.get("ts", 0), reverse=True)
+                      if now - item.get("ts", 0) < 48 * 3600
+                  ]
+                  out = []
+                  for p in fresh:
+                      vp = valid_proxy_url(p)
+                      if vp and vp not in out:
+                          out.append(vp)
+                  return out[:50]
+              except Exception:
+                  return []
+
+          def save_cached_proxies(ranked: list[tuple[float, str]]):
+              now = time.time()
+              records = [{"proxy": p, "score": round(score, 2), "ts": now} for score, p in ranked[:50]]
+              CACHE_FILE.write_text(json.dumps(records, indent=2))
+
+          async def fetch_source(session, url, pool, is_fallback=False, freshness_map=None):
+              req_headers = {
+                  "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+              }
+              try:
+                  async with session.get(url, headers=req_headers, timeout=aiohttp.ClientTimeout(total=12)) as resp:
                       if resp.status != 200:
                           return
-                      text = await resp.text(errors="ignore")
-                      is_in = ("country=IN" in url) or ("country=in" in url) or ("/IN/" in url) or ("/in/" in url)
                       if "geonode" in url:
                           data = await resp.json(content_type=None)
+                          now = time.time()
                           for item in data.get("data", []):
                               ip, port = item.get("ip"), item.get("port")
                               if ip and port:
-                                  in_pool.add(f"http://{ip}:{port}")
-                      else:
-                          for m in PROTO_IP_PORT_RE.findall(text):
-                              if m.startswith("https://"):
-                                  m = m.replace("https://", "http://", 1)
-                              if is_in:
-                                  in_pool.add(m)
-                              else:
-                                  fallback_pool.add(m)
-                          for m in IP_PORT_RE.findall(text):
-                              p = f"http://{m}"
-                              if is_in:
-                                  in_pool.add(p)
-                              else:
-                                  fallback_pool.add(p)
+                                  vp = valid_proxy_url(f"{ip}:{port}")
+                                  if vp:
+                                      pool.add(vp)
+                                      last_checked = item.get("lastChecked")
+                                      if freshness_map is not None and isinstance(last_checked, (int, float)):
+                                          age_h = max(0.0, (now - last_checked) / 3600.0)
+                                          freshness_map[vp] = min(freshness_map.get(vp, 999.0), age_h)
+                          return
+
+                      text = await resp.text(errors="ignore")
+
+                      # 1) HTML table format (free-proxy-list.net, sslproxies.org, proxy5.net, etc.)
+                      for ip, port in HTML_IP_PORT_RE.findall(text):
+                          vp = valid_proxy_url(f"{ip}:{port}")
+                          if vp:
+                              pool.add(vp)
+
+                      # 2) http(s)://IP:PORT format
+                      for m in PROTO_IP_PORT_RE.findall(text):
+                          vp = valid_proxy_url(m)
+                          if vp:
+                              pool.add(vp)
+
+                      # 3) Plain IP:PORT format
+                      for m in IP_PORT_RE.findall(text):
+                          vp = valid_proxy_url(m)
+                          if vp:
+                              pool.add(vp)
               except Exception:
                   pass
 
-          async def test_indian_proxy(session, sem, proxy, working):
+          async def test_indian_proxy(session, sem, proxy, freshness_map, results):
               async with sem:
                   t0 = time.perf_counter()
                   try:
-                      # 1) Geo check (IN)
+                      # 1) Strict Geo check (IN)
                       async with session.get(GEO_URL, proxy=proxy, timeout=aiohttp.ClientTimeout(total=4)) as gresp:
                           if gresp.status != 200:
                               return
                           gdata = await gresp.json(content_type=None)
                           if gdata.get("countryCode") != "IN":
                               return
-                      # 2) JIO_URL test
+                      # 2) Jio channel endpoint reachability
                       async with session.post(
-                          JIO_URL, headers=HEADERS,
+                          JIO_URL,
+                          headers=HEADERS,
                           data={"channel_id": "144", "stream_type": "Seek"},
-                          proxy=proxy, ssl=False,
+                          proxy=proxy,
+                          ssl=False,
                           timeout=aiohttp.ClientTimeout(total=5),
                       ) as jresp:
                           if jresp.status not in (200, 400, 401, 419):
                               return
-                      # 3) AUTH_URL test (refresh)
+                      # 3) Jio auth refresh reachability
                       async with session.post(
                           AUTH_URL,
                           headers={**HEADERS, "Content-Type": "application/json; charset=utf-8", "versionCode": "422"},
                           data="{}",
-                          proxy=proxy, ssl=False,
+                          proxy=proxy,
+                          ssl=False,
                           timeout=aiohttp.ClientTimeout(total=5),
                       ) as aresp:
                           if aresp.status not in (200, 400, 401, 419):
                               return
-                      ms = int((time.perf_counter() - t0) * 1000)
-                      working.append((ms, proxy))
+                      ms = (time.perf_counter() - t0) * 1000.0
+                      age_h = freshness_map.get(proxy, 12.0)
+                      score = ms + (age_h * 40.0)
+                      results.append((score, ms, age_h, proxy))
                   except Exception:
                       pass
 
           async def main():
               t_start = time.perf_counter()
-              working = []
+              cached = load_cached_proxies()
+              if cached:
+                  print(f"Loaded {len(cached)} cached recent Indian proxies")
+
+              ranked_all = []
               for attempt in range(3):
                   print(f"=== Proxy Attempt {attempt+1}/3 ===")
-                  in_pool = set()
+                  in_pool = set(cached) if attempt == 0 else set()
                   fallback_pool = set()
-                  connector = aiohttp.TCPConnector(limit=350, ssl=False, ttl_dns_cache=300)
+                  freshness_map = {p: 0.5 for p in cached}
+
+                  connector = aiohttp.TCPConnector(limit=400, ssl=False, ttl_dns_cache=300)
                   async with aiohttp.ClientSession(connector=connector) as session:
-                      await asyncio.gather(*(fetch_source(session, u, in_pool, fallback_pool) for u in IN_SOURCES))
+                      await asyncio.gather(
+                          *(fetch_source(session, u, in_pool, False, freshness_map) for u in IN_SOURCES),
+                          *(fetch_source(session, u, fallback_pool, True, freshness_map) for u in FALLBACK_SOURCES),
+                      )
                       print(f"IN pool: {len(in_pool)}, fallback pool: {len(fallback_pool)}")
+
                       candidates = list(in_pool)
-                      if len(candidates) < 400:
-                          candidates.extend([p for p in fallback_pool if p not in in_pool][: 600 - len(candidates)])
-                      print(f"Testing {len(candidates)} candidates (strict IN + Jio + Auth)...")
-                      sem = asyncio.Semaphore(300)
-                      await asyncio.gather(*(test_indian_proxy(session, sem, p, working) for p in candidates))
-                  if working:
+                      if len(candidates) < 500:
+                          extra = [p for p in fallback_pool if p not in in_pool]
+                          candidates.extend(extra[: 900 - len(candidates)])
+
+                      print(f"Testing {len(candidates)} candidates (strict IN + Jio + Auth + freshness)...")
+                      results = []
+                      sem = asyncio.Semaphore(320)
+                      await asyncio.gather(*(test_indian_proxy(session, sem, p, freshness_map, results) for p in candidates))
+
+                  if results:
+                      results.sort(key=lambda x: x[0])
+                      ranked_all = results
                       break
                   print(f"Attempt {attempt+1}: 0 proxies, waiting 5s...")
                   await asyncio.sleep(5)
 
               elapsed = round(time.perf_counter() - t_start, 2)
-              working.sort(key=lambda x: x[0])
-              print(f"Verified Indian proxies: {len(working)} (in {elapsed}s)")
+              print(f"Verified Indian proxies: {len(ranked_all)} (in {elapsed}s)")
 
-              if working:
-                  for ms, p in working[:10]:
-                      print(f"  [IN] {p}  -->  {ms} ms")
-
-                  success = False
-                  for idx, (ms, proxy) in enumerate(working[:20]):
-                      print(f"\n=== Trying proxy {idx+1}/20: {proxy} ({ms} ms) ===")
-                      os.environ["HTTP_PROXY"] = proxy
-                      os.environ["HTTPS_PROXY"] = proxy
-                      exit_code = os.system("python -u jio_mpd.py")
-                      if exit_code == 0:
-                          print(f"✅ Success with proxy {proxy}")
-                          success = True
-                          break
-                      else:
-                          print(f"❌ Failed with {proxy} (exit {exit_code}), trying next...")
-
-                  if not success:
-                      print("❌ All 20 proxies failed")
-                      raise SystemExit(1)
-              else:
+              if not ranked_all:
                   print("WARNING: 0 verified Indian proxies found after 3 attempts!")
+                  raise SystemExit(1)
+
+              save_cached_proxies([(s, p) for s, _, _, p in ranked_all])
+
+              for score, ms, age_h, p in ranked_all[:15]:
+                  print(f"  [IN] {p}  -->  {int(ms)} ms | age~{age_h:.1f}h | score={int(score)}")
+
+              success = False
+              for idx, (score, ms, age_h, proxy) in enumerate(ranked_all[:25]):
+                  print(f"\n=== Trying latest IN proxy {idx+1}/25: {proxy} ({int(ms)} ms, age~{age_h:.1f}h) ===")
+                  os.environ["HTTP_PROXY"] = proxy
+                  os.environ["HTTPS_PROXY"] = proxy
+                  exit_code = os.system("python -u jio_mpd.py")
+                  if exit_code == 0 and Path("playlist.m3u").exists() and Path("playlist.m3u").stat().st_size > 0:
+                      print(f"✅ Success with proxy {proxy}")
+                      success = True
+                      break
+                  else:
+                      print(f"❌ Failed with {proxy} (exit {exit_code}), trying next...")
+
+              if not success:
+                  print("❌ All 25 proxies failed")
                   raise SystemExit(1)
 
           asyncio.run(main())
@@ -218,38 +320,41 @@ jobs:
 
       - name: Update session secret with new refreshToken
         if: success()
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
           python -u -c '
-          import json, base64, io, tarfile
+          import base64, io, json, tarfile
           from pathlib import Path
 
-          s = json.loads(Path("jio_session.json").read_text())
+          session_path = Path("jio_session.json")
+          if not session_path.exists():
+              raise SystemExit("jio_session.json missing")
+          s = json.loads(session_path.read_text())
           new_ref = s.get("refreshToken") or ""
           print(f"New refreshToken: {new_ref[:20]}...")
 
           buf = io.BytesIO()
           with tarfile.open(fileobj=buf, mode="w:gz") as tf:
-              tf.add("jio_mpd.py", arcname="./jio_mpd.py")
-              tf.add("jio_session.json", arcname="./jio_session.json")
-              tf.add("device.wvd", arcname="./device.wvd")
+              for fname in ("jio_mpd.py", "jio_session.json", "device.wvd"):
+                  if Path(fname).exists():
+                      tf.add(fname, arcname=f"./{fname}")
           b64 = base64.b64encode(buf.getvalue()).decode()
           Path("new_b64.txt").write_text(b64)
           print(f"New base64 length: {len(b64)}")
           '
           gh secret set JIO_FOLDER_B64 --body "$(cat new_b64.txt)"
-        env:
-          GH_TOKEN: ${{ secrets.GH_PAT }}
 
       - name: Commit and push updated playlist
         if: success()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add playlist.m3u playlist.json 2>/dev/null || true
+          git add playlist.m3u playlist.json .cache_in_proxies.json 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "No changes"
           else
-            git commit -m "Update playlist $(date +%Y-%m-%d)"
+            git commit -m "Update playlist $(date -u +%Y-%m-%d_%H:%M)"
             git pull --rebase --autostash origin main
             git push origin main
           fi
