@@ -119,7 +119,9 @@ jobs:
                       if "geonode" in url:
                           data = await r.json(content_type=None)
                           for row in data.get("data", []):
-                              hp = norm_hp(f"{row.get(\"ip\",\"\")}:{row.get(\"port\",\"\")}")
+                              ip = row.get("ip", "")
+                              port = row.get("port", "")
+                              hp = norm_hp(f"{ip}:{port}")
                               if hp:
                                   pool.add(hp)
                           return
@@ -192,14 +194,12 @@ jobs:
                   await asyncio.gather(*(fetch_one(session, u, pool) for u in IN_SOURCES))
                   print(f"[fetch] {len(pool)} IN candidates in {time.perf_counter()-t0:.2f}s")
 
-                  # Stage 1: ultra-fast TCP open-port sweep
                   alive = []
                   tsem = asyncio.Semaphore(400)
                   await asyncio.gather(*(tcp_probe(tsem, ip, port, alive) for ip, port in list(pool)[:2500]))
                   alive.sort(key=lambda x: x[0])
                   print(f"[tcp] {len(alive)} open ports in {time.perf_counter()-t0:.2f}s")
 
-                  # Stage 2: strict IN + Jio/Auth CONNECT check
                   verified = []
                   stats = {"geo_429": 0, "geo_err": 0, "not_in": 0, "jio_bad": 0, "auth_bad": 0, "exc": 0, "last_exc": ""}
                   vsem = asyncio.Semaphore(80)
