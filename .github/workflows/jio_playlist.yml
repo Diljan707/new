@@ -1,200 +1,272 @@
-name: JioTV Playlist (All Indian Proxy Sources)
+name: jio
 
 on:
-  workflow_dispatch:
-    inputs:
-      range_start:
-        default: '143'
-      range_end:
-        default: '5000'
-      max_proxies:
-        description: 'Max proxies to test'
-        default: '200'
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: "0 */4 * * *"
+  workflow_dispatch:
+  repository_dispatch:
+    types:
+      - jio
+
+permissions:
+  contents: write
 
 jobs:
-  run:
+  build-playlist:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
-
+    timeout-minutes: 90
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v5
+      - name: Checkout repository
+        uses: actions/checkout@v6
         with:
-          python-version: '3.11'
+          fetch-depth: 0
 
-      - run: pip install requests pywidevine
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
 
-      - name: Create session + wvd
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip requests pywidevine aiohttp
+
+      - name: Install GitHub CLI
         run: |
-          echo '${{ secrets.JIO_SESSION_JSON }}' > jio_session.json
-          echo '${{ secrets.DEVICE_WVD_BASE64 }}' | base64 -d > device.wvd
+          type gh || (
+            curl -fsSL https://cli.github.com/packages/githubcli-archive-keyring.gpg | sudo dd of=/usr/share/keyrings/githubcli-archive-keyring.gpg &&
+            sudo chmod go+r /usr/share/keyrings/githubcli-archive-keyring.gpg &&
+            echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/githubcli-archive-keyring.gpg] https://cli.github.com/packages stable main" | sudo tee /etc/apt/sources.list.d/github-cli.list > /dev/null &&
+            sudo apt update &&
+            sudo apt install gh -y
+          )
 
-      - name: Fetch + verify ALL Indian proxies
-        id: proxies
+      - name: Extract JioTV folder from secret
+        env:
+          JIO_FOLDER_B64: ${{ secrets.JIO_FOLDER_B64 }}
         run: |
-          python3 - <<'PY'
-          import requests, json, concurrent.futures, re, os
+          python -u -c '
+          import base64, io, os, tarfile
+          raw = os.environ["JIO_FOLDER_B64"].strip().encode("utf-8")
+          data = base64.b64decode(raw)
+          with tarfile.open(fileobj=io.BytesIO(data), mode="r:gz") as tf:
+              tf.extractall(".")
+          print("Extracted:", os.listdir("."))
+          '
 
-          # ===== ALL POPULAR INDIAN PROXY SOURCES =====
-          SOURCES = [
-              # 1) HProxy — 1,242 IN (best)
-              "https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/IN.txt",
-              # 2) Proxy Radar — 1,503 IN
-              "https://raw.githubusercontent.com/proxy-radar-com/free-proxy-list/main/countries/in.txt",
-              # 3) Dahono — 185 IN
-              "https://raw.githubusercontent.com/Dahono-com/free-proxy-list/main/countries/IN.txt",
-              # 4) ProxyScrape API — IN (fresh every minute)
-              "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&proxy_format=protocolipport&format=text&country=IN&timeout=15000",
-              # 5) ProxyScrape GitHub mirror — IN
-              "https://cdn.jsdelivr.net/gh/proxyscrape/free-proxy-list@main/proxies/countries/in/data.txt",
-              # 6) Proxifly — IN
-              "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/countries/IN/data.txt",
-              # 7) xyzs996 — IN
-              "https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/countries/in/data.txt",
-              # 8) General lists (fallback — IN filter baad mein)
-              "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
-              "https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt",
-              "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt",
+      - name: Ultra-fast IN proxy scan (under 60s) & run jio_mpd.py
+        env:
+          REQUESTS_CA_BUNDLE: ""
+          CURL_CA_BUNDLE: ""
+          PYTHONHTTPSVERIFY: "0"
+          INDIAN_PROXY: ${{ secrets.INDIAN_PROXY }}
+        run: |
+          python -u -c '
+          import asyncio, ipaddress, os, re, time
+          from pathlib import Path
+          import aiohttp
+
+          os.environ["NO_PROXY"] = "github.com,raw.githubusercontent.com,objects.githubusercontent.com,localhost,127.0.0.1"
+          os.environ["no_proxy"] = os.environ["NO_PROXY"]
+
+          private_proxy = (os.environ.get("INDIAN_PROXY") or "").strip()
+          if private_proxy:
+              print("Trying INDIAN_PROXY first...")
+              os.environ["HTTP_PROXY"] = private_proxy
+              os.environ["HTTPS_PROXY"] = private_proxy
+              if os.system("python -u jio_mpd.py") == 0 and Path("playlist.m3u").exists() and Path("playlist.m3u").stat().st_size > 0:
+                  raise SystemExit(0)
+
+          IN_SOURCES = [
+              "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&proxy_format=ipport&format=text&country=in",
+              "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=4000&country=IN&ssl=all&anonymity=all",
+              "https://api.proxyscrape.com/v3/free-proxy-list/get?request=displayproxies&country=in&protocol=http&proxy_format=ipport&format=text&timeout=4000",
+              "https://proxylist.geonode.com/api/proxy-list?country=IN&protocols=http%2Chttps&limit=500&page=1&sort_by=lastChecked&sort_type=desc",
+              "https://www.proxy-list.download/api/v1/get?type=http&country=IN",
+              "https://www.proxy-list.download/api/v1/get?type=https&country=IN",
+              "https://proxy5.net/en/free-proxy/india",
           ]
 
-          raw = set()
-          for url in SOURCES:
-              try:
-                  r = requests.get(url, timeout=25)
-                  added = 0
-                  for line in r.text.splitlines():
-                      line = line.strip()
-                      if line and ":" in line and not line.startswith("#"):
-                          if "://" in line:
-                              line = line.split("://", 1)[1]
-                          # Strip trailing spaces/params
-                          line = line.split()[0].strip()
-                          if re.match(r"^\d+\.\d+\.\d+\.\d+:\d+$", line):
-                              raw.add(line)
-                              added += 1
-                  print(f"[source] {url.split('/')[-1][:40]} -> +{added} | total={len(raw)}")
-              except Exception as e:
-                  print(f"[source] fail {url[:60]} -> {e}")
+          HEADERS = {
+              "User-Agent": "plaYtv/7.1.5 (Linux;Android 14) ExoPlayerLib/2.11.7",
+              "os": "android",
+              "devicetype": "phone",
+          }
+          JIO_URL = "https://tv.media.jio.com/apis/v2.2/getchannelurl/getchannelurl"
+          AUTH_URL = "https://auth.media.jio.com/tokenservice/apis/v1/refreshtoken?langId=6"
+          GEO_URL = "http://ip-api.com/json/?fields=status,countryCode,isp"
 
-          print(f"[raw] {len(raw)} candidates")
+          IP_PORT_RE = re.compile(r"\b(\d{1,3}(?:\.\d{1,3}){3}:\d{2,5})\b")
+          HTML_RE = re.compile(r"<td>\s*(\d{1,3}(?:\.\d{1,3}){3})\s*</td>\s*<td>\s*(\d{2,5})\s*</td>", re.I)
 
-          # Limit candidates
-          max_test = int(os.environ.get("MAX_PROXIES", "1500"))
-          candidates = list(raw)[:max_test]
-          print(f"[test] testing {len(candidates)} proxies")
-
-          # ===== STRICT VERIFY: IN + Jio reachable =====
-          def test(p):
-              try:
-                  r = requests.get(
-                      "https://ipinfo.io/json",
-                      proxies={"http": f"http://{p}", "https": f"http://{p}"},
-                      timeout=8,
-                  )
-                  if r.status_code != 200:
-                      return None
-                  j = r.json()
-                  if j.get("country") != "IN":
-                      return None
-                  org = (j.get("org") or "").lower()
-                  is_jio = "jio" in org or "reliance" in org
-                  return (p, is_jio)
-              except Exception:
+          def norm_hp(raw: str):
+              m = re.match(r"^(?:https?://)?(\d{1,3}(?:\.\d{1,3}){3}):(\d{2,5})$", raw.strip())
+              if not m:
                   return None
+              ip_s, port_s = m.group(1), m.group(2)
+              try:
+                  ip = ipaddress.ip_address(ip_s)
+                  if ip.is_private or ip.is_loopback or ip.is_reserved or ip.is_multicast:
+                      return None
+              except ValueError:
+                  return None
+              port = int(port_s)
+              return (ip_s, port) if 1 <= port <= 65535 else None
 
-          verified = []
-          with concurrent.futures.ThreadPoolExecutor(max_workers=100) as ex:
-              for res in ex.map(test, candidates):
-                  if res:
-                      p, is_jio = res
-                      verified.append((p, is_jio))
-                      print(f"[IN] {p} {'(Jio)' if is_jio else ''}")
+          async def fetch_one(session, url, pool):
+              try:
+                  async with session.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=aiohttp.ClientTimeout(total=5)) as r:
+                      if r.status != 200:
+                          return
+                      if "geonode" in url:
+                          data = await r.json(content_type=None)
+                          for row in data.get("data", []):
+                              hp = norm_hp(f"{row.get(\"ip\",\"\")}:{row.get(\"port\",\"\")}")
+                              if hp:
+                                  pool.add(hp)
+                          return
+                      txt = await r.text(errors="ignore")
+                      for ip, port in HTML_RE.findall(txt):
+                          hp = norm_hp(f"{ip}:{port}")
+                          if hp:
+                              pool.add(hp)
+                      for m in IP_PORT_RE.findall(txt):
+                          hp = norm_hp(m)
+                          if hp:
+                              pool.add(hp)
+              except Exception:
+                  pass
 
-          # Sort — Jio first
-          verified.sort(key=lambda x: (not x[1], x[0]))
-          with open("indian_proxies.txt", "w") as f:
-              for p, _ in verified:
-                  f.write(p + "\n")
+          async def tcp_probe(sem, ip, port, alive):
+              async with sem:
+                  t0 = time.perf_counter()
+                  try:
+                      _, writer = await asyncio.wait_for(asyncio.open_connection(ip, port), timeout=1.2)
+                      writer.close()
+                      try:
+                          await writer.wait_closed()
+                      except Exception:
+                          pass
+                      alive.append(((time.perf_counter() - t0) * 1000.0, ip, port))
+                  except Exception:
+                      pass
 
-          print(f"[verified] {len(verified)} Indian proxies")
-          if len(verified) == 0:
-              print("❌ no Indian proxies verified")
-              exit(1)
-          PY
+          async def verify_probe(session, sem, tcp_ms, ip, port, verified, stats):
+              async with sem:
+                  proxy = f"http://{ip}:{port}"
+                  try:
+                      async with session.get(GEO_URL, proxy=proxy, timeout=aiohttp.ClientTimeout(total=2.5)) as gr:
+                          if gr.status == 429:
+                              stats["geo_429"] += 1
+                              return
+                          if gr.status != 200:
+                              stats["geo_err"] += 1
+                              return
+                          g = await gr.json(content_type=None)
+                          if g.get("status") != "success" or g.get("countryCode") != "IN":
+                              stats["not_in"] += 1
+                              return
+                      async with session.post(
+                          JIO_URL, headers=HEADERS, data={"channel_id": "144", "stream_type": "Seek"},
+                          proxy=proxy, ssl=False, timeout=aiohttp.ClientTimeout(total=3.0),
+                      ) as jr:
+                          if jr.status not in (200, 400, 401, 419):
+                              stats["jio_bad"] += 1
+                              return
+                      async with session.post(
+                          AUTH_URL,
+                          headers={**HEADERS, "Content-Type": "application/json; charset=utf-8", "versionCode": "422"},
+                          data="{}", proxy=proxy, ssl=False, timeout=aiohttp.ClientTimeout(total=3.0),
+                      ) as ar:
+                          if ar.status not in (200, 400, 401, 419):
+                              stats["auth_bad"] += 1
+                              return
+                      verified.append((tcp_ms, proxy, f"jio={jr.status}/auth={ar.status}"))
+                  except Exception as e:
+                      stats["exc"] += 1
+                      stats["last_exc"] = type(e).__name__
 
-      - name: Test proxies against JioTV (wildcard cookie)
+          async def scan_under_budget():
+              t0 = time.perf_counter()
+              pool = set()
+              conn = aiohttp.TCPConnector(limit=250, ssl=False, ttl_dns_cache=300)
+              async with aiohttp.ClientSession(connector=conn) as session:
+                  await asyncio.gather(*(fetch_one(session, u, pool) for u in IN_SOURCES))
+                  print(f"[fetch] {len(pool)} IN candidates in {time.perf_counter()-t0:.2f}s")
+
+                  # Stage 1: ultra-fast TCP open-port sweep
+                  alive = []
+                  tsem = asyncio.Semaphore(400)
+                  await asyncio.gather(*(tcp_probe(tsem, ip, port, alive) for ip, port in list(pool)[:2500]))
+                  alive.sort(key=lambda x: x[0])
+                  print(f"[tcp] {len(alive)} open ports in {time.perf_counter()-t0:.2f}s")
+
+                  # Stage 2: strict IN + Jio/Auth CONNECT check
+                  verified = []
+                  stats = {"geo_429": 0, "geo_err": 0, "not_in": 0, "jio_bad": 0, "auth_bad": 0, "exc": 0, "last_exc": ""}
+                  vsem = asyncio.Semaphore(80)
+                  await asyncio.gather(*(verify_probe(session, vsem, ms, ip, port, verified, stats) for ms, ip, port in alive[:250]))
+                  print(f"[verify] {len(verified)} IN ok in {time.perf_counter()-t0:.2f}s | stats={stats}")
+
+              verified.sort(key=lambda x: x[0])
+              return verified
+
+          async def main():
+              try:
+                  verified = await asyncio.wait_for(scan_under_budget(), timeout=55.0)
+              except asyncio.TimeoutError:
+                  print("[scan] hit 55s budget, stopping early")
+                  verified = []
+
+              Path("verified_in.txt").write_text("\n".join(p for _, p, _ in verified) + ("\n" if verified else ""))
+              for ms, proxy, info in verified[:20]:
+                  print(f"  [IN] {proxy} ({int(ms)}ms, {info})")
+
+              for idx, (ms, proxy, info) in enumerate(verified[:15], 1):
+                  print(f"[{idx}] Running jio_mpd.py via {proxy}")
+                  os.environ["HTTP_PROXY"] = proxy
+                  os.environ["HTTPS_PROXY"] = proxy
+                  rc = os.system("python -u jio_mpd.py")
+                  if rc == 0 and Path("playlist.m3u").exists() and Path("playlist.m3u").stat().st_size > 0:
+                      print(f"✅ Success with {proxy}")
+                      return
+                  print(f"❌ jio_mpd.py failed (exit {rc}) with {proxy}")
+
+              raise SystemExit(1)
+
+          asyncio.run(main())
+          '
+          test -s playlist.m3u
+
+      - name: Update session secret with new refreshToken
+        if: success()
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
-          python3 - <<'PY'
-          import subprocess, sys, os
+          python -u -c '
+          import base64, io, json, tarfile
           from pathlib import Path
 
-          proxies = Path("indian_proxies.txt").read_text().splitlines()
-          print(f"[proxy] testing {len(proxies)} against JioTV")
+          s = json.loads(Path("jio_session.json").read_text())
+          print("New refreshToken:", (s.get("refreshToken") or "")[:20] + "...")
+          buf = io.BytesIO()
+          with tarfile.open(fileobj=buf, mode="w:gz") as tf:
+              for fname in ("jio_mpd.py", "jio_session.json", "device.wvd"):
+                  if Path(fname).exists():
+                      tf.add(fname, arcname=f"./{fname}")
+          Path("new_b64.txt").write_text(base64.b64encode(buf.getvalue()).decode())
+          '
+          gh secret set JIO_FOLDER_B64 --body "$(cat new_b64.txt)"
 
-          for i, p in enumerate(proxies, 1):
-              env = os.environ.copy()
-              env["http_proxy"] = f"http://{p}"
-              env["https_proxy"] = f"http://{p}"
-              env["HTTP_PROXY"] = f"http://{p}"
-              env["HTTPS_PROXY"] = f"http://{p}"
-
-              # Test: import jio_mpd, call get_wildcard_cookie
-              test = subprocess.run(
-                  [sys.executable, "-u", "-c", """
-          import sys, os, json
-          sys.path.insert(0, os.getcwd())
-          import importlib.util
-          spec = importlib.util.spec_from_file_location("jio", "jio_mpd.py")
-          mod = importlib.util.module_from_spec(spec)
-          spec.loader.exec_module(mod)
-          sess = mod.load_session()
-          token = sess.get("authToken") or sess.get("accessToken") or ""
-          sub = str(sess.get("subscriberId") or "")
-          dev = str(sess.get("deviceId") or "")
-          uniq = str(sess.get("uniqueId") or "")
-          payload = mod._jwt_claims(token)
-          authid = str(payload.get("data", {}).get("authTokenId") or "")
-          tokuser = str(payload.get("data", {}).get("userId") or "")
-          headers = {
-              "appkey": "NzNiMDhlYzQyNjJm", "devicetype": "phone", "os": "android",
-              "deviceId": dev, "osVersion": "16", "dm": "Xiaomi 2312BPC51H",
-              "uniqueId": uniq, "usergroup": "tvYR7NSNn7rymo3F", "languageId": "6",
-              "userId": tokuser, "crmid": sub, "isott": "false", "accesstoken": token,
-              "subscriberId": sub, "lbcookie": "1", "versionCode": "431",
-              "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "okhttp/4.2.2",
-          }
-          ck = mod.get_wildcard_cookie(headers)
-          if ck and "acl=/" in ck:
-              print("WILDCARD_OK")
-          """],
-                  env=env, timeout=40, capture_output=True, text=True,
-              )
-              out = (test.stdout or "") + (test.stderr or "")
-              if "WILDCARD_OK" in out:
-                  print(f"✅ proxy {p} — wildcard OK")
-                  env["PROXY_FILE"] = "indian_proxies.txt"
-                  run = subprocess.run(
-                      [sys.executable, "-u", "jio_mpd.py"],
-                      env=env, timeout=3600,
-                  )
-                  sys.exit(run.returncode)
-              print(f"❌ proxy {p} — fail")
-
-          print("❌ all proxies failed")
-          sys.exit(1)
-          PY
-
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: jiotv-playlist
-          path: |
-            playlist.m3u
-            valid_channels.json
-            failed_ids.txt
-            404_ids.txt
-            existing_ids.txt
-            indian_proxies.txt
+      - name: Commit and push updated playlist
+        if: success()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add playlist.m3u playlist.json 2>/dev/null || true
+          if git diff --staged --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update playlist $(date -u +%Y-%m-%d_%H:%M)"
+            git pull --rebase --autostash origin main
+            git push origin main
+          fi
