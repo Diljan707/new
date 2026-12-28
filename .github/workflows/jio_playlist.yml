@@ -52,7 +52,7 @@ jobs:
           print("Extracted:", os.listdir("."))
           '
 
-      - name: Ultra-fast IN proxy scan (under 60s) & run jio_mpd.py
+      - name: Ultra-fast IN proxy scan (6s geo, separated Jio check) & run jio_mpd.py
         env:
           REQUESTS_CA_BUNDLE: ""
           CURL_CA_BUNDLE: ""
@@ -67,32 +67,36 @@ jobs:
           os.environ["NO_PROXY"] = "github.com,raw.githubusercontent.com,objects.githubusercontent.com,localhost,127.0.0.1"
           os.environ["no_proxy"] = os.environ["NO_PROXY"]
 
+          def try_jio_with_proxy(proxy: str, label: str) -> bool:
+              print(f"[{label}] Running jio_mpd.py via {proxy}")
+              os.environ["HTTP_PROXY"] = proxy
+              os.environ["HTTPS_PROXY"] = proxy
+              rc = os.system("python -u jio_mpd.py")
+              if rc == 0 and Path("playlist.m3u").exists() and Path("playlist.m3u").stat().st_size > 0:
+                  Path("last_working_proxy.txt").write_text(proxy + "\n")
+                  print(f"✅ Success with {proxy}")
+                  return True
+              print(f"❌ jio_mpd.py failed (exit {rc}) with {proxy}")
+              return False
+
           private_proxy = (os.environ.get("INDIAN_PROXY") or "").strip()
-          if private_proxy:
-              print("Trying INDIAN_PROXY first...")
-              os.environ["HTTP_PROXY"] = private_proxy
-              os.environ["HTTPS_PROXY"] = private_proxy
-              if os.system("python -u jio_mpd.py") == 0 and Path("playlist.m3u").exists() and Path("playlist.m3u").stat().st_size > 0:
-                  raise SystemExit(0)
+          if private_proxy and try_jio_with_proxy(private_proxy, "secret"):
+              raise SystemExit(0)
 
           IN_SOURCES = [
               "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&proxy_format=ipport&format=text&country=in",
-              "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=4000&country=IN&ssl=all&anonymity=all",
-              "https://api.proxyscrape.com/v3/free-proxy-list/get?request=displayproxies&country=in&protocol=http&proxy_format=ipport&format=text&timeout=4000",
+              "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=6000&country=IN&ssl=all&anonymity=all",
+              "https://api.proxyscrape.com/v3/free-proxy-list/get?request=displayproxies&country=in&protocol=http&proxy_format=ipport&format=text&timeout=6000",
               "https://proxylist.geonode.com/api/proxy-list?country=IN&protocols=http%2Chttps&limit=500&page=1&sort_by=lastChecked&sort_type=desc",
               "https://www.proxy-list.download/api/v1/get?type=http&country=IN",
               "https://www.proxy-list.download/api/v1/get?type=https&country=IN",
               "https://proxy5.net/en/free-proxy/india",
           ]
 
-          HEADERS = {
-              "User-Agent": "plaYtv/7.1.5 (Linux;Android 14) ExoPlayerLib/2.11.7",
-              "os": "android",
-              "devicetype": "phone",
-          }
-          JIO_URL = "https://tv.media.jio.com/apis/v2.2/getchannelurl/getchannelurl"
-          AUTH_URL = "https://auth.media.jio.com/tokenservice/apis/v1/refreshtoken?langId=6"
-          GEO_URL = "http://ip-api.com/json/?fields=status,countryCode,isp"
+          GEO_URLS = [
+              "http://ip-api.com/json/?fields=status,countryCode,isp",
+              "https://ipwho.is/",
+          ]
 
           IP_PORT_RE = re.compile(r"\b(\d{1,3}(?:\.\d{1,3}){3}:\d{2,5})\b")
           HTML_RE = re.compile(r"<td>\s*(\d{1,3}(?:\.\d{1,3}){3})\s*</td>\s*<td>\s*(\d{2,5})\s*</td>", re.I)
@@ -113,7 +117,7 @@ jobs:
 
           async def fetch_one(session, url, pool):
               try:
-                  async with session.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=aiohttp.ClientTimeout(total=5)) as r:
+                  async with session.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=aiohttp.ClientTimeout(total=6)) as r:
                       if r.status != 200:
                           return
                       if "geonode" in url:
@@ -141,7 +145,7 @@ jobs:
               async with sem:
                   t0 = time.perf_counter()
                   try:
-                      _, writer = await asyncio.wait_for(asyncio.open_connection(ip, port), timeout=1.2)
+                      _, writer = await asyncio.wait_for(asyncio.open_connection(ip, port), timeout=1.5)
                       writer.close()
                       try:
                           await writer.wait_closed()
@@ -151,40 +155,47 @@ jobs:
                   except Exception:
                       pass
 
+          async def check_geo(session, proxy, stats):
+              # Primary: ip-api.com
+              try:
+                  async with session.get(GEO_URLS[0], proxy=proxy, timeout=aiohttp.ClientTimeout(total=6.0)) as gr:
+                      if gr.status == 429:
+                          stats["geo_429"] += 1
+                      elif gr.status == 200:
+                          g = await gr.json(content_type=None)
+                          if g.get("status") == "success":
+                              if g.get("countryCode") == "IN":
+                                  return True, (g.get("isp") or "")[:25]
+                              stats["not_in"] += 1
+                              return False, ""
+                          stats["geo_err"] += 1
+                      else:
+                          stats["geo_err"] += 1
+              except Exception as e:
+                  stats["exc"] += 1
+                  stats["last_exc"] = type(e).__name__
+
+              # Backup: ipwho.is (helps when ip-api.com rejects or times out)
+              try:
+                  async with session.get(GEO_URLS[1], proxy=proxy, ssl=False, timeout=aiohttp.ClientTimeout(total=6.0)) as br:
+                      if br.status == 200:
+                          b = await br.json(content_type=None)
+                          if b.get("country_code") == "IN":
+                              return True, "ipwho:IN"
+                          if b.get("country_code"):
+                              stats["not_in"] += 1
+                              return False, ""
+              except Exception:
+                  pass
+              return False, ""
+
           async def verify_probe(session, sem, tcp_ms, ip, port, verified, stats):
               async with sem:
                   proxy = f"http://{ip}:{port}"
-                  try:
-                      async with session.get(GEO_URL, proxy=proxy, timeout=aiohttp.ClientTimeout(total=2.5)) as gr:
-                          if gr.status == 429:
-                              stats["geo_429"] += 1
-                              return
-                          if gr.status != 200:
-                              stats["geo_err"] += 1
-                              return
-                          g = await gr.json(content_type=None)
-                          if g.get("status") != "success" or g.get("countryCode") != "IN":
-                              stats["not_in"] += 1
-                              return
-                      async with session.post(
-                          JIO_URL, headers=HEADERS, data={"channel_id": "144", "stream_type": "Seek"},
-                          proxy=proxy, ssl=False, timeout=aiohttp.ClientTimeout(total=3.0),
-                      ) as jr:
-                          if jr.status not in (200, 400, 401, 419):
-                              stats["jio_bad"] += 1
-                              return
-                      async with session.post(
-                          AUTH_URL,
-                          headers={**HEADERS, "Content-Type": "application/json; charset=utf-8", "versionCode": "422"},
-                          data="{}", proxy=proxy, ssl=False, timeout=aiohttp.ClientTimeout(total=3.0),
-                      ) as ar:
-                          if ar.status not in (200, 400, 401, 419):
-                              stats["auth_bad"] += 1
-                              return
-                      verified.append((tcp_ms, proxy, f"jio={jr.status}/auth={ar.status}"))
-                  except Exception as e:
-                      stats["exc"] += 1
-                      stats["last_exc"] = type(e).__name__
+                  ok, info = await check_geo(session, proxy, stats)
+                  if ok:
+                      stats["geo_ok"] += 1
+                      verified.append((tcp_ms, proxy, info or "IN"))
 
           async def scan_under_budget():
               t0 = time.perf_counter()
@@ -201,7 +212,7 @@ jobs:
                   print(f"[tcp] {len(alive)} open ports in {time.perf_counter()-t0:.2f}s")
 
                   verified = []
-                  stats = {"geo_429": 0, "geo_err": 0, "not_in": 0, "jio_bad": 0, "auth_bad": 0, "exc": 0, "last_exc": ""}
+                  stats = {"geo_ok": 0, "geo_429": 0, "geo_err": 0, "not_in": 0, "exc": 0, "last_exc": ""}
                   vsem = asyncio.Semaphore(80)
                   await asyncio.gather(*(verify_probe(session, vsem, ms, ip, port, verified, stats) for ms, ip, port in alive[:250]))
                   print(f"[verify] {len(verified)} IN ok in {time.perf_counter()-t0:.2f}s | stats={stats}")
@@ -221,14 +232,14 @@ jobs:
                   print(f"  [IN] {proxy} ({int(ms)}ms, {info})")
 
               for idx, (ms, proxy, info) in enumerate(verified[:15], 1):
-                  print(f"[{idx}] Running jio_mpd.py via {proxy}")
-                  os.environ["HTTP_PROXY"] = proxy
-                  os.environ["HTTPS_PROXY"] = proxy
-                  rc = os.system("python -u jio_mpd.py")
-                  if rc == 0 and Path("playlist.m3u").exists() and Path("playlist.m3u").stat().st_size > 0:
-                      print(f"✅ Success with {proxy}")
+                  if try_jio_with_proxy(proxy, f"scan#{idx}"):
                       return
-                  print(f"❌ jio_mpd.py failed (exit {rc}) with {proxy}")
+
+              cached_file = Path("last_working_proxy.txt")
+              if cached_file.exists():
+                  cached_proxy = cached_file.read_text().strip()
+                  if cached_proxy and try_jio_with_proxy(cached_proxy, "cache"):
+                      return
 
               raise SystemExit(1)
 
@@ -261,7 +272,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add playlist.m3u playlist.json 2>/dev/null || true
+          git add playlist.m3u playlist.json last_working_proxy.txt 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "No changes"
           else
