@@ -1,4 +1,4 @@
-name: JioTV Playlist (Multi-Source Indian Proxy)
+name: JioTV Playlist (All Indian Proxy Sources)
 
 on:
   workflow_dispatch:
@@ -7,13 +7,16 @@ on:
         default: '143'
       range_end:
         default: '5000'
+      max_proxies:
+        description: 'Max proxies to test'
+        default: '200'
   schedule:
     - cron: '0 */6 * * *'
 
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
 
     steps:
       - uses: actions/checkout@v4
@@ -29,49 +32,63 @@ jobs:
           echo '${{ secrets.JIO_SESSION_JSON }}' > jio_session.json
           echo '${{ secrets.DEVICE_WVD_BASE64 }}' | base64 -d > device.wvd
 
-      - name: Fetch + verify Indian proxies (multi-source)
+      - name: Fetch + verify ALL Indian proxies
         id: proxies
         run: |
           python3 - <<'PY'
-          import requests, json, concurrent.futures, re
+          import requests, json, concurrent.futures, re, os
 
-          # ===== MULTIPLE SOURCES =====
+          # ===== ALL POPULAR INDIAN PROXY SOURCES =====
           SOURCES = [
-              # HProxy — 1,242 IN
+              # 1) HProxy — 1,242 IN (best)
               "https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/IN.txt",
-              # Proxy Radar — 1,503 IN
+              # 2) Proxy Radar — 1,503 IN
               "https://raw.githubusercontent.com/proxy-radar-com/free-proxy-list/main/countries/in.txt",
-              # Dahono — 185 IN
+              # 3) Dahono — 185 IN
               "https://raw.githubusercontent.com/Dahono-com/free-proxy-list/main/countries/IN.txt",
-              # xyzs996 — 143 IN
-              "https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/countries/in/data.txt",
-              # Proxifly — IN
+              # 4) ProxyScrape API — IN (fresh every minute)
+              "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&proxy_format=protocolipport&format=text&country=IN&timeout=15000",
+              # 5) ProxyScrape GitHub mirror — IN
+              "https://cdn.jsdelivr.net/gh/proxyscrape/free-proxy-list@main/proxies/countries/in/data.txt",
+              # 6) Proxifly — IN
               "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/countries/IN/data.txt",
-              # Fallback — general lists
+              # 7) xyzs996 — IN
+              "https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/countries/in/data.txt",
+              # 8) General lists (fallback — IN filter baad mein)
               "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
+              "https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt",
+              "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt",
           ]
 
           raw = set()
           for url in SOURCES:
               try:
-                  r = requests.get(url, timeout=20)
+                  r = requests.get(url, timeout=25)
+                  added = 0
                   for line in r.text.splitlines():
                       line = line.strip()
                       if line and ":" in line and not line.startswith("#"):
-                          # protocol://ip:port → ip:port
                           if "://" in line:
                               line = line.split("://", 1)[1]
-                          raw.add(line)
-                  print(f"[source] {url.split('/')[-1]} -> {len(raw)} total")
+                          # Strip trailing spaces/params
+                          line = line.split()[0].strip()
+                          if re.match(r"^\d+\.\d+\.\d+\.\d+:\d+$", line):
+                              raw.add(line)
+                              added += 1
+                  print(f"[source] {url.split('/')[-1][:40]} -> +{added} | total={len(raw)}")
               except Exception as e:
                   print(f"[source] fail {url[:60]} -> {e}")
 
           print(f"[raw] {len(raw)} candidates")
 
+          # Limit candidates
+          max_test = int(os.environ.get("MAX_PROXIES", "1500"))
+          candidates = list(raw)[:max_test]
+          print(f"[test] testing {len(candidates)} proxies")
+
           # ===== STRICT VERIFY: IN + Jio reachable =====
           def test(p):
               try:
-                  # 1) Country check
                   r = requests.get(
                       "https://ipinfo.io/json",
                       proxies={"http": f"http://{p}", "https": f"http://{p}"},
@@ -83,15 +100,14 @@ jobs:
                   if j.get("country") != "IN":
                       return None
                   org = (j.get("org") or "").lower()
-                  # Jio / Indian ISP bonus
                   is_jio = "jio" in org or "reliance" in org
                   return (p, is_jio)
               except Exception:
                   return None
 
           verified = []
-          with concurrent.futures.ThreadPoolExecutor(max_workers=80) as ex:
-              for res in ex.map(test, list(raw)):
+          with concurrent.futures.ThreadPoolExecutor(max_workers=100) as ex:
+              for res in ex.map(test, candidates):
                   if res:
                       p, is_jio = res
                       verified.append((p, is_jio))
@@ -104,6 +120,9 @@ jobs:
                   f.write(p + "\n")
 
           print(f"[verified] {len(verified)} Indian proxies")
+          if len(verified) == 0:
+              print("❌ no Indian proxies verified")
+              exit(1)
           PY
 
       - name: Test proxies against JioTV (wildcard cookie)
@@ -131,7 +150,6 @@ jobs:
           spec = importlib.util.spec_from_file_location("jio", "jio_mpd.py")
           mod = importlib.util.module_from_spec(spec)
           spec.loader.exec_module(mod)
-          # Call main()? No — just test get_wildcard_cookie
           sess = mod.load_session()
           token = sess.get("authToken") or sess.get("accessToken") or ""
           sub = str(sess.get("subscriberId") or "")
