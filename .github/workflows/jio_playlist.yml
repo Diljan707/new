@@ -52,12 +52,14 @@ jobs:
           print("Extracted:", os.listdir("."))
           '
 
-      - name: Cache-first + 2-pass IN proxy finder & run jio_mpd.py
+      - name: Loop until valid IN proxy works & run jio_mpd.py
         env:
           REQUESTS_CA_BUNDLE: ""
           CURL_CA_BUNDLE: ""
           PYTHONHTTPSVERIFY: "0"
           INDIAN_PROXY: ${{ secrets.INDIAN_PROXY }}
+          MAX_LOOP_MINUTES: "75"
+          RETRY_SLEEP_SECONDS: "30"
         run: |
           python -u -c '
           import asyncio, ipaddress, os, re, time
@@ -147,7 +149,9 @@ jobs:
                       if "geonode" in url:
                           data = await r.json(content_type=None)
                           for row in data.get("data", []):
-                              hp = norm_hp(f"{row.get(\"ip\",\"\")}:{row.get(\"port\",\"\")}")
+                              ip = row.get("ip", "")
+                              port = row.get("port", "")
+                              hp = norm_hp(f"{ip}:{port}")
                               if hp:
                                   pool.add(hp)
                           return
@@ -237,7 +241,7 @@ jobs:
                       stats["tunnel_ok"] += 1
                       verified.append((tcp_ms, proxy, info or "IN"))
 
-          async def scan_under_budget():
+          async def scan_once(cycle: int):
               t0 = time.perf_counter()
               pool = set()
               conn = aiohttp.TCPConnector(limit=350, ssl=False, ttl_dns_cache=300)
@@ -246,13 +250,13 @@ jobs:
                   in_count = len(pool)
                   if in_count < 250:
                       await asyncio.gather(*(fetch_one(session, u, pool) for u in GLOBAL_BACKUP_SOURCES))
-                  print(f"[fetch] {len(pool)} candidates (IN_priority={in_count}) in {time.perf_counter()-t0:.2f}s")
+                  print(f"[cycle#{cycle}][fetch] {len(pool)} candidates (IN_priority={in_count}) in {time.perf_counter()-t0:.2f}s")
 
                   alive = []
                   tsem = asyncio.Semaphore(500)
                   await asyncio.gather(*(tcp_probe(tsem, ip, port, alive) for ip, port in list(pool)[:5000]))
                   alive.sort(key=lambda x: x[0])
-                  print(f"[tcp] {len(alive)} open ports in {time.perf_counter()-t0:.2f}s")
+                  print(f"[cycle#{cycle}][tcp] {len(alive)} open ports in {time.perf_counter()-t0:.2f}s")
 
                   verified, geo_only = [], []
                   stats = {
@@ -261,40 +265,53 @@ jobs:
                   }
                   vsem = asyncio.Semaphore(120)
 
-                  # Pass 1
                   await asyncio.gather(*(verify_probe(session, vsem, ms, ip, port, verified, geo_only, stats) for ms, ip, port in alive[:400]))
-                  print(f"[verify#1] {len(verified)} IN+tunnel (geo_only={len(geo_only)}) in {time.perf_counter()-t0:.2f}s | stats={stats}")
+                  print(f"[cycle#{cycle}][verify#1] {len(verified)} IN+tunnel (geo_only={len(geo_only)}) in {time.perf_counter()-t0:.2f}s | stats={stats}")
 
-                  # Pass 2 only if Pass 1 found 0 IN+tunnel and budget allows
                   if not verified and len(alive) > 400 and (time.perf_counter() - t0) < 35.0:
                       await asyncio.gather(*(verify_probe(session, vsem, ms, ip, port, verified, geo_only, stats) for ms, ip, port in alive[400:1200]))
-                      print(f"[verify#2] {len(verified)} IN+tunnel (geo_only={len(geo_only)}) in {time.perf_counter()-t0:.2f}s | stats={stats}")
+                      print(f"[cycle#{cycle}][verify#2] {len(verified)} IN+tunnel (geo_only={len(geo_only)}) in {time.perf_counter()-t0:.2f}s | stats={stats}")
 
               verified.sort(key=lambda x: x[0])
               geo_only.sort(key=lambda x: x[0])
               return verified, geo_only
 
           async def main():
-              try:
-                  verified, geo_only = await asyncio.wait_for(scan_under_budget(), timeout=55.0)
-              except asyncio.TimeoutError:
-                  print("[scan] hit 55s budget, stopping early")
-                  verified, geo_only = [], []
+              max_minutes = float(os.environ.get("MAX_LOOP_MINUTES", "75"))
+              sleep_sec = float(os.environ.get("RETRY_SLEEP_SECONDS", "30"))
+              deadline = time.monotonic() + max_minutes * 60.0
+              cycle = 0
 
-              Path("verified_in.txt").write_text("\n".join(p for _, p, _ in verified) + ("\n" if verified else ""))
-              for ms, proxy, info in verified[:20]:
-                  print(f"  [IN+TLS] {proxy} ({int(ms)}ms, {info})")
+              while time.monotonic() < deadline:
+                  cycle += 1
+                  remaining = max(5.0, deadline - time.monotonic())
+                  budget = min(55.0, remaining)
+                  try:
+                      verified, geo_only = await asyncio.wait_for(scan_once(cycle), timeout=budget)
+                  except asyncio.TimeoutError:
+                      print(f"[cycle#{cycle}] hit {budget:.0f}s budget")
+                      verified, geo_only = [], []
 
-              for idx, (ms, proxy, info) in enumerate(verified[:15], 1):
-                  if try_jio_with_proxy(proxy, f"scan#{idx}"):
-                      return
+                  Path("verified_in.txt").write_text("\n".join(p for _, p, _ in verified) + ("\n" if verified else ""))
+                  for ms, proxy, info in verified[:20]:
+                      print(f"  [IN+TLS] {proxy} ({int(ms)}ms, {info})")
 
-              if not verified and geo_only:
-                  for idx, (ms, proxy, info) in enumerate(geo_only[:5], 1):
-                      if try_jio_with_proxy(proxy, f"geo#{idx}"):
+                  for idx, (ms, proxy, info) in enumerate(verified[:15], 1):
+                      if try_jio_with_proxy(proxy, f"c{cycle}#scan{idx}"):
                           return
 
-              if cached_proxy:
+                  if not verified and geo_only:
+                      for idx, (ms, proxy, info) in enumerate(geo_only[:5], 1):
+                          if try_jio_with_proxy(proxy, f"c{cycle}#geo{idx}"):
+                              return
+
+                  wait_for = min(sleep_sec, max(0.0, deadline - time.monotonic()))
+                  if wait_for <= 0:
+                      break
+                  print(f"[cycle#{cycle}] no working IN proxy yet; retrying in {wait_for:.0f}s...")
+                  await asyncio.sleep(wait_for)
+
+              if cached_proxy and cached_file.exists():
                   cached_file.unlink(missing_ok=True)
                   print(f"[cache] removed dead proxy {cached_proxy}")
 
